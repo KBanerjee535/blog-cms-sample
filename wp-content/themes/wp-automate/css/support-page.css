@@ -1,0 +1,442 @@
+.tax-ze_questions_category,
+body.search.archive {
+  background-color: #F3F3F4;
+}
+.tax-ze_questions_category .site-content,
+body.search.archive .site-content {
+  padding-top: 0 !important;
+}
+.tax-ze_questions_category  .search-contents-wrapper,
+body.search.archive  .search-contents-wrapper {
+  background: #fff;
+  padding: 70px 0;
+}
+.tax-ze_questions_category .remove-container,
+body.search.archive.archive .remove-container {
+  width: 100% !important;
+}
+
+.tax-ze_questions_category .question-answer-section,
+body.search.archive .question-answer-section {
+  margin-bottom:40px;
+}
+.search-no-results .outer-wrapper {
+  padding-bottom: 35px;
+}
+.tax-ze_questions_category .question-label h2,
+body.search.archive .question-label h2 {
+  font-family: Montserrat;
+  font-style: normal;
+  font-weight: bold;
+  font-size: 20px;
+  line-height: 22px;
+  margin-bottom:43px;
+  color: #15213D;
+}
+.tax-ze_questions_category .search-content-wrapper,
+body.search.archive .search-content-wrapper {
+  text-align: center;
+}
+.tax-ze_questions_category .search-content-wrapper .search_box,
+.search .search-content-wrapper .search_box {
+  background: #fff;
+  border: 1px solid #E5E5E5;
+  max-width: 730px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.tax-ze_questions_category .search-content-wrapper .search-field,
+.search .search-content-wrapper .search-field {
+  width: 100%;
+  height: 32px;
+  border: 0px;
+}
+.tax-ze_questions_category .search-content-wrapper form,
+.search .search-content-wrapper form {
+  display: flex;
+  padding: 0 5px;
+  align-items: center;
+  margin-bottom: 0;
+}
+.search .search-content-wrapper.styling-search-bar {
+  margin-bottom: 30px;
+}
+.search .title-bar .category-title {
+  text-align: left;
+}
+.search .exTab2 {
+  text-align: left;
+}
+.tax-ze_questions_category .search-bottom p,
+body.search.archive .search-bottom p {
+  font-family: 'Roboto', sans-serif;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 14px;
+  line-height: 22px;
+  color: #656668;
+  margin-top: 16px;
+  margin-bottom: 0px;
+}
+.tax-ze_questions_category .styling-search-bar,
+body.search.archive .styling-search-bar {
+  padding-bottom: 100px;
+  padding-top: 60px;
+}
+.tax-ze_questions_category .styling-search-bar h1,
+body.search.archive .styling-search-bar h1{
+  font-size: 40px;
+  line-height: 115.4%;
+  font-weight: bold;
+  font-family: 'Montserrat' , sans-serif;
+}
+.tax-ze_questions_category .search-content-wrapper span,
+body.search.archive .search-content-wrapper span {
+  color:#8E8E8E;
+}
+.tax-ze_questions_category .search-content-wrapper button,
+body.search.archive .search-content-wrapper button {
+  background: transparent;
+  border: none;
+}
+.tax-ze_questions_category .question-title,
+body.search.archive .question-title {
+cursor: pointer;
+font-family: 'Roboto', sans-serif;
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+color: #3B3D42;
+position: relative;
+padding-right: 19px;
+}
+.tax-ze_questions_category .minus-icon,
+body.search.archive .minus-icon {
+background: #FFFFFF;
+border: 1px solid #FFBD71 !important;
+box-sizing: border-box;
+box-shadow: 0px 0px 7px #FFE1BF;
+}
+.tax-ze_questions_category  .minus-icon .arrow-question:after,
+body.search.archive .minus-icon .arrow-question:after {
+content: "-" !important;
+position: absolute;
+right: 5px;
+top: 13px;
+font-size: 71px;
+color: #FFBD71;
+font-weight: 200;
+line-height: 10px;
+}
+.arrow-question {
+position: absolute;
+top: -4px;
+right: -9px;
+}
+.arrow-question:after {
+content: "+";
+position: absolute;
+right: 5px;
+top: 13px;
+font-size: 40px;
+color: #cacaca;
+font-weight: 200;
+line-height: 10px;
+}
+.tax-ze_questions_category .question-title span,
+body.search.archive .question-title span {
+  margin-right:8px;
+}
+.tax-ze_questions_category .question-item,
+body.search.archive .question-item {
+padding: 7px 27px;
+border: 1px solid #ddd;
+border-radius: 4px;
+}
+.tax-ze_questions_category .question-item .question-content,
+body.search.archive .question-item .question-content {
+display: none;
+font-family: Roboto;
+font-style: normal;
+font-weight: normal;
+font-size: 14px;
+line-height: 23px;
+padding-bottom: 20px;
+color: #434C61;
+}
+.question-search-result {
+  width: 100%;
+}
+.question-search-result .outer-wrapper {
+  background: #FFFFFF;
+  padding-top: 50px;
+}
+.question-search-result .pagination-block {
+  padding-bottom: 30px;
+  margin-bottom: 0px;
+}
+.tax-ze_questions_category .questions-category-list .category-label,
+body.search.archive .questions-category-list .category-label {
+font-family: 'Montserrat' , sans-serif;
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 22px;
+margin-bottom: 30px;
+}
+.tax-ze_questions_category .questions-category-list .category-label a,
+body.search.archive .questions-category-list .category-label a {
+color: #15213D;
+position:relative;
+}
+.tax-ze_questions_category .questions-category-list .category-label a:hover,
+body.search.archive .questions-category-list .category-label a:hover {
+  color:#FF9720;
+}
+
+.tax-ze_questions_category .questions-category-list .category-label a:after,
+body.search.archive .questions-category-list .category-label a:after {
+content:"";
+transition:all 0.4s;
+}
+.tax-ze_questions_category .questions-category-list .category-label a:hover:after,
+body.search.archive .questions-category-list .category-label a:hover:after {
+  content:"";
+  position:absolute;
+  left:0px;
+  bottom:-7px;
+  width:100%;
+  height:3px;
+  background:#FF9720;
+}
+
+.tax-ze_questions_category .questions-category-list .active-category a,
+body.search.archive .questions-category-list .active-category a {
+  color:#FF9720;
+}
+.tax-ze_questions_category .questions-category-list .active-category a:after,
+body.search.archive .questions-category-list .active-category a:after {
+    content:"";
+  position:absolute;
+  left:0px;
+  bottom:-7px;
+  width:100%;
+  height:3px;
+  background:#FF9720;
+}
+
+.tax-ze_questions_category .wp-block-themeisle-blocks-advanced-heading,
+.serch-result-template .wp-block-themeisle-blocks-advanced-heading{
+margin: .5em 0 .75em !important;
+}
+.tax-ze_questions_category .ghostkit-grid-with-bg,
+.serch-result-template .ghostkit-grid-with-bg{
+  background: #15213D !important;
+}
+
+.tax-ze_questions_category .ghostkit-grid-with-bg > div > div > div > h2,
+.serch-result-template .ghostkit-grid-with-bg > div > div > div > h2{
+  font-family: 'Roboto', sans-serif;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 13px !important;
+  text-align: center;
+  color: #6479AA;
+}
+.tax-ze_questions_category .site-footer .ghostkit-col-content .copyright,
+.serch-result-template .site-footer .ghostkit-col-content .copyright{
+    font-size: 0.813rem;
+    margin: 22px 0 !important;
+    text-align: center;
+}
+.tax-ze_questions_category {
+  background:#F3F3F4;
+}
+.serch-result-template{
+   background:#F3F3F4;
+}
+.serch-result-template  .content-area{
+  background-color:#fff;
+ padding: 50px 70px;
+}
+.serch-result-template  .content-area .tab-content {
+  margin-bottom:30px;
+}
+
+.tax-ze_questions_category .ghostkit-grid-inner,
+.serch-result-template .ghostkit-grid-inner{
+  display: -webkit-box;
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: -15px;
+  margin-left: -15px;
+}
+.tax-ze_questions_category .ghostkit-grid-gap-md>.ghostkit-grid-inner>.ghostkit-col,
+.serch-result-template .ghostkit-grid-gap-md>.ghostkit-grid-inner>.ghostkit-col{
+  padding-right: 15px;
+  padding-left: 15px;
+}
+.tax-ze_questions_category .ghostkit-grid-inner>.ghostkit-col,
+.serch-result-template .ghostkit-grid-inner>.ghostkit-col{
+  position: relative;
+  display: -webkit-box;
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  min-height: 1px;
+  padding-right: 15px;
+  padding-left: 15px;
+}
+.tax-ze_questions_category .ghostkit-col-2,
+.serch-result-template  .ghostkit-col-2{
+  -webkit-box-flex: 0;
+  flex: 0 0 16.66667%;
+  max-width: 16.66667%;
+}
+.tax-ze_questions_category .ghostkit-col-8,
+.serch-result-template  .ghostkit-col-8{
+  -webkit-box-flex: 0;
+  flex: 0 0 66.66667%;
+  max-width: 66.66667%;
+}
+.tax-ze_questions_category .container-fluid, .serch-result-template .container-fluid {
+  width: 100% !important;
+}
+.tax-ze_questions_category .container-fluid > p,
+.serch-result-template .container-fluid > p{
+  display:none;
+}
+.tax-ze_questions_category .ghostkit-col>.ghostkit-col-content,
+.serch-result-template  .ghostkit-col>.ghostkit-col-content{
+  align-self: flex-start;
+}
+.tax-ze_questions_category .ghostkit-col-content,
+.serch-result-template .ghostkit-col-content{
+  width: 100%;
+}
+.tax-ze_questions_category .site-footer .ghostkit-grid,
+.serch-result-template .site-footer .ghostkit-grid{
+  background: #ffa125;
+}
+.tax-ze_questions_category .footer-top-bar .hanging-image,
+.serch-result-template .footer-top-bar .hanging-image{
+position: absolute;
+right: 0 ;
+top: -55px;
+   }
+@media screen and (max-width:991px) {
+  .tax-ze_questions_category .footer-top-bar .wp-block-column,
+  .serch-result-template .footer-top-bar .wp-block-column {
+    margin-right: 8px !important;
+  }
+  .tax-ze_questions_category .menus,
+   .serch-result-template .menus{
+    padding:0 15px;
+  }
+  .tax-ze_questions_category .footer-top-text,
+ .serch-result-template .footer-top-text{
+    padding:0 15px;
+  }
+}
+@media (max-width: 992px){
+ .tax-ze_questions_category .ghostkit-col-lg-12,
+.serch-result-template .ghostkit-col-lg-12{
+    -webkit-box-flex: 0;
+    flex: 0 0 100%;
+    max-width: 100%;
+}
+  .serch-result-template  .content-area{
+  background-color:#fff;
+ padding: 30px;
+}
+}
+@media (max-width: 767px){
+ .tax-ze_questions_category .footer-top-bar .hanging-image,
+  .serch-result-template .footer-top-bar .hanging-image{
+    position: absolute;
+    right: 0;
+    top: -26px;
+    max-width: 200px;
+}
+  .tax-ze_questions_category .footer-top-bar .wp-block-column, .serch-result-template .footer-top-bar .wp-block-column {
+    margin-right: 0px;
+    margin-left: 0px;
+    padding: 0px;
+}
+}
+@media screen and (max-width:600px) {
+
+ .serch-result-template .search-contents-wrapper{
+    background: #fff;
+    padding: 30px 0;
+  }
+  .tax-ze_questions_category .styling-search-bar {
+    padding-bottom: 40px;
+    padding-top: 30px;
+  }
+  .tax-ze_questions_category .styling-search-bar h1 {
+    font-size: 25px;
+}
+  .tax-ze_questions_category .search-content-wrapper .search_box {
+padding: 10px 20px;
+  }
+  .tax-ze_questions_category .question-label h2 {
+margin-bottom: 15px;
+}
+  .tax-ze_questions_category .question-answer-section {
+    margin-bottom: 20px;
+  }
+  .tax-ze_questions_category .question-label h2 {
+    font-size: 15px;
+  }
+  .tax-ze_questions_category .question-title h3, body.search.archive .question-title h3 {
+    font-size: 15px;
+  }
+  .tax-ze_questions_category .search-contents-wrapper, body.search.archive .search-contents-wrapper {
+    background: transparent;
+    padding: 0;
+  }
+  .tax-ze_questions_category .search-contents-wrapper .question-answer-wrapper, 
+  body.search.archive .search-contents-wrapper .question-answer-wrapper {
+    background: #ffffff;
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+  .tax-ze_questions_category .search-contents-wrapper .questions-category-list, 
+  body.search.archive .search-contents-wrapper .questions-category-list {
+    border: 1px solid #ccc;
+    padding-top: 30px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+  }
+}
+
+
+@media screen and (max-width: 599px){
+.tax-ze_questions_category .footer-top-text .wp-block-column,
+ .serch-result-template .footer-top-text .wp-block-column{
+    flex-basis: 47% !important;
+}
+    .serch-result-template  .content-area{
+  background-color:#fff;
+ padding: 15px;
+}
+}
+@media screen and (min-width: 768px){
+.tax-ze_questions_category .footer-top-bar .hanging-image,
+ .serch-result-template .footer-top-bar .hanging-image{
+    max-width: 275px;
+    top: -38px;
+ }
+ .questions-category-list .link-wrapper.fixed-pos {
+  position: fixed;
+  top: 35px;
+}
+}
+@media screen and (min-width: 1200px) {
+  .tax-ze_questions_category .footer-top-bar .hanging-image,
+  .serch-result-template .footer-top-bar .hanging-image{
+      max-width: 375px;
+      top: -55px;
+  }
+}

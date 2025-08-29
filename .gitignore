@@ -1,0 +1,78 @@
+node_modules
+bower_components
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Folder config file
+Desktop.ini
+wp-config.php
+
+
+# Mac
+*.DS_Store
+
+
+# Core files removed
+wp-admin/
+wp-includes/
+/*.php
+/*.html
+/*.txt
+/*.htaccess
+
+## Big binarai files
+
+
+## Ignore wp-contents/plugins
+/wp-content/plugins/*
+!wp-content/plugins/email-subscribers
+!wp-content/plugins/autoptimize
+!wp-content/plugins/taxonomy-terms-order
+!wp-content/plugins/ze_widgets
+!wp-content/plugins/rocket-lazy-load
+!wp-content/plugins/woocommerce
+!wp-content/plugins/Ze_Cpt
+!wp-content/plugins/otter-blocks
+!wp-content/plugins/Ze_Custom_Header_Footer
+!wp-content/plugins/ghostkit
+!wp-content/plugins/woo-variation-swatches
+!wp-content/plugins/woo-razorpay
+!wp-content/plugins/EDM-Product-Gallery-Slider
+!wp-content/plugins/lazy-blocks
+
+
+
+
+
+
+db/server_db_backup.txt
+
+
+## Ignore wp themes
+wp-content/themes/twentynineteen
+wp-content/themes/twentyseventeen
+wp-content/themes/twentysixteen
+wp-content/themes/twentytwenty
+!/wp-content/themes/wp-automate
+
+
+# wp-content
+/wp-content/updraft
+/wp-content/upgrade
+/wp-content/envato-backups
+/wp-content/uploads/revslider/templates/
+amazone.pem
+wp-content/uploads
+
+
+
+
+## Cache
+/wp-content/cache/*
+!/wp-content/cache/config/
+
+## Woocommerce dat
+*.dat
+yarn.lock

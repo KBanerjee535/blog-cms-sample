@@ -1,0 +1,3 @@
+[submodule "wp-content/themes/wp-automate"]
+	path = wp-content/themes/wp-automate
+	url = git@bitbucket.org:itobuztech/wp-automate.git

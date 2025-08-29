@@ -1,0 +1,748 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Ze Widgets\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2017-06-19 12:54+0000\n"
+"PO-Revision-Date: 2017-06-26 11:28+0000\n"
+"Last-Translator: admin <prakash@itobuz.com>\n"
+"Language-Team: Russian\n"
+"Language: ru-RU\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10 >= 2 && "
+"n%10<=4 &&(n%100<10||n%100 >= 20)? 1 : 2)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco - https://localise.biz/"
+
+#: widgets/ze-social-links-widget.php:12 widgets/ze-social-links-widget.php:21
+msgid "ZE Social Links"
+msgstr "ZE Social Links"
+
+#: widgets/ze-social-links-widget.php:46 widgets/ze-social-links-widget.php:162
+#: widgets/ze-social-links-widget.php:169
+#: widgets/ze-social-links-widget.php:172
+#: widgets/ze-social-links-widget.php:175
+#: widgets/ze-social-links-widget.php:179
+#: widgets/ze-social-links-widget.php:183
+#: widgets/ze-social-links-widget.php:187
+#: widgets/ze-social-links-widget.php:191
+#: widgets/ze-social-links-widget.php:195
+#: widgets/ze-social-links-widget.php:199
+#: widgets/ze-social-links-widget.php:203
+#: widgets/ze-social-links-widget.php:207
+#: widgets/ze-social-links-widget.php:211 widgets/ze-category-widget.php:145
+#: widgets/ze-category-list-widget.php:30
+#: widgets/ze-category-list-widget.php:54
+#: widgets/ze-category-list-widget.php:56 widgets/ze-twitter-feed-widget.php:62
+#: widgets/ze-twitter-feed-widget.php:93 widgets/ze-twitter-feed-widget.php:102
+#: widgets/ze-twitter-feed-widget.php:167
+#: widgets/ze-twitter-feed-widget.php:173
+#: widgets/ze-twitter-feed-widget.php:179
+#: widgets/ze-twitter-feed-widget.php:185
+#: widgets/ze-twitter-feed-widget.php:191
+#: widgets/ze-twitter-feed-widget.php:197
+#: widgets/ze-twitter-feed-widget.php:203 widgets/ze-top-author-widget.php:38
+#: widgets/ze-archive-post-widget.php:65
+#: widgets/ze-twitter-feed-slider-widget.php:64
+#: widgets/ze-twitter-feed-slider-widget.php:97
+#: widgets/ze-twitter-feed-slider-widget.php:107
+#: widgets/ze-twitter-feed-slider-widget.php:172
+#: widgets/ze-twitter-feed-slider-widget.php:178
+#: widgets/ze-twitter-feed-slider-widget.php:184
+#: widgets/ze-twitter-feed-slider-widget.php:190
+#: widgets/ze-twitter-feed-slider-widget.php:196
+#: widgets/ze-twitter-feed-slider-widget.php:202
+#: widgets/ze-twitter-feed-slider-widget.php:208
+#: widgets/ze-twitter-feed-slider-widget.php:215
+#: widgets/ze-author-login-widget.php:46
+#: widgets/ze-popular-post-slider-widget.php:150
+#: widgets/ze-popular-post-slider-widget.php:150
+#: widgets/ze-video-sidebar-widget.php:31
+#: widgets/ze-video-sidebar-widget.php:71
+#: widgets/ze-video-sidebar-widget.php:78
+#: widgets/ze-featured-gallery-widget.php:101
+#: widgets/ze-featured-gallery-widget.php:203
+#: widgets/ze-featured-gallery-widget.php:203
+#: widgets/ze-featured-gallery-widget.php:222
+#: widgets/ze-featured-gallery-widget.php:229
+#: widgets/ze-recent-poduct-slider.php:60
+#: widgets/ze-recent-poduct-slider.php:122
+#: widgets/ze-recent-poduct-slider.php:122
+#: widgets/ze-popular-tags-widget.php:43 widgets/ze-popular-tags-widget.php:46
+#: widgets/ze-popular-tags-widget.php:51 widgets/ze-popular-tags-widget.php:124
+#: widgets/ze-popular-tags-widget.php:130
+#: widgets/ze-popular-tags-widget.php:137
+#: widgets/ze-recent-posts-widget.php:138
+#: widgets/ze-recent-posts-widget.php:138 widgets/ze-post-tabs-widget.php:47
+#: widgets/ze-post-tabs-widget.php:58 widgets/ze-post-tabs-widget.php:68
+#, php-format
+msgid "%s"
+msgstr "%s"
+
+#: widgets/ze-social-links-widget.php:161
+#: widgets/ze-recent-comment-widget.php:96 widgets/ze-category-widget.php:139
+#: widgets/ze-category-list-widget.php:80 widgets/ze-top-author-widget.php:100
+#: widgets/ze-archive-post-widget.php:58 widgets/ze-testimonial-widget.php:120
+#: widgets/ze-author-login-widget.php:96
+#: widgets/ze-popular-post-slider-widget.php:117
+#: widgets/ze-video-sidebar-widget.php:65 widgets/ze-facebook-like-box.php:108
+#: widgets/ze-featured-gallery-widget.php:160
+#: widgets/ze-flicker-slider-widget.php:91
+#: widgets/ze-recent-poduct-slider.php:108
+#: widgets/ze-recent-posts-widget.php:121
+msgid "Title:"
+msgstr "Заглавие:"
+
+#: widgets/ze-social-links-widget.php:164
+msgid "Short Discrption:"
+msgstr "Краткое описание:"
+
+#: widgets/ze-social-links-widget.php:168
+msgid "Enter Facebook Profile Link:"
+msgstr "Введите ссылку на профиль Facebook:"
+
+#: widgets/ze-social-links-widget.php:171
+msgid "Enter Twitter Profile Link:"
+msgstr "Введите ссылку на профиль Twitter:"
+
+#: widgets/ze-social-links-widget.php:174
+msgid "Enter Instagram  Profile Link:"
+msgstr "Введите ссылку профиля Instagram:"
+
+#: widgets/ze-social-links-widget.php:177
+msgid "Enter Google Plus Profile Link:"
+msgstr "Введите ссылку профиля Google Plus:"
+
+#: widgets/ze-social-links-widget.php:181
+msgid "Enter Youtube Link:"
+msgstr "Введите ссылку Youtube:"
+
+#: widgets/ze-social-links-widget.php:185
+msgid "Enter Linkdin Link:"
+msgstr ""
+"Введите ссылку Linkedin:\n"
+
+#: widgets/ze-social-links-widget.php:189
+msgid "Enter Vimeo Link:"
+msgstr "Введите Vimeo Link:"
+
+#: widgets/ze-social-links-widget.php:193
+msgid "Enter Behance Link:"
+msgstr "Введите ссылку на поведение:"
+
+#: widgets/ze-social-links-widget.php:197
+msgid "Enter Flicker Link:"
+msgstr "Введите ссылку Flicker:"
+
+#: widgets/ze-social-links-widget.php:201
+msgid "Enter Pinterest Link:"
+msgstr "Введите ссылку Pinterest:"
+
+#: widgets/ze-social-links-widget.php:205
+msgid "Enter Dribbble Link:"
+msgstr "Введите ссылку «Дриблинг»:"
+
+#: widgets/ze-social-links-widget.php:209
+msgid "Enter Rss Feed Link:"
+msgstr "Введите ссылку Rss Feed:"
+
+#: widgets/ze-recent-comment-widget.php:99
+msgid "Number of comments to show:"
+msgstr "Количество комментариев для показа:"
+
+#: widgets/ze-recent-comment-widget.php:106
+msgid "Avatar size:"
+msgstr "Размер аватара:"
+
+#: widgets/ze-category-widget.php:6
+msgid "A list or dropdown of categories."
+msgstr "Список или раскрывающийся список категорий."
+
+#: widgets/ze-category-widget.php:7
+msgid "ZE Categories"
+msgstr "Категории ZE"
+
+#: widgets/ze-category-widget.php:11
+msgid "Categories"
+msgstr "категории"
+
+#: widgets/ze-category-widget.php:41
+msgid "Select Category"
+msgstr "выберите категорию"
+
+#: widgets/ze-category-widget.php:143
+msgid "Number of Categories : "
+msgstr ""
+"Количество категорий:\n"
+
+#: widgets/ze-category-widget.php:148
+msgid "Display as dropdown"
+msgstr "Отображать как выпадающее меню"
+
+#: widgets/ze-category-widget.php:151
+msgid "Show post counts"
+msgstr "Показать сообщения"
+
+#: widgets/ze-category-widget.php:154
+msgid "Show hierarchy"
+msgstr "Показать иерархию"
+
+#: widgets/ze-category-list-widget.php:5
+msgid "Your Category List"
+msgstr "Список категорий"
+
+#: widgets/ze-category-list-widget.php:6
+msgid "ZE Category List Widget"
+msgstr "Виджет категории ZE"
+
+#: widgets/ze-category-list-widget.php:15
+msgid "Category List"
+msgstr "Список категорий"
+
+#: widgets/ze-category-list-widget.php:83
+msgid "Number of category to show:"
+msgstr "Количество категорий для отображения:"
+
+#: widgets/ze-category-list-widget.php:87 widgets/ze-top-author-widget.php:116
+msgid "Display Post Count"
+msgstr "Показать счетчик посещений"
+
+#: widgets/ze-twitter-feed-widget.php:11
+#: widgets/ze-twitter-feed-slider-widget.php:11
+msgid "Show any user twitter feed at your site."
+msgstr "Покажите любой пользовательский твиттер на своем сайте."
+
+#: widgets/ze-twitter-feed-widget.php:12
+msgid "ZE Twitter Feed"
+msgstr "ZE Twitter Feed"
+
+#: widgets/ze-twitter-feed-widget.php:44
+#: widgets/ze-twitter-feed-slider-widget.php:44
+msgid "Latest Tweets"
+msgstr "Последние твиты"
+
+#: widgets/ze-twitter-feed-widget.php:108
+#: widgets/ze-twitter-feed-slider-widget.php:113
+msgid "Enter Your Twitter Details"
+msgstr "Введите свой Twitter"
+
+#: widgets/ze-twitter-feed-widget.php:165
+#: widgets/ze-twitter-feed-slider-widget.php:170
+msgid "Twitter feed widget title:"
+msgstr "Заголовок виджета в Twitter:"
+
+#: widgets/ze-twitter-feed-widget.php:171
+#: widgets/ze-twitter-feed-slider-widget.php:176
+msgid "Screen Name:"
+msgstr ""
+"Ник:\n"
+
+#: widgets/ze-twitter-feed-widget.php:177
+#: widgets/ze-twitter-feed-slider-widget.php:182
+msgid "Consumer Key :"
+msgstr ""
+"Ключ потребителя:\n"
+
+#: widgets/ze-twitter-feed-widget.php:183
+#: widgets/ze-twitter-feed-slider-widget.php:188
+msgid "Consumer Secret :"
+msgstr ""
+"Секрет потребителя:\n"
+
+#: widgets/ze-twitter-feed-widget.php:189
+#: widgets/ze-twitter-feed-slider-widget.php:194
+msgid "Access Token:"
+msgstr "Токен доступа:"
+
+#: widgets/ze-twitter-feed-widget.php:195
+#: widgets/ze-twitter-feed-slider-widget.php:200
+msgid "Access Token Secret:"
+msgstr "Секрет секретности доступа:"
+
+#: widgets/ze-twitter-feed-widget.php:201
+#: widgets/ze-twitter-feed-slider-widget.php:206
+msgid "Number of tweet to show:"
+msgstr "Количество твиттов для показа:"
+
+#: widgets/ze-top-author-widget.php:8
+msgid "ZE Top Authors."
+msgstr "ZE Лучшие авторы."
+
+#: widgets/ze-top-author-widget.php:9
+msgid "ZE Top Author"
+msgstr "ZE Лучшие авторы"
+
+#: widgets/ze-top-author-widget.php:18
+msgid "Top Author"
+msgstr "Лучшие авторы"
+
+#: widgets/ze-top-author-widget.php:61 widgets/ze-author-login-widget.php:55
+msgid "Articles"
+msgstr "артефакт"
+
+#: widgets/ze-top-author-widget.php:69
+msgid "No users found."
+msgstr "Пользователи не найдены."
+
+#: widgets/ze-top-author-widget.php:103
+msgid "Number of author to show:"
+msgstr ""
+"Количество авторов для показа:\n"
+
+#: widgets/ze-top-author-widget.php:107
+msgid "Display Author Designation"
+msgstr ""
+"Обозначение обозревателя экрана\n"
+
+#: widgets/ze-top-author-widget.php:111
+msgid "Display Author Image"
+msgstr "Показать изображение автора"
+
+#: widgets/ze-archive-post-widget.php:63
+msgid "Number of Archives : "
+msgstr "Количество архивов:"
+
+#: widgets/ze-archive-post-widget.php:68
+msgid "Show post counts : "
+msgstr "Показать сообщения:"
+
+#: widgets/ze-testimonial-widget.php:13
+msgid "Testimonial Slider For Sidebar "
+msgstr "Контрольный слайдер для боковой панели"
+
+#: widgets/ze-testimonial-widget.php:26
+msgid "Testimonial Slider"
+msgstr "Ползунок для справки"
+
+#: widgets/ze-testimonial-widget.php:128
+msgid "Number of Testimonial to show:"
+msgstr "Количество показаний для показа:"
+
+#: widgets/ze-testimonial-widget.php:140
+msgid "Display Designation"
+msgstr "Обозначение дисплея"
+
+#: widgets/ze-instagram-feed-widget.php:15
+msgid "ZE Instagram Feed"
+msgstr "Подача корма ZE"
+
+#: widgets/ze-instagram-feed-widget.php:18
+msgid "Displays your latest Instagram photos"
+msgstr "Отображает ваши последние фотографии Instagram"
+
+#: widgets/ze-instagram-feed-widget.php:93
+msgid "Instagram"
+msgstr "Instagram"
+
+#: widgets/ze-instagram-feed-widget.php:93
+msgid "Follow Me!"
+msgstr "Подписывайтесь на меня!"
+
+#: widgets/ze-instagram-feed-widget.php:101
+msgid "Title"
+msgstr "заглавие"
+
+#: widgets/ze-instagram-feed-widget.php:102
+msgid "Username"
+msgstr "имя пользователя"
+
+#: widgets/ze-instagram-feed-widget.php:103
+msgid "Number of photos"
+msgstr "Количество фотографий"
+
+#: widgets/ze-instagram-feed-widget.php:104
+msgid "Photo size"
+msgstr "Размер фото"
+
+#: widgets/ze-instagram-feed-widget.php:106
+msgid "Thumbnail"
+msgstr "Thumbnail"
+
+#: widgets/ze-instagram-feed-widget.php:107
+msgid "Small"
+msgstr "Маленький"
+
+#: widgets/ze-instagram-feed-widget.php:108
+msgid "Large"
+msgstr ""
+"большой\n"
+
+#: widgets/ze-instagram-feed-widget.php:109
+msgid "Original"
+msgstr "оригинал"
+
+#: widgets/ze-instagram-feed-widget.php:112
+msgid "Open links in"
+msgstr ""
+"Открыть ссылки в\n"
+
+#: widgets/ze-instagram-feed-widget.php:114
+msgid "Current window (_self)"
+msgstr "Текущее окно (_self)"
+
+#: widgets/ze-instagram-feed-widget.php:115
+msgid "New window (_blank)"
+msgstr "Новое окно (_blank)"
+
+#: widgets/ze-instagram-feed-widget.php:118
+msgid "Link text"
+msgstr "Текст ссылки"
+
+#: widgets/ze-instagram-feed-widget.php:145
+msgid "Unable to communicate with Instagram."
+msgstr "Не удается связаться с Instagram."
+
+#: widgets/ze-instagram-feed-widget.php:148
+msgid "Instagram did not return a 200."
+msgstr "Instagram не вернул 200."
+
+#: widgets/ze-instagram-feed-widget.php:155
+#: widgets/ze-instagram-feed-widget.php:160
+#: widgets/ze-instagram-feed-widget.php:164
+msgid "Instagram has returned invalid data."
+msgstr "Instagram вернула неверные данные."
+
+#: widgets/ze-instagram-feed-widget.php:194
+msgid "Instagram Image"
+msgstr "Изображение Instagram"
+
+#: widgets/ze-instagram-feed-widget.php:227
+msgid "Instagram did not return any images."
+msgstr "Instagram не возвращал никаких изображений."
+
+#: widgets/ze-twitter-feed-slider-widget.php:12
+msgid "ZE Twitter Sider Feed"
+msgstr "Обратная связь"
+
+#: widgets/ze-twitter-feed-slider-widget.php:213
+msgid "Number slide to show:"
+msgstr ""
+"Число слайдов для отображения:\n"
+
+#: widgets/ze-author-login-widget.php:4
+msgid "ZE Login Author."
+msgstr ""
+"ZE Авторизация.\n"
+
+#: widgets/ze-author-login-widget.php:5
+msgid "ZE Login Author"
+msgstr "ZE Авторизация"
+
+#: widgets/ze-author-login-widget.php:13
+msgid "Login Author"
+msgstr "Авторизация"
+
+#: widgets/ze-author-login-widget.php:65
+msgid "Sign Out"
+msgstr "Выход"
+
+#: widgets/ze-author-login-widget.php:68
+msgid "Sign In"
+msgstr ""
+"Войти в систему\n"
+
+#: widgets/ze-popular-post-slider-widget.php:7
+#: widgets/ze-recent-posts-widget.php:7 widgets/ze-post-tabs-widget.php:8
+msgid "Your site&#8217;s most recent Posts."
+msgstr ""
+"Последние сообщения вашего сайта.\n"
+
+#: widgets/ze-popular-post-slider-widget.php:8
+msgid "ZE Popular Post Slider"
+msgstr ""
+"Популярный слайдер ZE\n"
+
+#: widgets/ze-popular-post-slider-widget.php:16
+msgid "IBT Popular Artciles Slider"
+msgstr ""
+"IBT Популярные статьи Slider\n"
+
+#: widgets/ze-popular-post-slider-widget.php:121
+#: widgets/ze-featured-gallery-widget.php:208
+#: widgets/ze-recent-posts-widget.php:143 widgets/ze-post-tabs-widget.php:239
+msgid "Number of posts to show:"
+msgstr ""
+"Количество постов для отображения:\n"
+
+#: widgets/ze-popular-post-slider-widget.php:125
+#: widgets/ze-featured-gallery-widget.php:215
+#: widgets/ze-recent-posts-widget.php:159
+msgid "Excerpt Lenght:"
+msgstr ""
+"Фиксированная длина:\n"
+
+#: widgets/ze-popular-post-slider-widget.php:130
+msgid "Display Post Title"
+msgstr "Показать заголовок сообщения"
+
+#: widgets/ze-popular-post-slider-widget.php:134
+#: widgets/ze-featured-gallery-widget.php:178
+#: widgets/ze-recent-posts-widget.php:147 widgets/ze-post-tabs-widget.php:243
+msgid "Display post date?"
+msgstr ""
+"Показать дату публикации?\n"
+
+#: widgets/ze-popular-post-slider-widget.php:138
+#: widgets/ze-recent-posts-widget.php:157 widgets/ze-post-tabs-widget.php:253
+msgid "Display Post Category"
+msgstr "Показать категорию сообщений"
+
+#: widgets/ze-popular-post-slider-widget.php:142
+#: widgets/ze-recent-posts-widget.php:150 widgets/ze-post-tabs-widget.php:246
+msgid "Display Excerpt"
+msgstr ""
+"Показать выдержку\n"
+
+#: widgets/ze-popular-post-slider-widget.php:145
+#: widgets/ze-recent-posts-widget.php:128
+msgid "Select Image Size :"
+msgstr ""
+"Выберите размер изображения:\n"
+
+#: widgets/ze-video-sidebar-widget.php:8
+msgid "Youtube & Vimeo Video Sidebar widget."
+msgstr ""
+"Виджет виджета видео Youtube & Vimeo.\n"
+
+#: widgets/ze-video-sidebar-widget.php:9
+msgid "ZE Video Sidebar"
+msgstr ""
+"Боковая панель видео ZE\n"
+
+#: widgets/ze-video-sidebar-widget.php:18
+msgid "Video Sidebar"
+msgstr ""
+"Боковая панель видео\n"
+
+#: widgets/ze-video-sidebar-widget.php:69
+msgid "Enter Your Video Url:"
+msgstr ""
+"Введите свой видеоролик:\n"
+
+#: widgets/ze-video-sidebar-widget.php:76
+msgid "Width :"
+msgstr ""
+"Ширина:\n"
+
+#: widgets/ze-facebook-like-box.php:112
+msgid "Facebook Page Name :"
+msgstr ""
+"Название страницы:\n"
+
+#: widgets/ze-facebook-like-box.php:112
+msgid " Eg: www.facebook.com/Itobuz/ So your page name would be : "
+msgstr ""
+"Например: www.facebook.com/Itobuz/ Таким образом, ваше имя страницы будет:\n"
+
+#: widgets/ze-facebook-like-box.php:117
+msgid "Show Friends Faces"
+msgstr ""
+"Показать друзей\n"
+
+#: widgets/ze-facebook-like-box.php:121
+msgid "Adapt to plugin container width"
+msgstr ""
+"Адаптация к ширине контейнера плагина\n"
+
+#: widgets/ze-facebook-like-box.php:125
+msgid "Use Small Header"
+msgstr ""
+"Использовать малый заголовок\n"
+
+#: widgets/ze-facebook-like-box.php:129
+msgid "Hide Cover Photo"
+msgstr ""
+"Скрыть обложку\n"
+
+#: widgets/ze-facebook-like-box.php:133
+msgid "Width:"
+msgstr ""
+"Ширина:\n"
+
+#: widgets/ze-facebook-like-box.php:137
+msgid "Height:"
+msgstr ""
+"Высота:\n"
+
+#: widgets/ze-facebook-like-box.php:141
+msgid "Select Tabs to be Shown"
+msgstr ""
+"Выберите вкладки, которые будут показаны\n"
+
+#: widgets/ze-facebook-like-box.php:143
+msgid "Show Timeline"
+msgstr ""
+"Показать хронологию\n"
+
+#: widgets/ze-facebook-like-box.php:147
+msgid "Show Messages"
+msgstr ""
+"Показать сообщения\n"
+
+#: widgets/ze-facebook-like-box.php:151
+msgid "Show Events"
+msgstr ""
+"Показать события\n"
+
+#: widgets/ze-featured-gallery-widget.php:135
+msgid "From the Blog"
+msgstr ""
+"Из блога\n"
+
+#: widgets/ze-featured-gallery-widget.php:165
+msgid "Display post Title"
+msgstr ""
+"Показать сообщение\n"
+
+#: widgets/ze-featured-gallery-widget.php:169
+msgid "Display post Thumbnail?"
+msgstr ""
+"Показать сообщение Thumbnail?\n"
+
+#: widgets/ze-featured-gallery-widget.php:174
+msgid "Display post author Name"
+msgstr ""
+"Показать автора сообщения\n"
+
+#: widgets/ze-featured-gallery-widget.php:182
+msgid "Display post excerpt"
+msgstr ""
+"Показать выдержку из выписки\n"
+
+#: widgets/ze-featured-gallery-widget.php:186
+msgid "Slider ON :"
+msgstr "Ползунок ВКЛ:"
+
+#: widgets/ze-featured-gallery-widget.php:190
+msgid "Slider OFF :"
+msgstr "Ползунок ВЫКЛ:"
+
+#: widgets/ze-featured-gallery-widget.php:212
+msgid "Category:"
+msgstr ""
+"Категория:\n"
+
+#: widgets/ze-featured-gallery-widget.php:220
+#: widgets/ze-popular-tags-widget.php:128
+msgid "Entet text to be link:"
+msgstr ""
+"Введите текст для ссылки:\n"
+
+#: widgets/ze-featured-gallery-widget.php:227
+#: widgets/ze-popular-tags-widget.php:135
+msgid "Enter Custom link:"
+msgstr "Введите пользовательскую ссылку:"
+
+#: widgets/ze-flicker-slider-widget.php:8
+msgid "Display your latest Flickr photos"
+msgstr ""
+"Покажите свои последние фотографии Flickr\n"
+
+#: widgets/ze-flicker-slider-widget.php:10
+msgid "ZE Flickr Slider Widget"
+msgstr ""
+"ZE Flickr Slider Widget\n"
+
+#: widgets/ze-flicker-slider-widget.php:95
+msgid "Flickr User ID:"
+msgstr ""
+"Flickr Идентификатор пользователя:\n"
+
+#: widgets/ze-flicker-slider-widget.php:100
+msgid "No. of Photos:"
+msgstr ""
+"Количество фотографий:\n"
+
+#: widgets/ze-flicker-slider-widget.php:106
+msgid "No. of Items per Slide:"
+msgstr ""
+"Количество элементов на слайде:\n"
+
+#: widgets/ze-recent-poduct-slider.php:111
+msgid "Number of Product to show:"
+msgstr ""
+"Количество продуктов для показа:\n"
+
+#: widgets/ze-recent-poduct-slider.php:115
+msgid "Display Product Image ?"
+msgstr ""
+"Показать изображение продукта?\n"
+
+#: widgets/ze-popular-tags-widget.php:11
+msgid "ZE Tag Cloud"
+msgstr "Облако тегов ZE"
+
+#: widgets/ze-popular-tags-widget.php:19
+msgid "ZE Tags"
+msgstr "Теги ZE"
+
+#: widgets/ze-popular-tags-widget.php:122
+msgid "Number of Tag show:"
+msgstr "Количество показа тегов:"
+
+#: widgets/ze-recent-posts-widget.php:8
+msgid "ZE Recent Posts Widget"
+msgstr "ZE Последние сообщения Widget"
+
+#: widgets/ze-recent-posts-widget.php:17
+msgid "Recent Posts"
+msgstr ""
+"Недавние Посты\n"
+
+#: widgets/ze-recent-posts-widget.php:18 widgets/ze-post-tabs-widget.php:24
+msgid "post-thumb-widget"
+msgstr "post-thumb-widget"
+
+#: widgets/ze-recent-posts-widget.php:125
+msgid "Display Title"
+msgstr "Заголовок отображения"
+
+#: widgets/ze-recent-posts-widget.php:153 widgets/ze-post-tabs-widget.php:249
+msgid "Display Thumbanil"
+msgstr "Отображать миниатюру"
+
+#: widgets/ze-post-tabs-widget.php:9
+msgid "ZE Posts Tabs Widget"
+msgstr ""
+"ZE Posts Вкладки Виджет\n"
+
+#: widgets/ze-post-tabs-widget.php:21
+msgid "Popular Posts"
+msgstr "популярные посты"
+
+#: widgets/ze-post-tabs-widget.php:227
+msgid "Popular Post Title:"
+msgstr "Популярное сообщение Заголовок:"
+
+#: widgets/ze-post-tabs-widget.php:230
+msgid "Recent Post Title:"
+msgstr "Последние сообщения:"
+
+#: widgets/ze-post-tabs-widget.php:233
+msgid "Recent commented Post Title:"
+msgstr "Недавно прокомментировал Заголовок сообщения:"
+
+#: widgets/ze-post-tabs-widget.php:236
+msgid "Images Size:"
+msgstr "Размер изображения:"
+
+#: widgets/ze-post-tabs-widget.php:257
+msgid "Display Comment Count"
+msgstr "Количество комментариев"
+
+#. Name of the plugin
+msgid "Ze Widgets"
+msgstr "Ze Widgets"
+
+#. Description of the plugin
+msgid "Itobuz common theme Widgets."
+msgstr "Итобуз общей темы Виджеты."
+
+#. URI of the plugin
+#. Author URI of the plugin
+msgid "http://www.0efforthemes.com"
+msgstr "http://www.0efforthemes.com"
+
+#. Author of the plugin
+msgid "0effortthemes"
+msgstr "0effortthemes"

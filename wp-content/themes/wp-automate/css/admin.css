@@ -1,0 +1,96 @@
+.el-stop
+{
+	font-size:20px;
+}
+.el-stop.black
+{
+	color:#000000;
+
+}
+.el-stop.blue
+{
+	color:#0000ff;
+}
+.el-stop.red
+{
+	color:#ff0000;
+}
+
+.el-stop.custom
+{
+	color:transparent;
+	border: 1px solid #cccccc;
+}
+#theme_options-opt-under-construction-page li
+{
+	width: 33%!important;
+	display: inline-block;
+}
+#theme_options-opt-under-construction-page label
+{
+	width: 75%!important;
+	display: inline-block;
+}
+.no-display
+{
+	display: none;
+}
+.wpautomate-logo {
+    float: right;
+}
+.wpautomate-welcome.about-text {
+    margin: 0;
+}
+.wpautomate-welcome h1 {
+    display: inline-block;
+    margin: 0;
+    font-size: 50px;
+}
+.wpautomate-logo .logo {
+    text-align: center;
+    background-color: #ffffff;
+    padding: 40px 15px;
+}
+
+.wpautomate-logo .info {
+    text-align: center;
+    background-color: #00A2E3;
+    color: #ffffff;
+}
+#theme_options-opt-pagination-style li.redux-image-select
+{
+	display: block;
+}
+.display_header h2
+{
+	display: block !important;
+}
+.display_header span
+{
+	display: block !important;
+	float: left;
+}
+.text-left
+{
+  text-align: left;
+}
+
+/*.font_list_wrapper {
+	overflow-y: auto;
+	height: 500px;
+	padding: 10px 20px 20px;
+	margin: 20px 0;
+	background: #fff;
+}
+
+.google_font_list_item {
+	width: 50%;
+	display: inline-block;
+	margin: 10px 0;
+}
+
+@media screen and (min-width: 992px) {
+	.google_font_list_item {
+		width: 20%;
+	}
+}*/

@@ -1,0 +1,4612 @@
+# Copyright (C) 2017 searchly
+# This file is distributed under the same license as the searchly package.
+msgid ""
+msgstr ""
+"Project-Id-Version: searchly\n"
+"Report-Msgid-Bugs-To: http://0effortthemes.com/support\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2017-01-31 18:37+0530\n"
+"Last-Translator: \n"
+"Language-Team: 0effortthemes <0effortthemes@itobuz.com>\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"POT-Creation-Date: \n"
+"X-Generator: Poedit 1.5.4\n"
+"Language: ru_RU\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: wp-content/themes/searchly/404.php:23,
+#: wp-content/themes/searchly/footer.php:67,
+#: wp-content/themes/searchly/footer.php:77,
+#: wp-content/themes/searchly/functions.php:351,
+#: wp-content/themes/searchly/functions.php:398,
+#: wp-content/themes/searchly/functions.php:1079,
+#: wp-content/themes/searchly/header.php:19,
+#: wp-content/themes/searchly/header.php:28,
+#: wp-content/themes/searchly/header.php:33,
+#: wp-content/themes/searchly/inc/template-tags.php:83,
+#: wp-content/themes/searchly/inc/template-tags.php:100,
+#: wp-content/themes/searchly/template-parts/content-single-service.php:11,
+#: wp-content/themes/searchly/template-parts/content-single-team.php:38,
+#: wp-content/themes/searchly/template-parts/content-single-team.php:66,
+#: wp-content/themes/searchly/template-parts/content-single-team.php:69,
+#: wp-content/themes/searchly/template-parts/content-single-team.php:71,
+#: wp-content/themes/searchly/template-parts/content-single-team.php:80,
+#: wp-content/themes/searchly/template-parts/content-single-team.php:83,
+#: wp-content/themes/searchly/template-parts/content-single-team.php:85,
+#: wp-content/themes/searchly/template-parts/content-single-team.php:94,
+#: wp-content/themes/searchly/template-parts/content-single-team.php:97,
+#: wp-content/themes/searchly/template-parts/content-single-team.php:99,
+#: wp-content/themes/searchly/template-parts/content-single-team.php:108,
+#: wp-content/themes/searchly/template-parts/content-single-team.php:111,
+#: wp-content/themes/searchly/template-parts/content-single-team.php:113,
+#: wp-content/themes/searchly/woocommerce/cart/cart-totals.php:74,
+#: wp-content/themes/searchly/woocommerce/cart/cart.php:71,
+#: wp-content/themes/searchly/woocommerce/cart/shipping-calculator.php:65,
+#: wp-content/themes/searchly/woocommerce/checkout/payment-method-box.php:24,
+#: wp-content/themes/searchly/woocommerce/checkout/payment-method.php:26,
+#: wp-content/themes/searchly/woocommerce/order/order-details.php:57,
+#: wp-content/themes/searchly/woocommerce/order/order-details.php:58,
+#: wp-content/themes/searchly/woocommerce/single-product/product-image.php:48,
+#: wp-content/themes/searchly/woocommerce/single-product/product-image.php:51,
+#: wp-content/themes/searchly/woocommerce/single-product/tabs/additional-information.php:29,
+#: wp-content/themes/searchly/woocommerce/single-product/tabs/description.php:29
+msgid "%s"
+msgstr " %s  "
+
+#: wp-content/themes/searchly/404.php:25
+msgid "Back to HOME"
+msgstr "Вернуться на главную "
+
+#: wp-content/themes/searchly/admin/options-init.php:115
+msgid "Theme Information 1"
+msgstr "Тема Информация 1 "
+
+#: wp-content/themes/searchly/admin/options-init.php:116,
+#: wp-content/themes/searchly/admin/options-init.php:121
+msgid "<p>This is the tab content, HTML is allowed.</p>"
+msgstr "<Р> Это содержимое вкладки, HTML допускается. </ P> "
+
+#: wp-content/themes/searchly/admin/options-init.php:120
+msgid "Theme Information 2"
+msgstr "Тема Информация 2 "
+
+#: wp-content/themes/searchly/admin/options-init.php:127
+msgid "<p>This is the sidebar content, HTML is allowed.</p>"
+msgstr "<Р> Это содержание боковой панели, HTML разрешен. </ P> "
+
+#: wp-content/themes/searchly/admin/options-init.php:144
+msgid "General Settings"
+msgstr "Общие настройки "
+
+#: wp-content/themes/searchly/admin/options-init.php:146
+msgid "Basic fields as subsections."
+msgstr "Основные поля как подразделов. "
+
+#: wp-content/themes/searchly/admin/options-init.php:154
+msgid "Logo & Favicon"
+msgstr "Логотип и Favicon "
+
+#: wp-content/themes/searchly/admin/options-init.php:163
+msgid "Add/Edit Logo"
+msgstr "Добавить / изменить логотип "
+
+#: wp-content/themes/searchly/admin/options-init.php:169
+msgid "Add/Edit Favicon"
+msgstr "Добавить / редактировать Favicon "
+
+#: wp-content/themes/searchly/admin/options-init.php:174,
+#: wp-content/themes/searchly/functions.php:1044
+msgid "Search"
+msgstr "Поиск "
+
+#: wp-content/themes/searchly/admin/options-init.php:175
+msgid "Add search option to menu."
+msgstr "Добавить опцию поиска в меню. "
+
+#: wp-content/themes/searchly/admin/options-init.php:182
+msgid "Site Loader"
+msgstr "Загрузчик сайта   "
+
+#: wp-content/themes/searchly/admin/options-init.php:190
+msgid "Site Loader Settings"
+msgstr "Загрузчик сайта Настройки   "
+
+#: wp-content/themes/searchly/admin/options-init.php:197
+msgid "Loader Background Color"
+msgstr "Цвет фона погрузчик "
+
+#: wp-content/themes/searchly/admin/options-init.php:216
+msgid "Predefined CSS Loader"
+msgstr "Предопределенные CSS Погрузчик"
+
+#: wp-content/themes/searchly/admin/options-init.php:217
+msgid "All Css loader has been taken fron Spinkit"
+msgstr "Все Css погрузчик было принято Фрон Spinkit "
+
+#: wp-content/themes/searchly/admin/options-init.php:235
+msgid "Site Loader Image"
+msgstr "Сайт погрузчик Изображение "
+
+#: wp-content/themes/searchly/admin/options-init.php:242
+msgid "Custom CSS Code for Loader"
+msgstr "Пользовательский код CSS для погрузчика"
+
+#: wp-content/themes/searchly/admin/options-init.php:243,
+#: wp-content/themes/searchly/admin/options-init.php:1242
+msgid "Paste your CSS code here."
+msgstr "Вставьте код CSS здесь. "
+
+#: wp-content/themes/searchly/admin/options-init.php:251
+msgid "Custom HTML Code for Loader"
+msgstr "Пользовательские HTML код для погрузчика "
+
+#: wp-content/themes/searchly/admin/options-init.php:252
+msgid "Paste your HTML code here."
+msgstr "Вставьте ваш HTML код здесь."
+
+#: wp-content/themes/searchly/admin/options-init.php:268
+msgid "Banner Options"
+msgstr "Баннер Опции "
+
+#: wp-content/themes/searchly/admin/options-init.php:275
+msgid "Home Page banner"
+msgstr "Баннер Главная страница "
+
+#: wp-content/themes/searchly/admin/options-init.php:286,
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:154
+msgid "Static Banner"
+msgstr "Статический баннер "
+
+#: wp-content/themes/searchly/admin/options-init.php:294
+msgid "Home Page Static Banner"
+msgstr "Главная страница Статический Баннер "
+
+#: wp-content/themes/searchly/admin/options-init.php:299,
+#: wp-content/themes/searchly/admin/options-init.php:901,
+#: wp-content/themes/searchly/admin/options-init.php:937,
+#: wp-content/themes/searchly/admin/options-init.php:986,
+#: wp-content/themes/searchly/admin/options-init.php:1047,
+#: wp-content/themes/searchly/admin/options-init.php:1097,
+#: wp-content/themes/searchly/admin/options-init.php:1277
+msgid "Banner Text"
+msgstr "Текст баннера "
+
+#: wp-content/themes/searchly/admin/options-init.php:318
+msgid "Home Page slider"
+msgstr "слайдер Главная страница "
+
+#: wp-content/themes/searchly/admin/options-init.php:325
+msgid "Slider shortcode"
+msgstr "Шорткод слайдера  "
+
+#: wp-content/themes/searchly/admin/options-init.php:342
+msgid "Header Options"
+msgstr "Header параметры "
+
+#: wp-content/themes/searchly/admin/options-init.php:343
+msgid ""
+"Header Settings can be overridden by indiviual page. This option will work "
+"for the basic pages of wordpress like : Category, Single Posts etc."
+msgstr ""
+"Параметры заголовка могут быть перекрыты indiviual страницы. Эта опция будет "
+"работать для основных страниц WordPress, как: Категория, холостая сообщений "
+"и т.д. "
+
+#: wp-content/themes/searchly/admin/options-init.php:350
+msgid "Header Info Text for Header Option 4 & 5"
+msgstr "Заголовок Info Текст для заголовка Вариант 4 & 5 "
+
+#: wp-content/themes/searchly/admin/options-init.php:355
+msgid "Header Info Phone No. for Header Option 4 & 5"
+msgstr "Заголовок Инфо Телефон Номер для заголовка Вариант 4 & 5 "
+
+#: wp-content/themes/searchly/admin/options-init.php:360
+msgid "Sticky Menu"
+msgstr "Sticky меню "
+
+#: wp-content/themes/searchly/admin/options-init.php:369
+msgid "Header Styles"
+msgstr "Стили заголовка "
+
+#: wp-content/themes/searchly/admin/options-init.php:387
+msgid "Footer Options"
+msgstr "Footer опции "
+
+#: wp-content/themes/searchly/admin/options-init.php:396
+msgid "Show Logo in footer"
+msgstr "Показать логотип в колонтитуле "
+
+#: wp-content/themes/searchly/admin/options-init.php:404,
+#: wp-content/themes/searchly/admin/options-init.php:412,
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:248
+msgid "Footer Logo"
+msgstr "Footer Logo "
+
+#: wp-content/themes/searchly/admin/options-init.php:425
+msgid "Footer Text"
+msgstr "текст нижнего колонтитула"
+
+#: wp-content/themes/searchly/admin/options-init.php:426
+msgid "Paste your Footer Text here."
+msgstr "Вставьте ваш текст колонтитула здесь. "
+
+#: wp-content/themes/searchly/admin/options-init.php:434
+msgid "Footer Copyright Text"
+msgstr "сноска авторских прав Текст "
+
+#: wp-content/themes/searchly/admin/options-init.php:435
+msgid "Will show only when value is set"
+msgstr "Покажет только тогда, когда значение установлено "
+
+#: wp-content/themes/searchly/admin/options-init.php:442
+msgid "Footer Widget Options"
+msgstr "Footer Параметры Widget "
+
+#: wp-content/themes/searchly/admin/options-init.php:450
+msgid "Footer Widget Area Background Image"
+msgstr "Footer Widget Площадь фоновое изображение "
+
+#: wp-content/themes/searchly/admin/options-init.php:451
+msgid ""
+"Only appear when you add any widgets in footer section,Can be overridden by "
+"page settings"
+msgstr ""
+"Только появляются, когда вы добавляете любые виджеты в разделе колонтитула, "
+"может быть перекрыто настройками страницы "
+
+#: wp-content/themes/searchly/admin/options-init.php:456
+msgid "Four Column Footer Widget"
+msgstr "Четыре колонки Footer Widget "
+
+#: wp-content/themes/searchly/admin/options-init.php:457,
+#: wp-content/themes/searchly/admin/options-init.php:467
+msgid "Add widget areas name"
+msgstr "Добавить виджет имя Зоны "
+
+#: wp-content/themes/searchly/admin/options-init.php:459,
+#: wp-content/themes/searchly/admin/options-init.php:469
+msgid "Add New Widget Area"
+msgstr "Добавить новый виджет Площадь "
+
+#: wp-content/themes/searchly/admin/options-init.php:466
+msgid "Three Column Footer Widget"
+msgstr "Три колонки Footer Widget "
+
+#: wp-content/themes/searchly/admin/options-init.php:477,
+#: wp-content/themes/searchly/inc/metabox/metabox-post.php:18
+msgid "Posts Options"
+msgstr "Сообщения Опции "
+
+#: wp-content/themes/searchly/admin/options-init.php:485
+msgid "Author"
+msgstr "Автор "
+
+#: wp-content/themes/searchly/admin/options-init.php:491
+msgid "Category"
+msgstr "категория "
+
+#: wp-content/themes/searchly/admin/options-init.php:498,
+#: wp-content/themes/searchly/inc/template-tags.php:74
+msgid "Comments"
+msgstr "Комментарии "
+
+#: wp-content/themes/searchly/admin/options-init.php:504
+msgid "Tags"
+msgstr "Тэги "
+
+#: wp-content/themes/searchly/admin/options-init.php:511,
+#: wp-content/themes/searchly/woocommerce/myaccount/my-orders.php:26
+msgid "Date"
+msgstr "Дата  "
+
+#: wp-content/themes/searchly/admin/options-init.php:518
+msgid "Date Format Settings"
+msgstr "Настройки Формат даты "
+
+#: wp-content/themes/searchly/admin/options-init.php:525
+msgid "Date Format"
+msgstr "Формат даты "
+
+#: wp-content/themes/searchly/admin/options-init.php:543
+msgid "Social Links"
+msgstr "Социальные ссылки "
+
+#: wp-content/themes/searchly/admin/options-init.php:555
+msgid "Social Media One"
+msgstr "Social Media One  "
+
+#: wp-content/themes/searchly/admin/options-init.php:561
+msgid "Social One"
+msgstr "социальный "
+
+#: wp-content/themes/searchly/admin/options-init.php:568
+msgid "Social One Title"
+msgstr "Социальный Название "
+
+#: wp-content/themes/searchly/admin/options-init.php:569
+msgid "Please enter the title for Social One"
+msgstr "Пожалуйста, введите название для социальной One "
+
+#: wp-content/themes/searchly/admin/options-init.php:574
+msgid "Social One URL"
+msgstr "Социальный URL "
+
+#: wp-content/themes/searchly/admin/options-init.php:575
+msgid "Please enter your social one page"
+msgstr "Пожалуйста, введите ваш социальный одну страницу "
+
+#: wp-content/themes/searchly/admin/options-init.php:581,
+#: wp-content/themes/searchly/admin/options-init.php:635,
+#: wp-content/themes/searchly/admin/options-init.php:690,
+#: wp-content/themes/searchly/admin/options-init.php:744,
+#: wp-content/themes/searchly/admin/options-init.php:799,
+#: wp-content/themes/searchly/admin/options-init.php:854
+msgid "Social Icons"
+msgstr "Социальные иконки "
+
+#: wp-content/themes/searchly/admin/options-init.php:582,
+#: wp-content/themes/searchly/admin/options-init.php:636,
+#: wp-content/themes/searchly/admin/options-init.php:691,
+#: wp-content/themes/searchly/admin/options-init.php:745,
+#: wp-content/themes/searchly/admin/options-init.php:800,
+#: wp-content/themes/searchly/admin/options-init.php:855
+msgid "Selected Icon will be shown in called sections"
+msgstr "Выбранный значок будет отображаться в секциях, называемых "
+
+#: wp-content/themes/searchly/admin/options-init.php:610
+msgid "Social Media Two"
+msgstr "Социальные медиа Два "
+
+#: wp-content/themes/searchly/admin/options-init.php:615
+msgid "Social Two"
+msgstr "Два социального "
+
+#: wp-content/themes/searchly/admin/options-init.php:622
+msgid "Social Two Title"
+msgstr "Социальный Два Название "
+
+#: wp-content/themes/searchly/admin/options-init.php:623
+msgid "Please enter the title for Social Two"
+msgstr "Пожалуйста, введите название для социальной Two "
+
+#: wp-content/themes/searchly/admin/options-init.php:628
+msgid "Social Two URL"
+msgstr "Социальный Два URL "
+
+#: wp-content/themes/searchly/admin/options-init.php:629
+msgid "Please enter your social two page"
+msgstr "Пожалуйста, введите свои социальные две страницы "
+
+#: wp-content/themes/searchly/admin/options-init.php:664
+msgid "Social Media Three"
+msgstr "Три социальных медиа "
+
+#: wp-content/themes/searchly/admin/options-init.php:670
+msgid "Social Three"
+msgstr "Социальная Три "
+
+#: wp-content/themes/searchly/admin/options-init.php:677
+msgid "Social Three Title"
+msgstr "Социальный Три Название "
+
+#: wp-content/themes/searchly/admin/options-init.php:678
+msgid "Please enter the title for Social Three"
+msgstr "Пожалуйста, введите название для социальной тройки "
+
+#: wp-content/themes/searchly/admin/options-init.php:683
+msgid "Social Three URL"
+msgstr "Социальный Три URL "
+
+#: wp-content/themes/searchly/admin/options-init.php:684,
+#: wp-content/themes/searchly/admin/options-init.php:738,
+#: wp-content/themes/searchly/admin/options-init.php:793,
+#: wp-content/themes/searchly/admin/options-init.php:848
+msgid "Please enter your social three page"
+msgstr "Пожалуйста, введите свои социальные три страницы "
+
+#: wp-content/themes/searchly/admin/options-init.php:719
+msgid "Social Media Four"
+msgstr "Социальные медиа Четыре"
+
+#: wp-content/themes/searchly/admin/options-init.php:724
+msgid "Social Four"
+msgstr "Социальная Четыре "
+
+#: wp-content/themes/searchly/admin/options-init.php:731
+msgid "Social Four Title"
+msgstr "Социальная Четыре Название "
+
+#: wp-content/themes/searchly/admin/options-init.php:732
+msgid "Please enter the title for Social Four"
+msgstr "Пожалуйста, введите название для социальной четверки "
+
+#: wp-content/themes/searchly/admin/options-init.php:737
+msgid "Social Four URL"
+msgstr "URL социального Четыре "
+
+#: wp-content/themes/searchly/admin/options-init.php:774
+msgid "Social Media Five"
+msgstr "Социальные медиа Пять "
+
+#: wp-content/themes/searchly/admin/options-init.php:779
+msgid "Social Five"
+msgstr "Социальная Пять "
+
+#: wp-content/themes/searchly/admin/options-init.php:786
+msgid "Social Five Title"
+msgstr "Социальная Пять Название "
+
+#: wp-content/themes/searchly/admin/options-init.php:787
+msgid "Please enter the title for Social five"
+msgstr "Пожалуйста, введите название для социальных пяти "
+
+#: wp-content/themes/searchly/admin/options-init.php:792
+msgid "Social Five URL"
+msgstr "Социальный Пять URL "
+
+#: wp-content/themes/searchly/admin/options-init.php:829
+msgid "Social Media Six"
+msgstr "Социальные медиа Шесть "
+
+#: wp-content/themes/searchly/admin/options-init.php:834
+msgid "Social Six"
+msgstr "Социальный Шесть "
+
+#: wp-content/themes/searchly/admin/options-init.php:841
+msgid "Social Six Title"
+msgstr "Социальный Шесть Название "
+
+#: wp-content/themes/searchly/admin/options-init.php:842
+msgid "Please enter the title for Social six"
+msgstr "Пожалуйста, введите название для социальных шести "
+
+#: wp-content/themes/searchly/admin/options-init.php:847
+msgid "Social Six URL"
+msgstr "Социальный Шесть URL "
+
+#: wp-content/themes/searchly/admin/options-init.php:888
+msgid "404 Page Settings"
+msgstr "Настройки страниц "
+
+#: wp-content/themes/searchly/admin/options-init.php:896
+msgid "Banner Image for 404"
+msgstr "Изображение баннера для 404 "
+
+#: wp-content/themes/searchly/admin/options-init.php:912
+msgid "Page Text"
+msgstr "Текст страницы "
+
+#: wp-content/themes/searchly/admin/options-init.php:913
+msgid "Oops! That page can&rsquo;t be found."
+msgstr "Oops! Это страница не может быть найденa. "
+
+#: wp-content/themes/searchly/admin/options-init.php:924
+msgid "Service Page Settings"
+msgstr "Служба параметров Page "
+
+#: wp-content/themes/searchly/admin/options-init.php:932
+msgid "Banner Image for Service Details Page"
+msgstr "Изображение баннера для обслуживания деталей Страница "
+
+#: wp-content/themes/searchly/admin/options-init.php:938
+msgid "Service Details Banner Text"
+msgstr "Сервис Подробнее Баннер Текст "
+
+#: wp-content/themes/searchly/admin/options-init.php:948
+msgid "Service Page Sidebar"
+msgstr "Сервис Page Боковая панель "
+
+#: wp-content/themes/searchly/admin/options-init.php:949
+msgid "sidebar settings for service details page"
+msgstr "Боковая панель настроек для обслуживания деталей страницы "
+
+#: wp-content/themes/searchly/admin/options-init.php:973
+msgid "Blog Page Settings"
+msgstr "Настройки Блог Страница "
+
+#: wp-content/themes/searchly/admin/options-init.php:981
+msgid "Banner Image for Blog Page"
+msgstr "Изображение баннера для блога Страница "
+
+#: wp-content/themes/searchly/admin/options-init.php:987
+msgid "Blog Page Banner Text"
+msgstr "Блог Страница Текст баннера "
+
+#: wp-content/themes/searchly/admin/options-init.php:1008
+msgid "Blog Page Sidebar"
+msgstr "Блог страницу Боковая панель "
+
+#: wp-content/themes/searchly/admin/options-init.php:1009
+msgid "sidebar settings for blog details page"
+msgstr "Боковая панель настроек для получения более подробной странице блога "
+
+#: wp-content/themes/searchly/admin/options-init.php:1033
+msgid "Single Post Settings"
+msgstr "Одиночные постнастройки "
+
+#: wp-content/themes/searchly/admin/options-init.php:1041
+msgid "Banner Image for Single Post"
+msgstr "Изображение баннера для одноместного сообщение "
+
+#: wp-content/themes/searchly/admin/options-init.php:1042,
+#: wp-content/themes/searchly/admin/options-init.php:1048,
+#: wp-content/themes/searchly/admin/options-init.php:1060
+msgid "this can be overridden by the indiviual post settings"
+msgstr "это может быть перекрыто с помощью indiviual настройки почтовых "
+
+#: wp-content/themes/searchly/admin/options-init.php:1049
+msgid "Single Post Banner Text"
+msgstr "Одно сообщение Banner Text "
+
+#: wp-content/themes/searchly/admin/options-init.php:1059
+msgid "Single Post Sidebar"
+msgstr "Одно сообщение Боковая панель "
+
+#: wp-content/themes/searchly/admin/options-init.php:1083
+msgid "Single Team Settings"
+msgstr "Одиночные Настройки команд "
+
+#: wp-content/themes/searchly/admin/options-init.php:1091
+msgid "Banner Image for Single Team"
+msgstr "Изображение баннера для одной команды "
+
+#: wp-content/themes/searchly/admin/options-init.php:1098
+msgid "Single Team Banner Text"
+msgstr "Single Team Bannertext "
+
+#: wp-content/themes/searchly/admin/options-init.php:1108
+msgid "Show Other Member"
+msgstr "Показать остальные члены "
+
+#: wp-content/themes/searchly/admin/options-init.php:1121
+msgid "Styling Option"
+msgstr "Стайлинг Опция "
+
+#: wp-content/themes/searchly/admin/options-init.php:1129
+msgid "H1 Font, size and color"
+msgstr "H1 шрифт, размер и цвет "
+
+#: wp-content/themes/searchly/admin/options-init.php:1139,
+#: wp-content/themes/searchly/admin/options-init.php:1157,
+#: wp-content/themes/searchly/admin/options-init.php:1174,
+#: wp-content/themes/searchly/admin/options-init.php:1191,
+#: wp-content/themes/searchly/admin/options-init.php:1208,
+#: wp-content/themes/searchly/admin/options-init.php:1224
+msgid "Typography option with each property can be called individually."
+msgstr "Опция Книгопечатание каждое свойство можно назвать индивидуально.  "
+
+#: wp-content/themes/searchly/admin/options-init.php:1147
+msgid "H2 Font, size and color"
+msgstr "H2 шрифт, размер и цвет "
+
+#: wp-content/themes/searchly/admin/options-init.php:1164
+msgid "H3 Font, size and color"
+msgstr "H3 шрифт, размер и цвет "
+
+#: wp-content/themes/searchly/admin/options-init.php:1181
+msgid "H4 Font, size and color"
+msgstr "H4 шрифт, размер и цвет "
+
+#: wp-content/themes/searchly/admin/options-init.php:1198
+msgid "H5 Font, size and color"
+msgstr "H5 шрифт, размер и цвет "
+
+#: wp-content/themes/searchly/admin/options-init.php:1214
+msgid "H6 Font, size and color"
+msgstr "H6 шрифт, размер и цвет "
+
+#: wp-content/themes/searchly/admin/options-init.php:1233
+msgid "Custom Codes"
+msgstr "Настраиваемый код "
+
+#: wp-content/themes/searchly/admin/options-init.php:1241
+msgid "CSS Code"
+msgstr "CSS код "
+
+#: wp-content/themes/searchly/admin/options-init.php:1251
+msgid "Javascript Code"
+msgstr "Javascript код "
+
+#: wp-content/themes/searchly/admin/options-init.php:1252
+msgid "Paste your Javascript code here."
+msgstr "Вставьте код Javascript здесь. "
+
+#: wp-content/themes/searchly/admin/options-init.php:1262
+msgid "Shop Settings"
+msgstr "Настройки Магазин "
+
+#: wp-content/themes/searchly/admin/options-init.php:1271
+msgid "Banner Image for Shop Page"
+msgstr "Изображение баннера для магазина Page "
+
+#: wp-content/themes/searchly/admin/options-init.php:1278
+msgid "Shop Page Banner Text"
+msgstr "Магазин страницы Текст баннера "
+
+#: wp-content/themes/searchly/admin/options-init.php:1289
+msgid "Cart in Top Menu"
+msgstr "Корзина в верхнем меню "
+
+#: wp-content/themes/searchly/admin/options-init.php:1298
+msgid "Cart Menu Option For Top Menu"
+msgstr "Корзина меню опций для главного меню "
+
+#: wp-content/themes/searchly/admin/options-init.php:1305
+msgid "Cart Menu Options"
+msgstr "Опции меню Корзина "
+
+#: wp-content/themes/searchly/admin/options-init.php:1323
+msgid "Catalogue Mode"
+msgstr "Режим Каталог "
+
+#: wp-content/themes/searchly/admin/options-init.php:1332
+msgid "Number of products in shop page"
+msgstr "Количество товаров в магазине странице "
+
+#: wp-content/themes/searchly/admin/options-init.php:1340
+msgid "Grid Column"
+msgstr "Сетка колонн "
+
+#: wp-content/themes/searchly/admin/options-init.php:1354
+msgid "Shop Page Layout"
+msgstr "Магазин Макет страницы "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/extension_wbc_importer.php:259
+msgid "Demo Already Imported"
+msgstr "Демо-версия уже импортирована "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/extension_wbc_importer.php:286,
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/extension_wbc_importer.php:288
+msgid "Demo Importer"
+msgstr "Demo Импортер "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/extension_wbc_importer.php:293
+msgid ""
+"It will import the demo contents and set the HOME page [ Please install the "
+"required Plugins before doing it ]"
+msgstr ""
+"Он будет импортировать демо содержимое и установите домашняя страница "
+"[Пожалуйста, установите необходимые плагины, прежде чем делать его] "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/parsers.php:36
+msgid "%s : %s %s "
+msgstr "%s- %s %s   "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/parsers.php:43,
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/parsers.php:82,
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/parsers.php:90
+msgid "There was an error when reading this WXR file"
+msgstr "Произошла ошибка при чтении файла WXR "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/parsers.php:44
+msgid ""
+"Details are shown above. The importer will now try again with a different "
+"parser..."
+msgstr ""
+"Подробности приведены выше. Сейчас попробуем еще раз с другим парсером ... "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/parsers.php:94,
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/parsers.php:99,
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/parsers.php:291,
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/parsers.php:477
+msgid ""
+"This does not appear to be a WXR file, missing/invalid WXR version number"
+msgstr ""
+"По всей видимости это не WXR-файл, отсутствует или указана недействующий "
+"номер версии WRX "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/radium-importer.php:233
+msgid ""
+"The XML file containing the dummy content is not available or could not be "
+"read .. You might want to try to set the file permission to chmod 755.<br/"
+">If this doesn't work please use the Wordpress importer and import the XML "
+"file (should be located in your download .zip: Sample Content folder) "
+"manually "
+msgstr ""
+"Файл XML, содержащий фиктивный контент недоступен или не может быть "
+"прочитан .. Вы могли бы хотеть, чтобы попытаться установить разрешение файла "
+"CHMOD 755. Если <br/> это не работает, пожалуйста, используйте импортер "
+"Wordpress и импортировать XML файл (должен находиться в вашем скачать .zip: "
+"Пример содержимого папки) вручную  "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/radium-importer.php:256
+msgid "Theme options Import file could not be found. Please try again."
+msgstr ""
+"Параметры файла темы импорта не может быть найден. Пожалуйста, попробуйте "
+"еще раз. "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/radium-importer.php:331
+msgid "Widget Import file could not be found. Please try again."
+msgstr "Импорт файл не возможен. Пожалуйста, попробуйте еще раз. "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/radium-importer.php:401
+msgid "Sidebar does not exist in theme (using Inactive)"
+msgstr "Боковая панель не существует в теме (с использованием Неактивное) "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/radium-importer.php:423
+msgid "Site does not support widget"
+msgstr "Сайт не поддерживает виджет "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/radium-importer.php:446
+msgid "Widget already exists"
+msgstr "Виджет уже существует "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/radium-importer.php:495,
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/wbc_importer/field_wbc_importer.php:118
+msgid "Imported"
+msgstr "Импортированные "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/radium-importer.php:498
+msgid "Imported to Inactive"
+msgstr "Импортные в неактивное "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/radium-importer.php:505
+msgid "No Title"
+msgstr "(без заголовка) "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:134,
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:143,
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:194,
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:198,
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:207
+msgid "Sorry, there has been an error."
+msgstr "К сожалению, произошла ошибка. "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:135
+msgid "The file does not exist, please try again."
+msgstr "Такой файл не существует, пожалуйста, попробуйте еще раз. "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:178
+msgid "All done."
+msgstr "Выполнено. "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:178
+msgid "Have fun!"
+msgstr "Наслаждайтесь! "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:179
+msgid "Remember to update the passwords and roles of imported users."
+msgstr "Не забудьте обновить пароли и роли импортированных пользователей. "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:199
+msgid ""
+"The export file could not be found at <code>%s</code>. It is likely that "
+"this was caused by a permissions problem."
+msgstr ""
+"Файл экспорта не может быть найден в <code>%s</code>. Вполне вероятно, что "
+"это было вызвано проблемами доступа. "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:215
+msgid ""
+"This WXR file (version %s) may not be supported by this version of the "
+"importer. Please consider updating."
+msgstr ""
+"Этот WXR-файл (версия  %s) может не поддерживаться этой версией импортера. "
+"Пожалуйста, рассмотрите вопрос об обновлении. "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:240
+msgid ""
+"Failed to import author %s. Their posts will be attributed to the current "
+"user."
+msgstr ""
+"Не удалось импортировать автора %s . Их записи будут переданы текущему "
+"пользователю. "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:266
+msgid "Assign Authors"
+msgstr "Назначить авторов "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:267
+msgid ""
+"To make it easier for you to edit and save the imported content, you may "
+"want to reassign the author of the imported item to an existing user of this "
+"site. For example, you may want to import all the entries as <code>admin</"
+"code>s entries."
+msgstr ""
+"Чтобы облегчить редактирование и сохранение импортируемого содержимого, Вы "
+"можете переназначить автора импортируемого элемента к существующему "
+"пользователю данного сайта. Например, вы можете импортировать все записи как "
+"записи пользователя <code>admin</code>. "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:269
+msgid ""
+"If a new user is created by WordPress, a new password will be randomly "
+"generated and the new user&#8217;s role will be set as %s. Manually changing "
+"the new user&#8217;s details will be necessary."
+msgstr ""
+"Если новый пользователь создан WordPress, новый пароль будет сгенерирован "
+"случайным образом и роль нового пользователя будет установлена ​​как %s. "
+"Потребуется самостоятельное изменение информации о новом пользователе."
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:279
+msgid "Import Attachments"
+msgstr "Импорт Вложений "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:282
+msgid "Download and import file attachments"
+msgstr "Загрузка и импорт файлов вложений "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:286,
+#: wp-content/themes/searchly/woocommerce/single-product-reviews.php:78
+msgid "Submit"
+msgstr "Подтвердить "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:299
+msgid "Import author:"
+msgstr "Импорт автора: "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:310
+msgid "or create new user with login name:"
+msgstr "или создать нового пользователя с именем: "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:313
+msgid "as a new user:"
+msgstr "как новый пользователь: "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:321
+msgid "assign posts to an existing user:"
+msgstr "передать записи существующему пользователю: "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:323
+msgid "or assign posts to an existing user:"
+msgstr "или передать записи существующему пользователю: "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:324
+msgid "- Select -"
+msgstr "-Выбрать- "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:374
+msgid ""
+"Failed to create new user for %s. Their posts will be attributed to the "
+"current user."
+msgstr ""
+"Не удалось создать нового пользователя для %s. Его записи будут переданы "
+"текущему пользователю.  "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:425
+msgid "Failed to import category %s"
+msgstr "Не удалось импортировать раздел %s "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:465
+msgid "Failed to import post tag %s"
+msgstr "Не удалось импортировать тег %s "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:511,
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:652
+msgid "Failed to import %s %s"
+msgstr "Не удалось импортировать %s %s "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:537
+msgid "Failed to import &#8220;%s&#8221;: Invalid post type %s"
+msgstr "Не удалось импортировать &#8220;%s&#8221;: Неверный тип записи %s "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:559
+msgid "%s &#8220;%s&#8221; already exists."
+msgstr "%s &#8220;%s&#8221; уже существует. "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:618
+msgid "Failed to import %s &#8220;%s&#8221;"
+msgstr "Не удалось импортировать %s &#8220;%s&#8221; "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:783
+msgid "Menu item skipped due to missing menu slug"
+msgstr "Элемент меню опущен из-за отсутствия краткого заголовка "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:790
+msgid "Menu item skipped due to invalid menu slug: %s"
+msgstr "Элемент меню опущен из-за некорректного краткого заголовка: %s "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:853
+msgid "Fetching attachments is not enabled"
+msgstr "Извлечение вложений отключено "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:866
+msgid "Invalid file type"
+msgstr "Неверный тип файла "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:924
+msgid "Remote server returned %1$d %2$s for %3$s"
+msgstr "Удаленный сервер возвратил %1$d %1$d для %3$s "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:937
+msgid "Remote file is incorrect size"
+msgstr "Удаленный файл имеет неправильный размер "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:942
+msgid "Zero size file downloaded"
+msgstr "Нулевой размер загруженного файла "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:948
+msgid "Remote file is too large, limit is %s"
+msgstr "Удаленный файл слишком велик, предел %s "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:1047
+msgid "Import WordPress"
+msgstr "Импорт WordPress "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:1054
+msgid ""
+"A new version of this importer is available. Please update to version %s to "
+"ensure compatibility with newer export files."
+msgstr ""
+"Новая версия этого импортера доступна. Необходимо обновить до версии %s, "
+"чтобы обеспечить совместимость с новыми файлами экспорта. "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:1069
+msgid ""
+"Howdy! Upload your WordPress eXtended RSS (WXR) file and we&#8217;ll import "
+"the posts, pages, comments, custom fields, categories, and tags into this "
+"site."
+msgstr ""
+"Привет! Добавьте ваш файл WordPress eXtended RSS (WXR) для импорта "
+"сообщений, страниц, комментариев, пользовательских полей, категорий и тегов "
+"на этот сайт. "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/inc/importer/wordpress-importer.php:1070
+msgid "Choose a WXR (.xml) file to upload, then click Upload file and import."
+msgstr ""
+"Выберите файл WXR (.xml) для загрузки, затем нажмите кнопку Загрузить файл и "
+"импортировать. "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/wbc_importer/field_wbc_importer.php:95,
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/wbc_importer/field_wbc_importer.php:116
+msgid "Import Demo"
+msgstr "Импорт Demo "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/wbc_importer/field_wbc_importer.php:99
+msgid "Demo Imported"
+msgstr "Демо-версия Imported "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/wbc_importer/field_wbc_importer.php:116,
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/wbc_importer/field_wbc_importer.php:119
+msgid "Please Wait..."
+msgstr "Пожалуйста, подождите... "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/wbc_importer/field_wbc_importer.php:120
+msgid "Re-Import"
+msgstr "Реимпорта "
+
+#: wp-content/themes/searchly/admin/redux-extensions/extensions/wbc_importer/wbc_importer/field_wbc_importer.php:129
+msgid "No Demo Data Provided"
+msgstr "Нет демонстрационных данных Предоставленные "
+
+#: wp-content/themes/searchly/admin/redux-framework/core/enqueue.php:450,
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/customizer/extension_customizer.php:558
+msgid "You have changes that are not saved. Would you like to save them now?"
+msgstr ""
+"У вас есть изменения, которые не были сохранены. Вы хотите сохранить их "
+"сейчас? "
+
+#: wp-content/themes/searchly/admin/redux-framework/core/enqueue.php:458,
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/customizer/extension_customizer.php:559
+msgid "Are you sure? Resetting will lose all custom values."
+msgstr "Вы уверены? Сброс вытрет все пользовательские значения. "
+
+#: wp-content/themes/searchly/admin/redux-framework/core/enqueue.php:466
+msgid "Are you sure? Resetting will lose all custom values in this section."
+msgstr ""
+"Вы уверен? Сброс вытерет все пользовательские значения в этом разделе. "
+
+#: wp-content/themes/searchly/admin/redux-framework/core/enqueue.php:474,
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/customizer/extension_customizer.php:560
+msgid ""
+"Your current options will be replaced with the values of this preset. Would "
+"you like to proceed?"
+msgstr ""
+"Ваши текущие настройки будут заменены значениями этой предустановки. Хотите "
+"продолжить? "
+
+#: wp-content/themes/searchly/admin/redux-framework/core/enqueue.php:481
+msgid "Please Wait"
+msgstr "Пожалуйста, подождите "
+
+#: wp-content/themes/searchly/admin/redux-framework/core/enqueue.php:492
+msgid "There was an error saving. Here is the result of your action:"
+msgstr "Был сохранении произошла ошибка. Вот результат ваших действий: "
+
+#: wp-content/themes/searchly/admin/redux-framework/core/enqueue.php:493
+msgid ""
+"There was a problem with your action. Please try again or reload the page."
+msgstr ""
+"Существовал проблема с вашим действием. Пожалуйста, повторите попытку или "
+"перезагрузите страницу. "
+
+#: wp-content/themes/searchly/admin/redux-framework/core/panel.php:65
+msgid "Warning- This options panel will not work properly without javascript!"
+msgstr ""
+"Внимание - эта панель опций не будет работать должным образом без "
+"JavaScript! "
+
+#: wp-content/themes/searchly/admin/redux-framework/core/panel.php:141
+msgid "Settings Imported!"
+msgstr "Настройки импортированы! "
+
+#: wp-content/themes/searchly/admin/redux-framework/core/panel.php:156
+msgid "All Defaults Restored!"
+msgstr "Все значения по умолчанию восстановлены! "
+
+#: wp-content/themes/searchly/admin/redux-framework/core/panel.php:170
+msgid "Section Defaults Restored!"
+msgstr "Значения по умолчанию раздела восстановлены! "
+
+#: wp-content/themes/searchly/admin/redux-framework/core/panel.php:184
+msgid "Settings Saved!"
+msgstr "Настройки сохранены! "
+
+#: wp-content/themes/searchly/admin/redux-framework/core/panel.php:204
+msgid "Settings have changed, you should save them!"
+msgstr "Настройки изменились, вы должны сохранить их! "
+
+#: wp-content/themes/searchly/admin/redux-framework/core/panel.php:212
+msgid "error(s) were found!"
+msgstr "Были найдены ошибка(и) ! "
+
+#: wp-content/themes/searchly/admin/redux-framework/core/panel.php:220
+msgid "warning(s) were found!"
+msgstr "Были обнаружены предупреждения! "
+
+#: wp-content/themes/searchly/admin/redux-framework/core/panel.php:312
+msgid ""
+"<strong>Your panel has bundled outdated copies of Redux Framework template "
+"files</strong> &#8211; if you encounter functionality issues this could be "
+"the reason. Ensure you update or remove them."
+msgstr ""
+"Ваша панель в комплекте устаревшие копии Redux Framework файлов шаблона . "
+"Если у вас возникнут вопросы функциональности это может быть причиной. "
+"Убедитесь, что вы обновить или удалить их. "
+
+#: wp-content/themes/searchly/admin/redux-framework/framework.php:224
+msgid "Options panel created using %1$s"
+msgstr "Панель параметров создана при %1$s "
+
+#: wp-content/themes/searchly/admin/redux-framework/framework.php:224
+msgid "Redux Framework"
+msgstr "Redux Framework  "
+
+#: wp-content/themes/searchly/admin/redux-framework/framework.php:228,
+#: wp-content/themes/searchly/admin/redux-framework/framework.php:232
+msgid "Options"
+msgstr "Опции "
+
+#: wp-content/themes/searchly/admin/redux-framework/framework.php:1715
+msgid "Enable"
+msgstr "Включить "
+
+#: wp-content/themes/searchly/admin/redux-framework/framework.php:1720
+msgid "Disable"
+msgstr "Отключить "
+
+#: wp-content/themes/searchly/admin/redux-framework/framework.php:1726
+msgid "moving the mouse over"
+msgstr "перемещение курсора мыши над "
+
+#: wp-content/themes/searchly/admin/redux-framework/framework.php:1728
+msgid "clicking"
+msgstr "клик "
+
+#: wp-content/themes/searchly/admin/redux-framework/framework.php:1732
+msgid ""
+"Hints are tooltips that popup when %d the hint icon, offering addition "
+"information about the field in which they appear.  They can be %d d by using "
+"the link below."
+msgstr ""
+"Советы это всплывающие подсказки, которые всплывают, когда %d это знак "
+"совета, предлагающие дополнительную информацию о поле, в котором они "
+"появляются. Они могут быть %d ы, используя ссылку ниже."
+
+#: wp-content/themes/searchly/admin/redux-framework/framework.php:1737
+msgid "Hints"
+msgstr "СОВЕТЫ: "
+
+#: wp-content/themes/searchly/admin/redux-framework/framework.php:1862,
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:87
+msgid "Default"
+msgstr "По умолчанию "
+
+#: wp-content/themes/searchly/admin/redux-framework/framework.php:2719
+msgid "Invalid security credential.  Please reload the page and try again."
+msgstr ""
+"Неправильное удостоверение безопасности, пожалуйста, перезагрузите страницу "
+"и повторите попытку. "
+
+#: wp-content/themes/searchly/admin/redux-framework/framework.php:2728
+msgid "Invalid user capability.  Please reload the page and try again."
+msgstr ""
+"Недопустимая способность пользователя. Пожалуйста, обновите страницу и "
+"попробуйте еще раз. "
+
+#: wp-content/themes/searchly/admin/redux-framework/framework.php:2788
+msgid "Your panel has no fields. Nothing to save."
+msgstr "Ваша панель не имеет полей. Нечего сохранять "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/class.redux_admin_notices.php:97
+msgid "Dismiss"
+msgstr "Отменить "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/class.redux_cdn.php:74
+msgid ""
+"Please wait a few minutes, then try refreshing the page. Unable to load some "
+"remotely hosted scripts."
+msgstr ""
+"Пожалуйста, подождите несколько минут, затем попробуйте обновить страницу. "
+"Не удалось загрузить некоторые удаленные сценарии. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/class.redux_cdn.php:76
+msgid ""
+"If you are developing offline, please download and install the <a href=\"%s"
+"\" target=\"_blank\">Redux Vendor Support</a> plugin/extension to bypass the "
+"our CDN and avoid this warning"
+msgstr ""
+"Если вы разрабатываете в автономном режиме, пожалуйста , загрузите и "
+"установите <a href=\"%s\" target=\"_blank\"> Redux Поставщик поддержки </a> "
+"плагин / расширение , чтобы обойти наш CDN и избежать этого предупреждения "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/class.redux_cdn.php:81
+msgid "Redux Framework Warning"
+msgstr "Redux Framework Предупреждение "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/class.redux_cdn.php:81
+msgid "%s CDN unavailable.  Some controls may not render properly."
+msgstr ""
+"%s CDN нет. Некоторые элементы управления могут не отображаться корректно. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/class.redux_cdn.php:113
+msgid ""
+"The <a href=\"%s\">Vendor Support plugin</a> (or extension) is either not "
+"installed or not activated and thus, some controls may not render properly.  "
+"Please ensure that it is installed and <a href=\"%s\">activated</a>"
+msgstr ""
+"<a Href=\"%s\"> поставщика поддержки плагин </a> (или расширение) либо не "
+"установлен , либо не активирован , и , таким образом, некоторые элементы "
+"управления могут не отображаться корректно. Пожалуйста , убедитесь , что он "
+"установлен и <a href=\"%s\"> активирована </a> "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/class.redux_filesystem.php:31,
+#: wp-content/themes/searchly/admin/redux-framework/inc/class.redux_filesystem.php:60,
+#: wp-content/themes/searchly/admin/redux-framework/inc/class.redux_filesystem.php:269
+msgid "File Permission Issues"
+msgstr "Проблема с разрешениями "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/class.redux_filesystem.php:31
+msgid ""
+"We were unable to modify required files. Please check your permissions, or "
+"modify your wp-config.php file to contain your FTP login credentials as <a "
+"href=\"%s\" target=\"_blank\">outlined here</a>."
+msgstr ""
+"Нам не удалось изменить необходимые файлы. Пожалуйста , проверьте ваши "
+"разрешения или измените файл WP-config.php , чтобы файл содержал свои FTP "
+"учетные данные для входа в <a href=\"%s\" target=\"_blank\"> описано здесь </"
+"a>. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/class.redux_filesystem.php:60,
+#: wp-content/themes/searchly/admin/redux-framework/inc/class.redux_filesystem.php:269
+msgid ""
+"We were unable to modify required files. Please ensure that <code>%1s</code> "
+"has the proper read-write permissions, or modify your wp-config.php file to "
+"contain your FTP login credentials as <a href=\"%2s\" target=\"_blank"
+"\">outlined here</a>."
+msgstr ""
+"Нам не удалось изменить необходимые файлы. Пожалуйста, убедитесь, что <code>"
+"%1$s </ code> имеет соответствующие права доступа на чтение и запись, или "
+"изменить файл wp-config.php, чтобы содержать свои FTP учетные данные для "
+"входа в <a href=\"%2$s \" target=\"_blank\"> описано здесь </a>. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/class.redux_helpers.php:578
+msgid ""
+"<code>%s</code> version <strong style=\"color:red\">%s</strong> is out of "
+"date. The core version is %s"
+msgstr ""
+"<code>%s</ code> version<strong style=\"color:red\">%s</ STRONG> устарело. "
+"Ядро версии %s "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/customizer/extension_customizer.php:593
+msgid "You have changes that are not saved.  Would you like to save them now?"
+msgstr ""
+"У вас есть изменения, которые не были сохранены. Хотите сохранить их сейчас? "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/customizer/extension_customizer.php:594
+msgid "Are you sure?  Resetting will lose all custom values."
+msgstr "Вы уверены? Сброс сотрёт все пользовательские значения."
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/customizer/extension_customizer.php:595
+msgid ""
+"Your current options will be replaced with the values of this preset.  Would "
+"you like to proceed?"
+msgstr ""
+"Ваши текущие настройки будут заменены значениями этой предустановки. Хотите "
+"продолжить? "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/customizer/inc/customizer_panel.php:89
+msgid "Press return or enter to open this panel"
+msgstr "Нажмите RETURN или ENTER, чтобы открыть эту панель "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/customizer/inc/customizer_panel.php:114,
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/customizer/inc/customizer_panel.php:142
+msgid "You are customizing %s"
+msgstr "Вы настраиваете %s "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/customizer/inc/customizer_panel.php:138,
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/customizer/inc/customizer_section.php:79
+msgid "Back"
+msgstr "Назад "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/customizer/inc/customizer_panel.php:146
+msgid "Help"
+msgstr "Помощь "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/customizer/inc/customizer_section.php:72
+msgid "Press return or enter to open"
+msgstr "Нажмите RETURN или ETER, чтобы открыть "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/customizer/inc/customizer_section.php:122
+msgid "Press return or enter to expand"
+msgstr "Нажмите RETURN или ENTER, чтобы расширить "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/import_export/extension_import_export.php:120
+msgid "Import / Export"
+msgstr "Импорт / экспорт "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/import_export/import_export/field_import_export.php:89
+msgid "Import Options"
+msgstr "Параметры импорта "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/import_export/import_export/field_import_export.php:93
+msgid "Import from File"
+msgstr "Импорт из файла "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/import_export/import_export/field_import_export.php:96
+msgid "Import from URL"
+msgstr "Импорт из URL "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/import_export/import_export/field_import_export.php:102
+msgid ""
+"Input your backup file below and hit Import to restore your sites options "
+"from a backup."
+msgstr ""
+"Вставьте файл резервной копии ниже и нажмите Импорт для восстановления сайта "
+"из резерной копии. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/import_export/import_export/field_import_export.php:108
+msgid ""
+"Input the URL to another sites options set and hit Import to load the "
+"options from that site."
+msgstr ""
+"Введите URL к другим сайтам возможных вариантов, и нажмите Импортировать, "
+"чтобы загрузить параметры с этого сайта. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/import_export/import_export/field_import_export.php:112
+msgid "Import"
+msgstr "Импорт "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/import_export/import_export/field_import_export.php:112
+msgid ""
+"WARNING! This will overwrite all existing option values, please proceed with "
+"caution!"
+msgstr ""
+"ПРЕДУПРЕЖДЕНИЕ! Это перезапишет все существующие значения параметров, "
+"пожалуйста, проявляйте осторожность! "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/import_export/import_export/field_import_export.php:116
+msgid "Export Options"
+msgstr "Параметры экспорта "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/import_export/import_export/field_import_export.php:120
+msgid ""
+"Here you can copy/download your current option settings. Keep this safe as "
+"you can use it as a backup should anything go wrong, or you can use it to "
+"restore your settings on this site (or any other site)."
+msgstr ""
+"Здесь вы можете скопировать / загрузить текущие настройки опций. Держите это "
+"безопасно, так как вы можете использовать его в качестве резервной копии "
+"если что-то пойдет не так, или вы можете использовать его, чтобы "
+"восстановить настройки на этом сайте (или любой другой сайт). "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/import_export/import_export/field_import_export.php:127
+msgid "Copy Data"
+msgstr "Копировать данные "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/import_export/import_export/field_import_export.php:128
+msgid "Download Data File"
+msgstr "Скачать файл данных "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/import_export/import_export/field_import_export.php:129
+msgid "Copy Export URL"
+msgstr "Копировать URL Экспорта "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/options_object/extension_options_object.php:82,
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/options_object/options_object/field_options_object.php:104
+msgid "Options Object"
+msgstr "Параметры объекта "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/extensions/options_object/options_object/field_options_object.php:107
+msgid "Show Object in Javascript Console Object"
+msgstr "Показать объект в консоли JavaScript Object  "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/background/field_background.php:124,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/color_gradient/field_color_gradient.php:79,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/color_gradient/field_color_gradient.php:91,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/color/field_color.php:73
+msgid "Transparent"
+msgstr "Прозрачный "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/background/field_background.php:141
+msgid "Background Repeat"
+msgstr "Повторяющийся фон "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/background/field_background.php:157
+msgid "Background Clip"
+msgstr "background-clip "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/background/field_background.php:173
+msgid "Background Origin"
+msgstr "background-origin "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/background/field_background.php:188
+msgid "Background Size"
+msgstr "Размер фона "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/background/field_background.php:203
+msgid "Background Attachment"
+msgstr "background-attachment "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/background/field_background.php:223
+msgid "Background Position"
+msgstr "Позиция фона "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/background/field_background.php:277,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/media/field_media.php:149
+msgid "No media selected"
+msgstr "Не выбрано ни одного медиа-файла "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/background/field_background.php:314,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/media/field_media.php:198,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/slides/field_slides.php:126,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/slides/field_slides.php:188
+msgid "Upload"
+msgstr "Загрузить "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/background/field_background.php:321,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/media/field_media.php:205,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/multi_text/field_multi_text.php:69,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/multi_text/field_multi_text.php:73,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/multi_text/field_multi_text.php:76,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/slides/field_slides.php:133,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/slides/field_slides.php:190,
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:137,
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_Types.php:357,
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_Types.php:1003,
+#: wp-content/themes/searchly/inc/functions/searchly-menu-walker.php:268
+msgid "Remove"
+msgstr "Убрать "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/border/field_border.php:125,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/spacing/field_spacing.php:187
+msgid "All"
+msgstr "Все "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/border/field_border.php:138,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/spacing/field_spacing.php:211
+msgid "Top"
+msgstr "Вверх "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/border/field_border.php:145,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/spacing/field_spacing.php:218
+msgid "Right"
+msgstr "Справа "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/border/field_border.php:152,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/spacing/field_spacing.php:225
+msgid "Bottom"
+msgstr "Внизу "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/border/field_border.php:159,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/spacing/field_spacing.php:232
+msgid "Left"
+msgstr "Слева "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/border/field_border.php:174
+msgid "Border style"
+msgstr "Стиль границы "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/color_gradient/field_color_gradient.php:68
+msgid "From "
+msgstr "Из  "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/color_gradient/field_color_gradient.php:82
+msgid "To "
+msgstr "Кому  "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/dimensions/field_dimensions.php:162
+msgid "Width"
+msgstr "Ширина "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/dimensions/field_dimensions.php:178,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:441
+msgid "Height"
+msgstr "Высота "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/dimensions/field_dimensions.php:189,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/dimensions/field_dimensions.php:190,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/spacing/field_spacing.php:241,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/spacing/field_spacing.php:242,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/spacing/field_spacing.php:242
+msgid "Units"
+msgstr "Единицы измерения "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/gallery/field_gallery.php:73
+msgid "Add/Edit Gallery"
+msgstr "Добавить / Редактировать Галерею "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/gallery/field_gallery.php:74
+msgid "Clear Gallery"
+msgstr "Очистить Галерею "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/link_color/field_link_color.php:88
+msgid "Regular"
+msgstr "Обычный "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/link_color/field_link_color.php:92
+msgid "Hover"
+msgstr "При наведении "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/link_color/field_link_color.php:96
+msgid "Visited"
+msgstr "Посетил "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/link_color/field_link_color.php:100,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2408
+msgid "Active"
+msgstr "Активно "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/multi_text/field_multi_text.php:61
+msgid "Add More"
+msgstr "Добавить больше "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/password/field_password.php:62,
+#: wp-content/themes/searchly/woocommerce/myaccount/form-login.php:47,
+#: wp-content/themes/searchly/woocommerce/myaccount/form-login.php:97
+msgid "Password"
+msgstr "Пароль "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/password/field_password.php:63,
+#: wp-content/themes/searchly/woocommerce/myaccount/form-login.php:83
+msgid "Username"
+msgstr "Логин "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/select_image/field_select_image.php:63,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/select/field_select.php:83
+msgid "Select an item"
+msgstr "Выберите предмет "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/select_image/field_select_image.php:144,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/select/field_select.php:134
+msgid "No items of this type were found."
+msgstr "Не было найдено ни одного элемента этого типа. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/slides/field_slides.php:68
+msgid "Slide"
+msgstr "Слайд "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/slides/field_slides.php:73,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/slides/field_slides.php:174
+msgid "New %s"
+msgstr "Новое %s "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/slides/field_slides.php:145,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/slides/field_slides.php:200
+msgid "Title"
+msgstr "Заголовок "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/slides/field_slides.php:149,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/slides/field_slides.php:204,
+#: wp-content/themes/searchly/inc/functions/searchly-menu-walker.php:230
+msgid "Description"
+msgstr "Описание "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/slides/field_slides.php:153,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/slides/field_slides.php:207,
+#: wp-content/themes/searchly/inc/functions/searchly-menu-walker.php:193
+msgid "URL"
+msgstr "Ссылка "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/slides/field_slides.php:167,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/slides/field_slides.php:220
+msgid "Delete"
+msgstr "Удалить "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/slides/field_slides.php:223
+msgid "Add %s"
+msgstr "Добавить %s "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/switch/field_switch.php:41
+msgid "On"
+msgstr "Вкл "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/switch/field_switch.php:44
+msgid "Off"
+msgstr "Выкл "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:230
+msgid "Font Family"
+msgstr "Набор шрифтов "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:231
+msgid "Font family"
+msgstr "Набор шрифтов "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:257,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:258
+msgid "Backup Font Family"
+msgstr "Резервное копирование Семейства шрифтов "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:272,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:280
+msgid "Font style"
+msgstr "Стиль шрифта "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:273
+msgid "Font Weight &amp; Style"
+msgstr "Вес шрифта &amp; Стиль "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:280
+msgid "Style"
+msgstr "Стили  "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:320
+msgid "Font subsets"
+msgstr "Подшрифты "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:322
+msgid "Font Subsets"
+msgstr "Подшрифты "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:324
+msgid "Subsets"
+msgstr "Поддополнения "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:324
+msgid "Font script"
+msgstr "Скрипт шрифта "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:341,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:342,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:343,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:343
+msgid "Text Align"
+msgstr "Выравнивание текста "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:364,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:365,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:366,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:366
+msgid "Text Transform"
+msgstr "Трансформация текста "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:387,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:388,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:389,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:389
+msgid "Font Variant"
+msgstr "Вариация шрифта "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:407,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:408,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:409,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:409
+msgid "Text Decoration"
+msgstr "Оформление текста "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:431,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:432
+msgid "Font Size"
+msgstr "Размер шрифта "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:432
+msgid "Size"
+msgstr "Размер "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:440,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:441
+msgid "Line Height"
+msgstr "Высота линии: "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:449,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:450,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:450
+msgid "Word Spacing"
+msgstr "Пропуск между словами "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:458,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:459,
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:459
+msgid "Letter Spacing"
+msgstr "Пропуск между буквами "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:477
+msgid "Font Color"
+msgstr "Цвет шрифта "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:479
+msgid "Font color"
+msgstr "Цвет шрифта "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:886
+msgid "Standard Fonts"
+msgstr "Стандартные шрифты "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/fields/typography/field_typography.php:987
+msgid "Google Webfonts"
+msgstr "Google Веб-шрифты "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/themecheck/checks/embedded.php:15
+msgid ""
+"<span class=\"tc-lead tc-recommended\">RECOMMENDED</span>: If you are "
+"submitting to WordPress.org Theme Repository, it is <strong>strongly</"
+"strong> suggested that you read <a href=\"%s\" target=\"_blank\">this "
+"document</a>, or your theme will be rejected because of Redux."
+msgstr ""
+"<span class=\"tc-lead tc-recommended\">РЕКОМЕНДУЕТСЯ </ span>: Если вы "
+"подаете на WordPress.org Theme Repository, то <strong> сильно </strong> "
+"предположил, что вы читали <a href=\"%s\" target=\"_blank\"> этот документ </"
+"a>, или ваша тема будет отклонено из - за Redux."
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/themecheck/checks/embedded.php:24
+msgid ""
+"<span class=\"tc-lead tc-required\">REQUIRED</span>: You MUST delete "
+"<strong> %s </strong>, or your theme will be rejected by WP.org theme "
+"submission because of Redux."
+msgstr ""
+"<span class=\"tc-lead tc-required\">ТРЕБУЕТСЯ </span>: Вы должны удалить "
+"<strong>%s</strong>, или ваша тема будет отклонена WP.org темой "
+"представления из - за Redux."
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/themecheck/checks/embedded.php:38
+msgid "Optional"
+msgstr "Опционально "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/themecheck/checks/embedded.php:40
+msgid ""
+"<span class=\"tc-lead tc-recommended\">RECOMMENDED</span>: The following "
+"arguments MUST be used for WP.org submissions, or you will be rejected "
+"because of your Redux configuration."
+msgstr ""
+"<span class=\"tc-lead tc-recommended\"> РЕКОМЕНДУЕТСЯ </span>: Следующие "
+"аргументы должны быть использованы для WP.org представлений, или вы будете "
+"отклонены из-за конфигурации Redux.  "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/themecheck/checks/full_package.php:16
+msgid "Redux localization utilities"
+msgstr "Redux локализации утилиты "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/themecheck/checks/full_package.php:17
+msgid "Redux Resting Diles"
+msgstr "Redux Отдыхающий Diles "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/themecheck/checks/full_package.php:18
+msgid "Redux Code Styles"
+msgstr "Стили Redux кода "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/themecheck/checks/full_package.php:19
+msgid "Redux Unit Testing"
+msgstr "Тестирование Redux Unit "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/themecheck/checks/full_package.php:20
+msgid "Redux Plugin File"
+msgstr "Redux Плагин Файл "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/themecheck/checks/full_package.php:21
+msgid "Redux Boostrap Tests"
+msgstr "Redux Boostrap тесты "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/themecheck/checks/full_package.php:22
+msgid "CI Testing FIle"
+msgstr "CI Тестирование FIle "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/themecheck/checks/full_package.php:23
+msgid "PHP Unit Testing"
+msgstr "Тестирование PHP Unit "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/themecheck/checks/full_package.php:36
+msgid ""
+"It appears that you have embedded the full Redux package inside your theme. "
+"You need only embed the <strong>ReduxCore</strong> folder. Embedding "
+"anything else will get your rejected from theme submission. Suspected Redux "
+"package file(s):"
+msgstr ""
+"Похоже, что вы встроен полный пакет Redux внутри вашей темы. Вам нужно "
+"только встроить <strong> ReduxCore </strong> папку. Вложение что-нибудь еще "
+"получит ваш отвергнуто от представления темы. Подозрение файла пакета Redux "
+"(ы):"
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/validation/color_rgba/validation_color_rgba.php:14,
+#: wp-content/themes/searchly/admin/redux-framework/inc/validation/color/validation_color.php:15,
+#: wp-content/themes/searchly/admin/redux-framework/inc/validation/colorrgba/validation_colorrgba.php:16
+msgid "This field must be a valid color value."
+msgstr "Это поле должно быть действительное значение цвета. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/validation/comma_numeric/validation_comma_numeric.php:16
+msgid ""
+"You must provide a comma separated list of numerical values for this option."
+msgstr ""
+"Вы должны предоставить разделенные запятыми список числовых значений для "
+"этого параметра. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/validation/css/validation_css.php:39
+msgid "Unsafe strings were found in your CSS and have been filtered out."
+msgstr "Небезопасные строки были найдены в вашем CSS и были отфильтрованы. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/validation/date/validation_date.php:16
+msgid "This field must be a valid date."
+msgstr "Это поле должно быть действительной датой. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/validation/email_not_empty/validation_email_not_empty.php:16,
+#: wp-content/themes/searchly/admin/redux-framework/inc/validation/email/validation_email.php:16
+msgid "You must provide a valid email for this option."
+msgstr ""
+"Вы должны предоставить действительный адрес электронной почты для этой "
+"опции. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/validation/no_html/validation_no_html.php:15
+msgid ""
+"You must not enter any HTML in this field, all HTML tags have been removed."
+msgstr "Вы не должны вводить HTML в этой области, все HTML-теги были удалены. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/validation/no_special_chars/validation_no_special_chars.php:16
+msgid ""
+"You must not enter any special characters in this field, all special "
+"characters have been removed."
+msgstr ""
+"Вы не можете вводить специальные символы в этой области, все специальные "
+"символы были удалены. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/validation/not_empty/validation_not_empty.php:16
+msgid "This field cannot be empty. Please provide a value."
+msgstr "Это поле не может быть пустым. Просьба представить значение. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/validation/numeric_not_empty/validation_numeric_not_empty.php:16,
+#: wp-content/themes/searchly/admin/redux-framework/inc/validation/numeric/validation_numeric.php:16
+msgid "You must provide a numerical value for this option."
+msgstr "Вы должны обеспечить численное значение этого параметра. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/validation/unique_slug/validation_unique_slug.php:16
+msgid ""
+"That URL slug is in use, please choose another. <code>%s</code> is open for "
+"use."
+msgstr ""
+"Этот URL используется, пожалуйста, выберите другой. <code>%s</ code> открыт "
+"для использования. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/validation/url/validation_url.php:16
+msgid "You must provide a valid URL for this option."
+msgstr "Вы должны предоставить действительный URL для этой опции. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/about.php:2
+msgid "Welcome to Redux Framework %s"
+msgstr "Добро пожаловать на сайт Redux Framework %s "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/about.php:5
+msgid ""
+"Thank you for updating to the latest version! Redux Framework %s is a huge "
+"step forward in Redux Development. Look at all that's new."
+msgstr ""
+"Спасибо за обновление до последней версии! Redux Framework %s представляет "
+"собой огромный шаг вперед в развитии Redux. Посмотрите на все это ново. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/about.php:8,
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/changelog.php:10,
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/credits.php:10,
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/extensions.php:81,
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:34,
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/support.php:8,
+#: wp-content/themes/searchly/template-parts/theme-welcome-header.php:13
+msgid "Version %s"
+msgstr "Версия  %s "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/about.php:15
+msgid "What is Redux Framework?"
+msgstr "Что такое Redux Framework? "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/about.php:17
+msgid ""
+"Redux Framework is the core of many products on the web. It is an option "
+"framework which developers use to\n"
+"            enhance their products."
+msgstr ""
+"Redux Framework является основой многих продуктов в Интернете. Это основа "
+"вариант, который разработчики используют для \n"
+" повысить свою продукцию. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/about.php:22
+msgid "Learn More"
+msgstr "Заключение  "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/about.php:28
+msgid "New in this Release"
+msgstr "Новое в этой версии "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/changelog.php:2
+msgid "Redux Framework - Changelog"
+msgstr "Redux Framework - Изменений "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/changelog.php:5,
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:30
+msgid ""
+"Our core mantra at Redux is backwards compatibility. With hundreds of "
+"thousands of instances worldwide, you can be assured that we will take care "
+"of you and your clients."
+msgstr ""
+"Наша основная мантра на Redux является обратная совместимость. С сотнями "
+"тысяч экземпляров во всем мире, вы можете быть уверены, что мы будем "
+"заботиться о вас и ваших клиентов. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/credits.php:2
+msgid "Redux Framework - A Community Effort"
+msgstr "Redux Framework - усилие сообщества "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/credits.php:5
+msgid ""
+"We recognize we are nothing without our community. We would like to thank "
+"all of those who help Redux to be what it is. Thank you for your involvement."
+msgstr ""
+"Мы признаем, мы ничто без нашего сообщества. Мы хотели бы поблагодарить всех "
+"тех, кто помогает Redux быть тем, что она есть. Спасибо за ваше участие. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/credits.php:18
+msgid ""
+"Redux is created by a community of developers world wide. Want to have your "
+"name listed too? <a href=\"%d\" target=\"_blank\">Contribute to Redux</a>."
+msgstr ""
+"Redux создается сообществом разработчиков во всем мире. Хотите, чтобы ваше "
+"имя в списке тоже? <a href=\"%d\" target=\"_blank\"> Способствуют Redux </"
+"a>. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/extensions.php:73
+msgid "Redux Framework - Extensions"
+msgstr "Redux Framework - Расширения "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/extensions.php:76
+msgid ""
+"Supercharge your Redux experience. Our extensions provide you with features "
+"that will take your products to the next level."
+msgstr ""
+"Зарядите свой Redux опыт. Наши расширения обеспечивают вас с функциями, "
+"которые будут принимать ваши продукты на следующий уровень. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/extensions.php:89
+msgid ""
+"While some are built specificially for developers, extensions such as Custom "
+"Fonts are sure to make any user happy."
+msgstr ""
+"В то время как некоторые из них построены specificially для разработчиков, "
+"расширения, такие как пользовательские шрифты уверены, чтобы сделать любой "
+"пользователь счастливым. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:26
+msgid "Redux Framework - System Status"
+msgstr "Redux Framework - Состояние системы "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:43
+msgid ""
+"Please copy and paste this information in your ticket when contacting "
+"support:"
+msgstr ""
+"Пожалуйста, скопируйте и вставьте эту информацию в билете при обращении в "
+"службу поддержки: "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:48
+msgid "Get System Report"
+msgstr "Получить системный отчет "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:53
+msgid "Understanding the Status Report"
+msgstr "Понимание Отчет о состоянии "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:62
+msgid "Copied!"
+msgstr "Скопировано! "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:63
+msgid "Copy for Support"
+msgstr "Копия для поддержки "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:73
+msgid "WordPress Environment"
+msgstr "WordPress по окружающей среде "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:80
+msgid "Home URL"
+msgstr "Домашний URL "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:83
+msgid "The URL of your site's homepage."
+msgstr "Адрес главной страницы вашего сайта. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:89
+msgid "Site URL"
+msgstr "Адрес сайта "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:92
+msgid "The root URL of your site."
+msgstr "Корневой URL вашего сайта. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:100
+msgid "Redux Version"
+msgstr "режиссерская версия "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:103
+msgid "The version of Redux Framework installed on your site."
+msgstr "Версия Redux Framework установлена ​​на вашем сайте. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:111
+msgid "Redux Data Directory Writable"
+msgstr "Redux данных Справочник Writable "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:114
+msgid ""
+"Redux and its extensions write data to the <code>uploads</code> directory. "
+"This directory must be writable."
+msgstr ""
+"Redux и его расширения записи данных в <code> Загрузка </code> каталога. "
+"Этот каталог должен быть доступен для записи. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:120
+msgid "To allow data saving, make <code>%s</code> writable."
+msgstr ""
+"Чтобы разрешить сохранение данных, сделать <code> %s </code> доступен для "
+"записи."
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:126
+msgid "WP Content URL"
+msgstr "WP URL контента "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:129
+msgid "The location of Wordpress's content URL."
+msgstr "Расположение контента URL Wordpress'S. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:137
+msgid "WP Version"
+msgstr "WP версия "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:140
+msgid "The version of WordPress installed on your site."
+msgstr "Версия WordPress, установленных на вашем сайте. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:148
+msgid "WP Multisite"
+msgstr "WP Многоузловое "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:151
+msgid "Whether or not you have WordPress Multisite enabled."
+msgstr ""
+"Независимо от наличия или отсутствия у вас включен WordPress Многоузловое. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:162,
+#: wp-content/themes/searchly/template-parts/welcome-page.php:50
+msgid "Permalink Structure"
+msgstr "Постоянная ссылка Структура "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:165
+msgid ""
+"The current permalink structure as defined in Wordpress Settings->Permalinks."
+msgstr ""
+"Текущая структура постоянную ссылку, как это определено в Wordpress "
+"Настройки-> Permalinks. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:174,
+#: wp-content/themes/searchly/template-parts/welcome-page.php:63
+msgid "Front Page Display"
+msgstr "Передний дисплей Page "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:176
+msgid "The current Reading mode of Wordpress."
+msgstr "Текущий режим Чтение Wordpress. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:185,
+#: wp-content/themes/searchly/template-parts/welcome-page.php:73
+msgid "Front Page"
+msgstr "НОВОСТИ    "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:188
+msgid "The currently selected page which acts as the site's Front Page."
+msgstr ""
+"Выбранный в данный момент страница, которая выступает в качестве главной "
+"странице сайта. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:196,
+#: wp-content/themes/searchly/template-parts/welcome-page.php:84
+msgid "Posts Page"
+msgstr "Сообщения Страница "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:199
+msgid "The currently selected page in where blog posts are displayed."
+msgstr "Выбранный в данный момент страница, где отображаются записи в блоге. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:210
+msgid "WP Memory Limit"
+msgstr "WP Лимит памяти "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:213
+msgid "The maximum amount of memory (RAM) that your site can use at one time."
+msgstr ""
+"Максимальный объем оперативной памяти (RAM), что ваш сайт может использовать "
+"в одно время. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:220
+msgid ""
+"%s - We recommend setting memory to at least 40MB. See: <a href=\"%s\" "
+"target=\"_blank\">Increasing memory allocated to PHP</a>"
+msgstr ""
+"%s  - Мы рекомендуем установить память , по крайней мере 40Мб. См: <a href="
+"\"%s\" target=\"_blank\"> Увеличение памяти , выделенной для PHP </a> "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:229
+msgid "Database Table Prefix"
+msgstr "Таблица базы данных Приставка "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:232
+msgid "The prefix structure of the current Wordpress database."
+msgstr "Приставка структура текущей базы данных Wordpress. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:240
+msgid "WP Debug Mode"
+msgstr "Режим WP Debug "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:243
+msgid "Displays whether or not WordPress is in Debug Mode."
+msgstr "Показывает ли или нет WordPress находится в режиме отладки. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:255,
+#: wp-content/themes/searchly/template-parts/welcome-page.php:98
+msgid "Language"
+msgstr "Язык "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:258
+msgid "The current language used by WordPress. Default = English"
+msgstr "Текущий язык, используемый WordPress. По умолчанию = английский "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:270
+msgid "Browser"
+msgstr "Браузер "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:277
+msgid "Browser Info"
+msgstr "Браузер информация "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:280
+msgid "Information about web browser current in use."
+msgstr "Информация о текущем веб-браузер. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:297
+msgid "Server Environment"
+msgstr "Окружающая среда сервера "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:304
+msgid "Server Info"
+msgstr "Информация о сервере "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:307
+msgid "Information about the web server that is currently hosting your site."
+msgstr ""
+"Информация о веб-сервере, который в настоящее время размещен ваш сайт. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:315,
+#: wp-content/themes/searchly/template-parts/welcome-page.php:125
+msgid "Localhost Environment"
+msgstr "Localhost Окружающая среда "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:318
+msgid "Is the server running in a localhost environment."
+msgstr "Является ли сервер работает в среде локального хоста. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:332,
+#: wp-content/themes/searchly/template-parts/welcome-page.php:20
+msgid "PHP Version"
+msgstr "PHP версия "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:335
+msgid "The version of PHP installed on your hosting server."
+msgstr "Версия PHP установлена ​​на хостинг-сервере. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:343
+msgid "ABSPATH"
+msgstr "ABSPATH "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:346
+msgid "The ABSPATH variable on the server."
+msgstr "Переменная ABSPATH на сервере. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:355
+msgid "PHP Memory Limit"
+msgstr "PHP Лимит памяти "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:356,
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:361
+msgid "The largest filesize that can be contained in one post."
+msgstr "Самый большой размер файла, который может содержаться в одном посте. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:360
+msgid "PHP Post Max Size"
+msgstr "PHP Сообщение Максимальный размер "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:365
+msgid "PHP Time Limit"
+msgstr "PHP Ограничение времени "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:366
+msgid ""
+"The amount of time (in seconds) that your site will spend on a single "
+"operation before timing out (to avoid server lockups)"
+msgstr ""
+"Количество времени (в секундах), что ваш сайт будет тратить на одну "
+"операцию, прежде чем тайм-аута (чтобы избежать сервера зависания) "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:370
+msgid "PHP Max Input Vars"
+msgstr "PHP Max Input Vars "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:371
+msgid ""
+"The maximum number of variables your server can use for a single function to "
+"avoid overloads."
+msgstr ""
+"Максимальное количество переменных сервер может использовать для одной "
+"функции, чтобы избежать перегрузок. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:375
+msgid "PHP Display Errors"
+msgstr "PHP Ошибки Показать "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:376
+msgid "Determines if PHP will display errors within the browser."
+msgstr "Определяет, будет ли PHP будет отображать ошибки в браузере. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:387
+msgid "SUHOSIN Installed"
+msgstr "Suhosin Установленная "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:388
+msgid ""
+"Suhosin is an advanced protection system for PHP installations. It was "
+"designed to protect your servers on the one hand against a number of well "
+"known problems in PHP applications and on the other hand against potential "
+"unknown vulnerabilities within these applications or the PHP core itself.  "
+"If enabled on your server, Suhosin may need to be configured to increase its "
+"data submission limits."
+msgstr ""
+"Suhosin представляет собой развитую систему защиты для PHP установок. Он был "
+"разработан для защиты серверов с одной стороны, против целого ряда хорошо "
+"известных проблем в PHP приложениях, а с другой стороны от возможных "
+"неизвестных уязвимостей в этих приложениях или самого PHP ядра. Если этот "
+"параметр включен на сервере, Suhosin может должны быть настроены увеличить "
+"свои пределы представления данных. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:399,
+#: wp-content/themes/searchly/template-parts/welcome-page.php:31
+msgid "MySQL Version"
+msgstr "Версия MySQL "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:400
+msgid "The version of MySQL installed on your hosting server."
+msgstr "Версия MySQL установлен на хостинг-сервере. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:404
+msgid "Max Upload Size"
+msgstr "Максимальный размер вложений "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:405
+msgid ""
+"The largest filesize that can be uploaded to your WordPress installation."
+msgstr ""
+"Самый большой размер файла, который может быть загружен на вашей установке "
+"WordPress. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:410
+msgid "Default Timezone is UTC"
+msgstr "Часовой пояс по умолчанию является UTC "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:412
+msgid "The default timezone for your server."
+msgstr "часовой пояс по умолчанию для вашего сервера. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:416
+msgid "Default timezone is %s - it should be UTC"
+msgstr "Часовой пояс по умолчанию является %s - это должно быть UTC "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:428
+msgid "Used when communicating with remote services with PHP."
+msgstr "Используется при обмене данными с удаленными сервисами с PHP. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:434
+msgid ""
+"Your server does not have fsockopen or cURL enabled - cURL is used to "
+"communicate with other servers. Please contact your hosting provider."
+msgstr ""
+"Ваш сервер не имеет fsockopen или включен Curl - Curl используется для связи "
+"с другими серверами. Пожалуйста, обратитесь к вашему хостинг-провайдеру. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:440
+msgid ""
+"Some webservices like shipping use SOAP to get information from remote "
+"servers, for example, live shipping quotes from FedEx require SOAP to be "
+"installed."
+msgstr ""
+"Некоторые веб-сервисы, такие как использование отправка SOAP для получения "
+"информации из удаленных серверов, например, живые доставки цитаты из FedEx "
+"требуют SOAP для установки. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:446
+msgid ""
+"Your server does not have the <a href=\"%s\">SOAP Client</a> class enabled - "
+"some gateway plugins which use SOAP may not work as expected."
+msgstr ""
+"Ваш сервер не имеет <a href=\"%s\"> SOAP класс Client </a> включен - "
+"некоторые плагины , которые используют шлюз SOAP не может работать , как "
+"ожидалось. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:451
+msgid ""
+"HTML/Multipart emails use DOMDocument to generate inline CSS in templates."
+msgstr ""
+"HTML / Составные электронные письма используют DOMDocument для создания "
+"встроенного CSS в шаблонах. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:457
+msgid ""
+"Your server does not have the <a href=\"%s\">DOMDocument</a> class enabled - "
+"HTML/Multipart emails, and also some extensions, will not work without "
+"DOMDocument."
+msgstr ""
+"Ваш сервер не имеет <a href=\"%s\"> DOMDocument </a> класс включен - HTML / "
+"MULTIPART электронные письма, а также некоторые расширения, не будет "
+"работать без DOMDocument."
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:463
+msgid "GZip (gzopen) is used to open the GEOIP database from MaxMind."
+msgstr "GZip (gzopen) используется для открытия базы данных GeoIP от MaxMind. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:469
+msgid ""
+"Your server does not support the <a href=\"%s\">gzopen</a> function - this "
+"is required to use the GeoIP database from MaxMind. The API fallback will be "
+"used instead for geolocation."
+msgstr ""
+"Ваш сервер не поддерживает <a href=\"%s\"> gzopen </a> функцию - это "
+"требуется для использования базы данных GeoIP из MaxMind. API запасной "
+"вариант вместо него будет использоваться для геолокации."
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:473
+msgid "Remote Post"
+msgstr "Удаленное сообщение "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:474
+msgid "Used to send data to remote servers."
+msgstr "Используется для отправки данных на удаленных серверах. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:479
+msgid ""
+"wp_remote_post() failed. Many advanced features may not function. Contact "
+"your hosting provider."
+msgstr ""
+"wp_remote_post () не удалось. Многие продвинутые функции могут не работать. "
+"Обратитесь к своему поставщику услуг хостинга. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:482,
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:497
+msgid "Error: %s"
+msgstr "Неисправност "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:489
+msgid "Remote Get"
+msgstr "Удаленный Получить "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:490
+msgid "Used to grab information from remote servers for updates updates."
+msgstr ""
+"Используется для захвата информации с удаленных серверов для обновлений "
+"обновлений. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:495
+msgid ""
+"wp_remote_get() failed. This is needed to get information from remote "
+"servers. Contact your hosting provider."
+msgstr ""
+"wp_remote_get () не удалось. Это необходимо для получения информации от "
+"удаленных серверов. Обратитесь к своему поставщику услуг хостинга. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:531
+msgid "Active Plugins"
+msgstr "Активные плагины "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:546
+msgid "Visit plugin homepage"
+msgstr "Посетить домашнюю страницу плагин "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:553
+msgctxt "by author"
+msgid "by %s"
+msgstr "По %s "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:572
+msgid "Redux Instance: "
+msgstr "Redux Instance:  "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:579
+msgid "The opt_name argument for this instance of Redux."
+msgstr "Opt_name аргумент для этого экземпляра Redux. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:587
+msgid "The global_variable argument for this instance of Redux."
+msgstr "Global_variable аргумент для этого экземпляра Redux. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:595
+msgid "Indicates if developer mode is enabled for this instance of Redux."
+msgstr ""
+"Указывает, если режим разработчика включен для этого экземпляра Redux. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:600
+msgid "Indicates if ajax based saving is enabled for this instance of Redux."
+msgstr ""
+"Указывает, если Аякса на основе экономии включена для этого экземпляра "
+"Redux. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:605
+msgid ""
+"The page slug denotes the string used for the options panel page for this "
+"instance of Redux."
+msgstr ""
+"Страница пробкового обозначает строку, используемую для страницы панели "
+"опций для этого экземпляра Redux. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:610
+msgid ""
+"The page permissions variable sets the permission level required to access "
+"the options panel for this instance of Redux."
+msgstr ""
+"Переменная разрешения страниц устанавливает уровень разрешений для доступа к "
+"панели настроек для этого экземпляра Redux. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:615
+msgid ""
+"This variable set whether or not the menu is displayed as an admin menu item "
+"for this instance of Redux."
+msgstr ""
+"Эта переменная установлена ​​ли или не отображается меню в качестве пункта "
+"меню администратора для этого экземпляра Redux. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:620
+msgid ""
+"The page parent variable sets where the options menu will be placed on the "
+"WordPress admin sidebar for this instance of Redux."
+msgstr ""
+"Переменная наборы страниц родителя, где меню опций будут размещены на "
+"боковой панели администратора WordPress для этого экземпляра Redux. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:626
+msgid "Indicates if the compiler flag is enabled for this instance of Redux."
+msgstr ""
+"Указывает, является ли флаг компилятор включен для этого экземпляра Redux. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:631
+msgid ""
+"Indicates if output flag for globally shutting off all CSS output is enabled "
+"for this instance of Redux."
+msgstr ""
+"Указывает, что выходной флаг глобально перекрывая весь вывод CSS включен для "
+"этого экземпляра Redux. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:636
+msgid ""
+"The output_tag variable sets whether or not dynamic CSS will be generated "
+"for the customizer and Google fonts for this instance of Redux."
+msgstr ""
+"В output_tag переменная устанавливает, будет ли или не быть сгенерированы "
+"динамический CSS для настройщика и шрифтов Google для этого экземпляра "
+"Redux. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:645
+msgid ""
+"The specified template path containing custom template files for this "
+"instance of Redux."
+msgstr ""
+"Указанный путь шаблон, содержащий пользовательские файлы шаблонов для этого "
+"экземпляра Redux. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:650
+msgid "List of template files overriding the default Redux template files."
+msgstr ""
+"Список файлов шаблонов файлов временной отмены шаблона по умолчанию Redux. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:676
+msgid "Indicates the installed Redux extensions and their version numbers."
+msgstr "Указывает установленные расширения Redux и номера их версий. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:705
+msgid "Theme"
+msgstr "Тема "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:710,
+#: wp-content/themes/searchly/woocommerce/single-product-reviews.php:73
+msgid "Name"
+msgstr "Имя "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:711
+msgid "The name of the current active theme."
+msgstr "Название текущей активной темы. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:715,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2640
+msgid "Version"
+msgstr "Версия "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:716
+msgid "The installed version of the current active theme."
+msgstr "Установленная версия текущей активной темы. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:722
+msgid "is available"
+msgstr "доступен "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:728
+msgid "Author URL"
+msgstr "Автор URL "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:729
+msgid "The theme developers URL."
+msgstr "Разработчики тема URL. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:733
+msgid "Child Theme"
+msgstr "Ребенок Theme "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:734
+msgid "Displays whether or not the current theme is a child theme."
+msgstr "Отображает ли не текущая тема является дочерней темой. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:737
+msgid ""
+"If you're modifying Redux Framework or a parent theme you didn't build "
+"personally, we recommend using a child theme. See: <a href=\"%s\" target="
+"\"_blank\">How to create a child theme</a>"
+msgstr ""
+"Если вы изменяете Redux Framework или родительской темы, которые вы не "
+"строил лично, мы рекомендуем использовать детскую тему. См: <a href=\"%s\" "
+"target=\"_blank\"> Как создать ребенка тема </a> "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:745
+msgid "Parent Theme Name"
+msgstr "Родитель Имя Тема "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:747
+msgid "The name of the parent theme."
+msgstr "Название родительской темы. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:752
+msgid "Parent Theme Version"
+msgstr "Родитель Theme Версия "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:754
+msgid "The installed version of the parent theme."
+msgstr "Установленная версия родительской темы. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:759
+msgid "Parent Theme Author URL"
+msgstr "Родитель Тема Автор URL "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/status_report.php:761
+msgid "The parent theme developers URL."
+msgstr "Разработчики родительского тема URL. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/support.php:2
+msgid "Redux Framework - Support"
+msgstr "Redux Framework - Поддержка "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/support.php:4
+msgid ""
+"We are an open source project used by developers to make powerful control "
+"panels."
+msgstr ""
+"Мы проект с открытым исходным кодом, используемый разработчиками, чтобы "
+"сделать мощные панели управления. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/support.php:19,
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/support.php:40
+msgid "Generate a Support URL"
+msgstr "Сформировать URL поддержки "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/support.php:20
+msgid "Select Support Type"
+msgstr "Выберите тип поддержки "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/support.php:21,
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/support.php:87
+msgid "How to Get Support"
+msgstr "Как получить консультацию в службе техподдержки "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/support.php:27
+msgid "Submit a Support Request"
+msgstr "Отправить заявку на получение поддержки "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/support.php:31
+msgid "To get started, we will need to generate a support hash."
+msgstr "Для начала, нам нужно будет генерировать хэш поддержки. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/support.php:35
+msgid ""
+"This will provide to your developer all the information they may need to "
+"remedy your issue. This action WILL send information securely to a remote "
+"server. To see the type of information sent, please look at the  <a href=\"%s"
+"\">Status tab</a>."
+msgstr ""
+"Это позволит вашему веб-разработчику всю информацию, которую они, возможно, "
+"потребуется, чтобы исправить проблему. Это действие будет передавать "
+"информацию безопасно на удаленный сервер. Чтобы увидеть тип информации , "
+"посылаемой, пожалуйста , смотрите на странице <a href=\"%s\"> закладке "
+"Статус </a>. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/support.php:52
+msgid "Select Your Support Type"
+msgstr "Выберите тип поддержки "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/support.php:56
+msgid "What type of user are you?"
+msgstr "Какой тип пользователя вы? "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/support.php:63
+msgid "User"
+msgstr "Пользователь "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/support.php:65
+msgid "I am a user, using a pre-built product."
+msgstr "Я пользователь, используя предварительно построенную продукт. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/support.php:70
+msgid "Developer"
+msgstr "Проявитель "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/support.php:72
+msgid "I am a developer, building a product using Redux."
+msgstr "Я разработчик, создание продукта с использованием Redux. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/support.php:92
+msgid ""
+"Please proceed to the Redux Framework issue tracker and supply us with your "
+"support URL below. Please also provide any information that will help us to "
+"reproduce your issue."
+msgstr ""
+"Пожалуйста, перейдите к системе отслеживания проблем Redux Framework и "
+"предоставить нам свой URL поддержки ниже. Просьба также предоставить любую "
+"информацию, которая поможет нам воспроизвести проблему. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/support.php:101
+msgid ""
+"Listed below are the Wordpress plugins and/or theme installed on your site "
+"that utilize Redux Framework. We do not directly support products created "
+"with our framework.  It is the responsibility of the plugin or theme "
+"developer to support their work. You will need to contact the author(s) of "
+"the products listed below with your support questions."
+msgstr ""
+"Ниже перечислены Wordpress плагинов и / или темы, установленные на вашем "
+"сайте, которые используют Redux Framework. Мы напрямую не поддерживают "
+"продукты, созданные с помощью нашей системы. Это ответственность плагин или "
+"тема разработчика, чтобы поддержать их работу. Вам нужно будет связаться с "
+"автором (ами) продуктов, перечисленных ниже с вашими вопросами поддержки. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/support.php:105
+msgid ""
+"Please be sure to include for your developer - via cut and paste - the "
+"Support URL in the box below."
+msgstr ""
+"Пожалуйста, не забудьте указать для разработчика - с помощью вырезания и "
+"вставки - URL поддержки в окне, расположенном ниже. "
+
+#: wp-content/themes/searchly/admin/redux-framework/inc/welcome/views/support.php:134
+msgid ""
+"Should the developer not be responsive, read the <a href=\"%s\" target="
+"\"_blank\">following article</a> before asking for support from us directly."
+msgstr ""
+"Если разработчик не будет реагировать, читать <a href=\"%s\" target=\"_blank"
+"\"> следующей статье </a> , прежде чем просить поддержки у нас напрямую. "
+
+#: wp-content/themes/searchly/admin/redux-framework/templates/panel/footer.tpl.php:51,
+#: wp-content/themes/searchly/admin/redux-framework/templates/panel/header_stickybar.tpl.php:21
+msgid "Save Changes"
+msgstr "Сохранить изменения "
+
+#: wp-content/themes/searchly/admin/redux-framework/templates/panel/footer.tpl.php:55,
+#: wp-content/themes/searchly/admin/redux-framework/templates/panel/header_stickybar.tpl.php:25
+msgid "Reset Section"
+msgstr "Сбросить Раздел "
+
+#: wp-content/themes/searchly/admin/redux-framework/templates/panel/footer.tpl.php:56,
+#: wp-content/themes/searchly/admin/redux-framework/templates/panel/header_stickybar.tpl.php:26
+msgid "Reset All"
+msgstr "Сбросить все "
+
+#: wp-content/themes/searchly/admin/redux-framework/templates/panel/footer.tpl.php:61,
+#: wp-content/themes/searchly/admin/redux-framework/templates/panel/header_stickybar.tpl.php:29
+msgid "Working..."
+msgstr "За работой... "
+
+#: wp-content/themes/searchly/admin/redux-framework/templates/panel/header_stickybar.tpl.php:15
+msgid "Expand"
+msgstr "Увеличить "
+
+#: wp-content/themes/searchly/admin/redux-framework/templates/panel/header.tpl.php:11,
+#: wp-content/themes/searchly/admin/redux-framework/templates/panel/header.tpl.php:49
+msgid "Developer Mode Enabled"
+msgstr "Режим разработчика Включено "
+
+#: wp-content/themes/searchly/admin/redux-framework/templates/panel/header.tpl.php:20
+msgid "WP_DEBUG is enabled"
+msgstr "WP_DEBUG включена "
+
+#: wp-content/themes/searchly/admin/redux-framework/templates/panel/header.tpl.php:26
+msgid "you are working in a localhost environment"
+msgstr "Вы работаете в среде локального хоста "
+
+#: wp-content/themes/searchly/admin/redux-framework/templates/panel/header.tpl.php:31
+msgid "and"
+msgstr "и "
+
+#: wp-content/themes/searchly/admin/redux-framework/templates/panel/header.tpl.php:34
+msgid "This has been automatically enabled because"
+msgstr "Это была автоматически включена, так как "
+
+#: wp-content/themes/searchly/admin/redux-framework/templates/panel/header.tpl.php:36
+msgid ""
+"If you are not a developer, your theme/plugin author shipped with developer "
+"mode enabled. Contact them directly to fix it."
+msgstr ""
+"Если вы не являетесь разработчиком, ваш автор темы / плагин поставляется с "
+"режим разработчика включен. Свяжитесь с ними напрямую, чтобы исправить это."
+
+#: wp-content/themes/searchly/admin/redux-framework/templates/panel/header.tpl.php:58
+msgid "FORCED DEV MODE OFF ENABLED"
+msgstr "ПРИНУДИТЕЛЬНЫЙ DEV MODE OFF ВКЛЮЧЕНО "
+
+#: wp-content/themes/searchly/archive.php:45,
+#: wp-content/themes/searchly/author.php:51,
+#: wp-content/themes/searchly/category.php:45,
+#: wp-content/themes/searchly/home.php:47,
+#: wp-content/themes/searchly/search.php:49,
+#: wp-content/themes/searchly/tag.php:36
+msgid "<"
+msgstr "< "
+
+#: wp-content/themes/searchly/archive.php:46,
+#: wp-content/themes/searchly/author.php:52,
+#: wp-content/themes/searchly/category.php:46,
+#: wp-content/themes/searchly/home.php:48,
+#: wp-content/themes/searchly/search.php:50,
+#: wp-content/themes/searchly/tag.php:37
+msgid ">"
+msgstr "> "
+
+#: wp-content/themes/searchly/comments.php:29
+msgctxt "comments title"
+msgid "One thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] "Одна мысль о “%2$s” "
+msgstr[1] "Одна мысль о &ldquo; %2$s &rdquo;"
+
+#: wp-content/themes/searchly/comments.php:38,
+#: wp-content/themes/searchly/comments.php:56
+msgid "Comment navigation"
+msgstr "Комментарий навигации "
+
+#: wp-content/themes/searchly/comments.php:41,
+#: wp-content/themes/searchly/comments.php:59
+msgid "Older Comments"
+msgstr "Старые комментарии "
+
+#: wp-content/themes/searchly/comments.php:42,
+#: wp-content/themes/searchly/comments.php:60
+msgid "Newer Comments"
+msgstr "Новые Комментарии "
+
+#: wp-content/themes/searchly/comments.php:72
+msgid "Comments are closed."
+msgstr "Комментирование не разрешено. "
+
+#: wp-content/themes/searchly/comments.php:77
+msgid "Enter Your Name*"
+msgstr "Введите ваше имя "
+
+#: wp-content/themes/searchly/comments.php:78
+msgid "Enter Your Email*"
+msgstr "Введите ваш адрес эл.почты "
+
+#: wp-content/themes/searchly/comments.php:79
+msgid "Enter site URL here"
+msgstr "Введите URL сайта здесь "
+
+#: wp-content/themes/searchly/comments.php:81
+msgid "Comments*"
+msgstr "Комментарии "
+
+#: wp-content/themes/searchly/functions.php:127
+msgid "Primary Menu"
+msgstr "Первичная Меню "
+
+#: wp-content/themes/searchly/functions.php:128
+msgid "Footer Menu"
+msgstr "Нижне меню "
+
+#: wp-content/themes/searchly/functions.php:379
+msgid "%1$s"
+msgstr "%1$s "
+
+#: wp-content/themes/searchly/functions.php:384
+msgid "Your comment is awaiting moderation."
+msgstr "Ваш комментарий ожидает модерации "
+
+#: wp-content/themes/searchly/functions.php:393
+msgid "Edit"
+msgstr "Редактировать "
+
+#: wp-content/themes/searchly/functions.php:394
+msgid "Reply"
+msgstr "Ответить "
+
+#: wp-content/themes/searchly/functions.php:654,
+#: wp-content/themes/searchly/functions.php:723
+msgid "No Comments"
+msgstr "Нет комментариев "
+
+#: wp-content/themes/searchly/functions.php:655,
+#: wp-content/themes/searchly/functions.php:725
+msgid "1 Comment"
+msgstr "1 комментарий "
+
+#: wp-content/themes/searchly/functions.php:656,
+#: wp-content/themes/searchly/functions.php:721
+msgid "% Comments"
+msgstr "% Комментариев "
+
+#: wp-content/themes/searchly/functions.php:663
+msgid " Comments Off "
+msgstr " Комментарии отключены  "
+
+#: wp-content/themes/searchly/functions.php:676
+msgid "Enter your password to view comments."
+msgstr "Введите свой пароль для просмотра комментариев. "
+
+#: wp-content/themes/searchly/functions.php:703
+msgid "Comment on %s"
+msgstr "Комментарий на %s "
+
+#: wp-content/themes/searchly/functions.php:919
+msgid "Results For : "
+msgstr "результаты для  "
+
+#: wp-content/themes/searchly/functions.php:1005,
+#: wp-content/themes/searchly/functions.php:1065
+msgid "%d"
+msgstr "%d "
+
+#: wp-content/themes/searchly/functions.php:1019,
+#: wp-content/themes/searchly/functions.php:1094
+msgid "Total Amount : %s"
+msgstr "Общая сумма: %s "
+
+#: wp-content/themes/searchly/functions.php:1399
+msgid "Four Column Dynamic Sidebar"
+msgstr "Четыре колонки Dynamic Боковая панель "
+
+#: wp-content/themes/searchly/functions.php:1414
+msgid "Three Column Dynamic Sidebar"
+msgstr "Три колонки Dynamic Боковая панель "
+
+#: wp-content/themes/searchly/functions.php:1479,
+#: wp-content/themes/searchly/template-parts/theme-welcome-header.php:22,
+#: wp-content/themes/searchly/template-parts/theme-welcome-header.php:23
+msgid "http://"
+msgstr "http:// "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_Ajax.php:40
+msgid "Please Try Again"
+msgstr "Пожалуйста, попробуйте снова "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_Ajax.php:135
+msgid "Remove Embed"
+msgstr "Удалить встроенную "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_Ajax.php:139
+msgid "No oEmbed Results Found for %s. View more info at"
+msgstr "Не найдено oEmbed результатов  для %s. Больше информации на "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_Field.php:891
+msgid "Add Group"
+msgstr "Добавить группу "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_Field.php:892
+msgid "Remove Group"
+msgstr "Удалить группу "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_Field.php:914,
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_Field.php:918
+msgid "None"
+msgstr "обыкновенный "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:86,
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:119
+msgid "Clear"
+msgstr "Чисто "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:88
+msgid "Select Color"
+msgstr "Выбрать цвет "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:89
+msgid "Current Color"
+msgstr "Текущий цвет: "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:109
+msgctxt "Valid formatDate string for jquery-ui datepicker"
+msgid "mm/dd/yy"
+msgstr "мм/дд/гг  "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:110
+msgid "Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday"
+msgstr "Воскресенье, понедельник, вторник, среда, четверг, пятница, суббота "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:111
+msgid "Su, Mo, Tu, We, Th, Fr, Sa"
+msgstr "Вс, Пн, Вт, Ср, Чт, Пт, Сб "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:112
+msgid "Sun, Mon, Tue, Wed, Thu, Fri, Sat"
+msgstr "Вс, Пн, Вт, Ср, Чт, Пт, Сб "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:113
+msgid ""
+"January, February, March, April, May, June, July, August, September, "
+"October, November, December"
+msgstr ""
+"Январь, февраль, март, апрель, май, июнь, июль, август, сентябрь, октябрь, "
+"ноябрь, декабрь "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:114
+msgid "Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec"
+msgstr ""
+"Январь, февраль, март, апрель, май, июнь, июль, август, сентябрь, октябрь, "
+"ноябрь, декабрь"
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:115
+msgid "Next"
+msgstr "Следующий "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:116
+msgid "Prev"
+msgstr "Предыдущий "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:117
+msgid "Today"
+msgstr "Cегодня "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:118,
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:128
+msgid "Done"
+msgstr "Готово "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:122
+msgid "Choose Time"
+msgstr "Выберите время "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:123
+msgid "Time"
+msgstr "Продолжительность "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:124
+msgid "Hour"
+msgstr "Час "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:125
+msgid "Minute"
+msgstr "Минуты "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:126
+msgid "Second"
+msgstr "Секунды "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:127
+msgid "Now"
+msgstr "Сейчас "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:129
+msgctxt ""
+"Valid formatting string, as per http://trentrichardson.com/examples/"
+"timepicker/"
+msgid "hh:mm TT"
+msgstr "чч:мм tt "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:135
+msgid "Use this file"
+msgstr "Использовать этот файл "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:136,
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_Types.php:984
+msgid "Remove Image"
+msgstr "Удалить изображение "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:138,
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_Types.php:998
+msgid "File:"
+msgstr "Файл: "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:139,
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_Types.php:1001
+msgid "Download"
+msgstr "Скачать "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_JS.php:140
+msgid "Select / Deselect All"
+msgstr "Выбрать/Отменить все "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_Types.php:298
+msgid "Add Row"
+msgstr "Добавить строку "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_Types.php:735,
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_Types.php:783
+msgid "No terms"
+msgstr "Нет терминов "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_Types.php:848
+msgid "Add or Upload Files"
+msgstr "Выберите или загрузите файлы "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2_Types.php:908
+msgid "Add or Upload File"
+msgstr "Добавьте или загрузите файл "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2.php:120
+msgid "Metabox configuration is required to have an ID parameter"
+msgstr "Конфигурации Metabox требуется параметр ID "
+
+#: wp-content/themes/searchly/inc/cmb/includes/CMB2.php:326
+msgid "Click to toggle"
+msgstr "Нажмите для переключения "
+
+#: wp-content/themes/searchly/inc/cmb/includes/helper-functions.php:249
+msgid "Save"
+msgstr "Сохранить "
+
+#: wp-content/themes/searchly/inc/functions/searchly-demos.php:3
+msgid "demos"
+msgstr "Примеры "
+
+#: wp-content/themes/searchly/inc/functions/searchly-demos.php:6
+msgid "d"
+msgstr "дни "
+
+#: wp-content/themes/searchly/inc/functions/searchly-demos.php:7
+msgid "e"
+msgstr "E "
+
+#: wp-content/themes/searchly/inc/functions/searchly-demos.php:8
+msgid "m"
+msgstr "м. "
+
+#: wp-content/themes/searchly/inc/functions/searchly-demos.php:9
+msgid "o"
+msgstr "o "
+
+#: wp-content/themes/searchly/inc/functions/searchly-demos.php:10
+msgid "s"
+msgstr "сек "
+
+#: wp-content/themes/searchly/inc/functions/searchly-demos.php:17
+msgid "Searchly"
+msgstr "Searchly "
+
+#: wp-content/themes/searchly/inc/functions/searchly-demos.php:18
+msgid "SEO and Marketing Wordpress theme"
+msgstr "SEO и маркетинг Wordpress тема "
+
+#: wp-content/themes/searchly/inc/functions/searchly-demos.php:19
+msgid "Checkout All Awesome Demos!"
+msgstr "Оформить заказ Все Потрясающие Демос! "
+
+#: wp-content/themes/searchly/inc/functions/searchly-demos.php:24
+msgid "demo-image-1"
+msgstr "демо-образ-1 "
+
+#: wp-content/themes/searchly/inc/functions/searchly-demos.php:25
+msgid "Main Demo"
+msgstr "Главная Демо "
+
+#: wp-content/themes/searchly/inc/functions/searchly-demos.php:30
+msgid "demo-image-2"
+msgstr "демо-образ-2 "
+
+#: wp-content/themes/searchly/inc/functions/searchly-demos.php:31
+msgid "Demo 02"
+msgstr "Демо "
+
+#: wp-content/themes/searchly/inc/functions/searchly-demos.php:36
+msgid "demo-image-3"
+msgstr "демо-образ-3 "
+
+#: wp-content/themes/searchly/inc/functions/searchly-demos.php:37
+msgid "Demo 03"
+msgstr "Демо "
+
+#: wp-content/themes/searchly/inc/functions/searchly-demos.php:42
+msgid "demo-image-4"
+msgstr "демо-образ-4 "
+
+#: wp-content/themes/searchly/inc/functions/searchly-demos.php:43
+msgid "Demo 04"
+msgstr "Демо "
+
+#: wp-content/themes/searchly/inc/functions/searchly-demos.php:48
+msgid "demo-image-5"
+msgstr "демо-образ-5 "
+
+#: wp-content/themes/searchly/inc/functions/searchly-demos.php:49
+msgid "Demo 05"
+msgstr "Демо "
+
+#: wp-content/themes/searchly/inc/functions/searchly-demos.php:54
+msgid "demo-image-6"
+msgstr "демо-образ-6 "
+
+#: wp-content/themes/searchly/inc/functions/searchly-demos.php:55
+msgid "Demo 06"
+msgstr "Демо "
+
+#: wp-content/themes/searchly/inc/functions/searchly-menu-walker.php:139
+msgid "%s (Invalid)"
+msgstr "%s (Недействителен) "
+
+#: wp-content/themes/searchly/inc/functions/searchly-menu-walker.php:143
+msgid "%s (Pending)"
+msgstr "%s (Ожидает) "
+
+#: wp-content/themes/searchly/inc/functions/searchly-menu-walker.php:167
+msgid "Move up"
+msgstr "Вверх "
+
+#: wp-content/themes/searchly/inc/functions/searchly-menu-walker.php:180
+msgid "Move down"
+msgstr "Вниз "
+
+#: wp-content/themes/searchly/inc/functions/searchly-menu-walker.php:182,
+#: wp-content/themes/searchly/inc/functions/searchly-menu-walker.php:184
+msgid "Edit Menu Item"
+msgstr "Редактировать пункт меню "
+
+#: wp-content/themes/searchly/inc/functions/searchly-menu-walker.php:200
+msgid "Navigation Label"
+msgstr "Ярлык навигации "
+
+#: wp-content/themes/searchly/inc/functions/searchly-menu-walker.php:206
+msgid "Title Attribute"
+msgstr "Title Attribute "
+
+#: wp-content/themes/searchly/inc/functions/searchly-menu-walker.php:213
+msgid "Open link in a new window/tab"
+msgstr "Открыть ссылку в новом окне? "
+
+#: wp-content/themes/searchly/inc/functions/searchly-menu-walker.php:218
+msgid "CSS Classes (optional)"
+msgstr "CSS классы (не обязательно) "
+
+#: wp-content/themes/searchly/inc/functions/searchly-menu-walker.php:224
+msgid "Link Relationship (XFN)"
+msgstr "Link Relationship (XFN)  "
+
+#: wp-content/themes/searchly/inc/functions/searchly-menu-walker.php:232
+msgid ""
+"The description will be displayed in the menu if the current theme supports "
+"it."
+msgstr ""
+"Описание будет отображаться в меню, если текущая тема поддерживает данный "
+"функционал. "
+
+#: wp-content/themes/searchly/inc/functions/searchly-menu-walker.php:242
+msgid "Mega Menu"
+msgstr "Мега меню "
+
+#: wp-content/themes/searchly/inc/functions/searchly-menu-walker.php:243
+msgid "Yes"
+msgstr "Да "
+
+#: wp-content/themes/searchly/inc/functions/searchly-menu-walker.php:255
+msgid "Original: %s"
+msgstr "Оригинал: %s "
+
+#: wp-content/themes/searchly/inc/functions/searchly-menu-walker.php:269,
+#: wp-content/themes/searchly/woocommerce/myaccount/my-orders.php:92
+msgid "Cancel"
+msgstr "Отмена"
+
+#: wp-content/themes/searchly/inc/functions/searchly-wc-functions.php:53,
+#: wp-content/themes/searchly/woocommerce/cart/cart.php:58
+msgid "Remove this item"
+msgstr "Удалить эту позицию "
+
+#: wp-content/themes/searchly/inc/functions/searchly-wc-functions.php:66
+msgid "<a class=\"product-thumbnail\" href=\"\">"
+msgstr "<a class=\"product-thumbnail\" href=\"\"> "
+
+#: wp-content/themes/searchly/inc/functions/searchly-wc-functions.php:68,
+#: wp-content/themes/searchly/inc/functions/searchly-wc-functions.php:72
+msgid "</a>"
+msgstr "</a> "
+
+#: wp-content/themes/searchly/inc/functions/searchly-wc-functions.php:69
+msgid "<div class=\"product-meta\">"
+msgstr "<div class=\"product-meta\"> "
+
+#: wp-content/themes/searchly/inc/functions/searchly-wc-functions.php:70
+msgid "<a href=\"%s\">"
+msgstr "<a href=\"%s\">"
+
+#: wp-content/themes/searchly/inc/functions/searchly-wc-functions.php:71
+msgid "%s "
+msgstr "%s "
+
+#: wp-content/themes/searchly/inc/functions/searchly-wc-functions.php:77
+msgid "</div>"
+msgstr "</div> "
+
+#: wp-content/themes/searchly/inc/functions/searchly-wc-functions.php:80
+msgid "</li>"
+msgstr "</li> "
+
+#: wp-content/themes/searchly/inc/functions/searchly-wc-functions.php:88
+msgid "<li><p class=\"total\"><strong> Subtotal %s </strong> </p></li>"
+msgstr "<li><p class=\"total\"><strong>  Итого %s </strong> </p></li>"
+
+#: wp-content/themes/searchly/inc/functions/searchly-wc-functions.php:89
+msgid ""
+"<li><p class=\"buttons\"><a href=\"%s\" class=\"button wc-forward\"> View "
+"Cart </a>"
+msgstr ""
+"<li><p class=\"buttons\"><a href=\"%s\" class=\"button wc-forward\"> "
+"Просмотр корзины </a>"
+
+#: wp-content/themes/searchly/inc/functions/searchly-wc-functions.php:90
+msgid "<li><a href=\"%s\" class=\"button checkout wc-forward\"> Checkout </a>"
+msgstr "<li><a href=\"%s\" class=\"button checkout wc-forward\"> заказ </a>"
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:23
+msgid "Page Options"
+msgstr "параметры страницы "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:43
+msgid "Right Position"
+msgstr "правое положение "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:44
+msgid "Left Position"
+msgstr "левое положение "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:77
+msgid "If blank, default logo will be taken"
+msgstr "Если оставить поле пустым, по умолчанию логотип будет принято  "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:88
+msgid "Light Header"
+msgstr "Свет заголовка "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:89
+msgid "Dark Header"
+msgstr "Темный Заголовок "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:90
+msgid "Transparent Header"
+msgstr "Прозрачный заголовк "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:95
+msgid "Header Background Color"
+msgstr "Цвет фона шапки "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:96
+msgid "Set Header Background Color"
+msgstr "Набор заголовка Цвет фона "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:103
+msgid "Header Font Color"
+msgstr "Шрифт заголовка Цвет "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:104
+msgid "Set Header font color"
+msgstr "Установить цвет шрифта заголовка "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:117
+msgid "Header Style Default"
+msgstr "Заголовок Style По умолчанию "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:118
+msgid "Header Style One"
+msgstr "Заголовок Стиль One "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:119
+msgid "Header Style Two"
+msgstr "Заголовок Стиль Два"
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:120
+msgid "Header Style Three"
+msgstr "Заголовок Стиль Три "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:121
+msgid "Header Style Four"
+msgstr "Заголовок Стиль Четыре "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:122
+msgid "Header Style Five"
+msgstr "Заголовок Стиль Пять "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:123
+msgid "Header Style Six"
+msgstr "Заголовок Стиль Шесть "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:137
+msgid "By Default It will show the default menu"
+msgstr "По умолчанию он будет показывать меню по умолчанию "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:153
+msgid "No Banner"
+msgstr "Нет Баннер "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:155,
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:175
+msgid "Slider Shortcode"
+msgstr "Шорткод слайдера  "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:176
+msgid "Enter slider shortcode"
+msgstr "Введите слайдер шорткод "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:207
+msgid "Default Widget Area"
+msgstr "По умолчанию Widget Area"
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:208
+msgid "Customize Widget Area"
+msgstr "Настройка виджетов Площадь "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:214
+msgid "By Default It will not show any widget area"
+msgstr "По умолчанию он не будет показывать любой виджет область "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:222
+msgid "Footer Widget Background Color"
+msgstr "Footer Виджет Цвет фона "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:223
+msgid "Set footer widget background color"
+msgstr "Установить нижний колонтитулы цвет фона виджета "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:225
+msgid "Background Image will get priority on background color"
+msgstr "Фоновое изображение будет получить приоритет на цвет фона "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:233
+msgid ""
+"if not set default background image will be shown from theme option panel"
+msgstr ""
+"если не установить фоновое изображение по умолчанию будет отображаться с "
+"темой опции панели "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:239
+msgid "Footer Widget Font Color"
+msgstr "Footer Виджет Цвет шрифта "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:240
+msgid "Set footer widget font color"
+msgstr "Установить нижний колонтитулы цвет шрифта виджета "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:242
+msgid "set default color if blank"
+msgstr "установить цвет по умолчанию, если пустой "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:249
+msgid ""
+"select options for the footer logo, make sure the show logo option is "
+"enabled in Footer options in Theme Option"
+msgstr ""
+"выберите параметры для колонтитула логотипа, убедитесь, что опция логотип "
+"выставки включена в настройках Footer в Theme Option "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:254
+msgid "Default Logo"
+msgstr "По умолчанию Логотип "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:255
+msgid "Same as Page Logo"
+msgstr "То же, что страница Логотип "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:256
+msgid "Upload Logo"
+msgstr "Загрузить логотип "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:264
+msgid "upload logo for footer, if blank no logo will be shown"
+msgstr ""
+"загрузить логотип для колонтитула, если пустой логотип не будет отображаться "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:271
+msgid "Bottom Footer Background Color"
+msgstr "Нижняя Footer Цвет фона "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:272
+msgid "Set bottom footer background color"
+msgstr "Установить нижний колонтитул цвет фона "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:279
+msgid "Bottom Footer Font Color"
+msgstr "Нижняя Footer Цвет шрифта "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-page.php:280
+msgid "Set bottom footer font color"
+msgstr "Установить нижний колонтитул цвет шрифта "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-post.php:35
+msgid "Predefined Icons"
+msgstr "Предустановленные иконки "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-post.php:36
+msgid "Upload Image"
+msgstr "Загрузить изображение "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-post.php:73
+msgid "Gallery Format Settings"
+msgstr "Настройки Галерея Формат "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-post.php:77
+msgid "Upload Gallery Images"
+msgstr "Загрузить Галерея изображений "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-post.php:78
+msgid "Upload Your Gallery Images"
+msgstr "Загрузить вашу галерею изображений "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-post.php:91
+msgid "Video Format Settings"
+msgstr "Настройки Формат видео "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-post.php:95
+msgid "Upload Video"
+msgstr "Загрузить видео "
+
+#: wp-content/themes/searchly/inc/metabox/metabox-post.php:96
+msgid "Upload Your video"
+msgstr "Загрузка видео "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:30
+msgid "Js Composer"
+msgstr "Js Композитор "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:38
+msgid "Searchly Custom Post Type"
+msgstr "Searchly Пользовательские сообщение Тип "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:48,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:39
+msgid "Searchly Widgets Plugin"
+msgstr "Searchly Виджеты плагин "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:58,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:81
+msgid "Searchly Visual Composer Addons"
+msgstr "Addons Searchly Визуальные Композитор "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:68
+msgid "Searchly Managment"
+msgstr "Searchly Managment "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:78
+msgid "Slider Revolution Responsive WordPress Plugin"
+msgstr "Slider Революция Отзывчивый WordPress плагин "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:85
+msgid "Ultimate VC Addons"
+msgstr "Окончательный VC плагины "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:93
+msgid "WooCommerce - excelling eCommerce"
+msgstr "WooCommerce - превосходя электронной коммерции "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:98
+msgid "Envato WordPress Toolkit"
+msgstr "Envato WordPress Toolkit "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:108,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:124
+msgid "Contact Form 7"
+msgstr "Контактная форма 7 "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:112
+msgid "Contact Form 7 for Widgets"
+msgstr "Контактный формуляр 7 для виджетов "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:118
+msgid "WordPress Importer"
+msgstr "Импортер WordPress "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:147,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:334
+msgid "Install Required Plugins"
+msgstr "Установите необходимые Плагины"
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:148,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:335
+msgid "Install Plugins"
+msgstr "Установить Плагины "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:149,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:336
+msgid "Installing Plugin: %s"
+msgstr "Установка Плагина:  %s "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:150,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:337
+msgid "Something went wrong with the plugin API."
+msgstr "Что-то пошло не так с API плагина "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:151,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:338
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] "Эта тема требует следующие плагины %s "
+msgstr[1] "Эта тема требует следующий плагин: %1$s. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:156,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:343
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] "Эта тема рекомендует следующий плагин: %1$s. "
+msgstr[1] "Эта тема рекомендует следующие плагин: %1$s. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:161,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:348
+msgid ""
+"Sorry, but you do not have the correct permissions to install the %1$s "
+"plugin."
+msgid_plural ""
+"Sorry, but you do not have the correct permissions to install the %1$s "
+"plugins."
+msgstr[0] ""
+"Извините, но у вас нет необходимых разрешений , чтобы установить %1$s "
+"плагин. "
+msgstr[1] ""
+"Извините, но у вас нет необходимых разрешений , чтобы установить %1$s "
+"плагин. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:166,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:353
+msgid ""
+"The following plugin needs to be updated to its latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgid_plural ""
+"The following plugins need to be updated to their latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+"Этот плагин должен быть обновлен до последней версии, чтобы обеспечить "
+"максимальную совместимость с данной темой: %1$s. "
+msgstr[1] ""
+"Этот плагин должен быть обновлен до последней версии, чтобы обеспечить "
+"максимальную совместимость с данной темой: %1$s. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:171,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:358
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] "Существует обновление для: %1$s . "
+msgstr[1] "Существует обновление для: %1$s . "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:176,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:363
+msgid ""
+"Sorry, but you do not have the correct permissions to update the %1$s plugin."
+msgid_plural ""
+"Sorry, but you do not have the correct permissions to update the %1$s "
+"plugins."
+msgstr[0] ""
+"Извините, но у вас нет необходимых разрешений , чтобы обновить %1$s плагин. "
+msgstr[1] ""
+"Извините, но у вас нет необходимых разрешений , чтобы обновить %1$s плагин. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:181,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:368
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] "Следующий необходимый плагин сейчас неактивен: %1$s. "
+msgstr[1] "Следующий необходимый плагин сейчас неактивен: %1$s. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:186,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:373
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] "Следующий рекомендуемый плагин сейчас неактивен: %1$s. "
+msgstr[1] "Следующий рекомендуемый плагин сейчас неактивен: %1$s. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:191,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:378
+msgid ""
+"Sorry, but you do not have the correct permissions to activate the %1$s "
+"plugin."
+msgid_plural ""
+"Sorry, but you do not have the correct permissions to activate the %1$s "
+"plugins."
+msgstr[0] ""
+"Извините, но у вас нет необходимых разрешений , чтобы активировать %1$s "
+"плагин. "
+msgstr[1] ""
+"Извините, но у вас нет необходимых разрешений , чтобы активировать %1$s "
+"плагин. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:196,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:383
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] "Установить плагин "
+msgstr[1] "Установить плагин "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:201,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:388
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] "Начать обновление плагина "
+msgstr[1] "Начать обновление плагина "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:206,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:393
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] "Начало активации плагина "
+msgstr[1] "Начало активации плагина "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:211,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:398
+msgid "Return to Required Plugins Installer"
+msgstr "Вернуться к установщику необходимых плагинов "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:212,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:400,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:3246
+msgid "Plugin activated successfully."
+msgstr "Плагин успешно активирован. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:213,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:401,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:3039
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] "Этот плагин успешно активирован: "
+msgstr[1] "Этот плагин успешно активирован: "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:214,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:402
+msgid "No action taken. Plugin %1$s was already active."
+msgstr "Никаких действий не принимается. Плагин %1$s уже был активным. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:215,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:403
+msgid ""
+"Plugin not activated. A higher version of %s is needed for this theme. "
+"Please update the plugin."
+msgstr ""
+"Плагин не активируется. Чем выше версия %s требуется для этой темы. "
+"Необходимо обновить плагин. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:216,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:404
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr "Все плагины установлены и активированы %1$s "
+
+#: wp-content/themes/searchly/inc/plugin-activation/plugin-activation.php:217,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:406
+msgid "Please contact the administrator of this site for help."
+msgstr "Пожалуйста, обратитесь к администратору этого сайта за помощью. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:399
+msgid "Return to the dashboard"
+msgstr "Вернуться на главную "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:405
+msgid "Dismiss this notice"
+msgstr "Игнорировать это уведомление "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:601
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+"Этот плагин должен быть обновлен, чтобы быть совместимым с вашей темой. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:602
+msgid "Update Required"
+msgstr "Требуется обновление "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:719
+msgid "Set the parent_slug config variable instead."
+msgstr "Установить вместо переменной конфигурации parent_slug. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:914,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2620,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:3667
+msgid "Return to the Dashboard"
+msgstr "Вернуться на главную "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:1021
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug "
+"and renaming did not work."
+msgstr ""
+"Пакет удаленного плагина не содержит папку с необходимым и переименование не "
+"произошло. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:1021,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:1024
+msgid ""
+"Please contact the plugin provider and ask them to package their plugin "
+"according to the WordPress guidelines."
+msgstr ""
+"Пожалуйста, обратитесь к поставщику плагинов и попросите их упаковать их "
+"плагин в соответствии с рекомендациями WordPress. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:1024
+msgid ""
+"The remote plugin package consists of more than one file, but the files are "
+"not packaged in a folder."
+msgstr ""
+"Пакет удаленного модуля состоит из более чем одного файла, но файлы не "
+"упакованы в папке. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:1208,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:3035
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr "и "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2069
+msgid "TGMPA v%s"
+msgstr "TGMPA v %s "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2360,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:31,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:45,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:59,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:73,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:87,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:101,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:115,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:130,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:160
+msgid "Required"
+msgstr "Необходимое "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2363
+msgid "Recommended"
+msgstr "Рекомендовано "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2379
+msgid "WordPress Repository"
+msgstr "Репозиторий WordPress "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2382
+msgid "External Source"
+msgstr "Внешний источник "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2385
+msgid "Pre-Packaged"
+msgstr "предварительно загруженный "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2402
+msgid "Not Installed"
+msgstr "Не установлено "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2406
+msgid "Installed But Not Activated"
+msgstr "Установлены но не активированы "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2414
+msgid "Required Update not Available"
+msgstr "Требуется обновление, не доступен "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2417
+msgid "Requires Update"
+msgstr "Требуется обновление "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2420
+msgid "Update recommended"
+msgstr "Обновление рекомендуется "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2429
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr "%1$s, %2$s "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2475
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] "Все <span class=\"count\">(%s)</span>"
+msgstr[1] "Все <span class=\"count\">(%s)</span>"
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2479
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] "Для того, чтобы установить <span class=\"count\">(%s)</span>"
+msgstr[1] "Для того, чтобы установить <span class=\"count\">(%s)</span> "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2483
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] "Доступно обновление <span class=\"count\">(%s)</span>"
+msgstr[1] "Доступно обновление <span class=\"count\">(%s)</span> "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2487
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] "Для того, чтобы активировать<span class=\"count\">(%s)</span> "
+msgstr[1] "Для того, чтобы активировать <span class=\"count\">(%s)</span> "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2569
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr "неизвестно "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2577
+msgid "Installed version:"
+msgstr "Установленная версия: "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2585
+msgid "Minimum required version:"
+msgstr "Минимальная требуемая версия: "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2597
+msgid "Available version:"
+msgstr "Доступные версии: "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2620
+msgid "No plugins to install, update or activate."
+msgstr "Нет плагинов не устанавливать, обновлять или активировать. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2634
+msgid "Plugin"
+msgstr "Плагин "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2635
+msgid "Source"
+msgstr "Источник "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2636
+msgid "Type"
+msgstr "Тип "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2641,
+#: wp-content/themes/searchly/woocommerce/myaccount/my-orders.php:27
+msgid "Status"
+msgstr "Статус "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2690
+msgid "Install %2$s"
+msgstr "Установить %2$s "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2695
+msgid "Update %2$s"
+msgstr "Обновления "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2701
+msgid "Activate %2$s"
+msgstr "Активировать %2$s "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2771
+msgid "Upgrade message from the plugin author:"
+msgstr "Обновление сообщение от плагина автора: "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2804
+msgid "Install"
+msgstr "Установить "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2810
+msgid "Update"
+msgstr "Обновить "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2813
+msgid "Activate"
+msgstr "активировать "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2844
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+"Нет плагинов не были выбраны для установки. Никаких действий не принимается. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2846
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+"Нет плагинов не были выбраны, чтобы быть обновлены. Никаких действий не "
+"принимается. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2887
+msgid "No plugins are available to be installed at this time."
+msgstr "Нет плагинов доступных для установки в это время. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2889
+msgid "No plugins are available to be updated at this time."
+msgstr "Нет плагинов доступных для активации в это время. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:2995
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+"Нет плагинов не были выбраны, чтобы быть активирована. Никаких действий не "
+"принимается. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:3021
+msgid "No plugins are available to be activated at this time."
+msgstr "Нет плагинов доступных для активации в это время. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:3245
+msgid "Plugin activation failed."
+msgstr "Активация плагина не удалась. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:3585
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr "Обновление плагина %1$s( %2$d/%3$d) "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:3588
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr "При установке произошла ошибка %1$s: <strong>%2$s</strong>. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:3590
+msgid "The installation of %1$s failed."
+msgstr "Установка %1$s не удалось. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:3594
+msgid ""
+"The installation and activation process is starting. This process may take a "
+"while on some hosts, so please be patient."
+msgstr ""
+"Процесс установки и активации пуска. Этот процесс может занять некоторое "
+"время, в некоторых хостах, поэтому, пожалуйста, будьте терпеливы. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:3596
+msgid "%1$s installed and activated successfully."
+msgstr "%1$s установлен и успешно активирован. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:3596,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:3604
+msgid "Show Details"
+msgstr "Показать сведения "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:3596,
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:3604
+msgid "Hide Details"
+msgstr "Скрыть сведения "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:3597
+msgid "All installations and activations have been completed."
+msgstr "Все установки и активации были завершены. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:3599
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr "Установка и активация плагина %1$s (%2$d/%3$d) "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:3602
+msgid ""
+"The installation process is starting. This process may take a while on some "
+"hosts, so please be patient."
+msgstr ""
+"Процесс установки начинается. Этот процесс может занять некоторое время, "
+"поэтому, пожалуйста, будьте терпеливы. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:3604
+msgid "%1$s installed successfully."
+msgstr "%1$s успешно установлен. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:3605
+msgid "All installations have been completed."
+msgstr "Все установки были завершены. "
+
+#: wp-content/themes/searchly/inc/plugin-activation/tgm-plugin-activation.php:3607
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr "Установка Плагина %1$s (%2$d/%3$d) "
+
+#: wp-content/themes/searchly/inc/template-tags.php:11
+msgctxt "post date"
+msgid " %s"
+msgstr " %s"
+
+#: wp-content/themes/searchly/inc/template-tags.php:19
+msgctxt "post author"
+msgid " %s"
+msgstr " %s"
+
+#: wp-content/themes/searchly/inc/template-tags.php:25
+msgid "<span class=\"posted-on\">%s</span>"
+msgstr "<span class=\"posted-on\">%s</span> "
+
+#: wp-content/themes/searchly/inc/template-tags.php:29
+msgid "<span class=\"byline\">%s</span>"
+msgstr "<span class=\"byline\">%s</span> "
+
+#: wp-content/themes/searchly/inc/template-tags.php:47,
+#: wp-content/themes/searchly/inc/template-tags.php:59
+msgid ", "
+msgstr "2,4   "
+
+#: wp-content/themes/searchly/inc/template-tags.php:52,
+#: wp-content/themes/searchly/inc/template-tags.php:62
+msgid " %1$s"
+msgstr " %1$s"
+
+#: wp-content/themes/searchly/inc/template-tags.php:71
+msgid "<span class=\"comments-link\">"
+msgstr "<span class=\"comments-link\">"
+
+#: wp-content/themes/searchly/inc/template-tags.php:74
+msgid " 0 Comments"
+msgstr " Нет комментариев "
+
+#: wp-content/themes/searchly/inc/template-tags.php:74
+msgid " 1 Comment"
+msgstr " 1 комментарий "
+
+#: wp-content/themes/searchly/inc/template-tags.php:81,
+#: wp-content/themes/searchly/inc/template-tags.php:98
+msgid " 0 comments"
+msgstr " Комментарии "
+
+#: wp-content/themes/searchly/inc/template-tags.php:81,
+#: wp-content/themes/searchly/inc/template-tags.php:98
+msgid " 1 comment"
+msgstr " 1 Комментарий "
+
+#: wp-content/themes/searchly/inc/template-tags.php:81,
+#: wp-content/themes/searchly/inc/template-tags.php:98
+msgid " Comments"
+msgstr " Комментарии "
+
+#: wp-content/themes/searchly/inc/template-tags.php:85
+msgid "</span>"
+msgstr "<span>"
+
+#: wp-content/themes/searchly/inc/template-tags.php:107,
+#: wp-content/themes/searchly/template-parts/content-page.php:35
+msgid "Edit %s"
+msgstr "Изменить %s "
+
+#: wp-content/themes/searchly/inc/widgets/register-widget-areas.php:6
+msgid "Sidebar"
+msgstr "Боковая панель "
+
+#: wp-content/themes/searchly/inc/widgets/register-widget-areas.php:8
+msgid "Primary Sidebar Widget Area"
+msgstr "Первичный боковой панели виджетов Площадь "
+
+#: wp-content/themes/searchly/inc/widgets/register-widget-areas.php:15
+msgid "Footer Widget"
+msgstr "Footer Widget "
+
+#: wp-content/themes/searchly/inc/widgets/register-widget-areas.php:17
+msgid "Footer Widget Area"
+msgstr "Область нижних виджетов "
+
+#: wp-content/themes/searchly/inc/widgets/register-widget-areas.php:24
+msgid "Woocomerce Sidebar"
+msgstr "Woocomerce Боковая панель "
+
+#: wp-content/themes/searchly/inc/widgets/register-widget-areas.php:26
+msgid "Woocommerce Sidebar Area"
+msgstr "Боковая панель WooCommerce Площадь "
+
+#: wp-content/themes/searchly/inc/widgets/register-widget-areas.php:35
+msgid "Blog Page Before Content Widget"
+msgstr "Блог Страница До Content Widget "
+
+#: wp-content/themes/searchly/inc/widgets/register-widget-areas.php:37
+msgid "Before Blog Page Advertisement Area"
+msgstr "Перед Блог Разместить рекламу на Площадь "
+
+#: wp-content/themes/searchly/inc/widgets/register-widget-areas.php:45
+msgid "Blog Page Before Footer Widget"
+msgstr "Блог Page Перед Footer Widget "
+
+#: wp-content/themes/searchly/inc/widgets/register-widget-areas.php:47
+msgid "After Blog Page Advertisement Area"
+msgstr "После того, как Блог Разместить рекламу на Площадь "
+
+#: wp-content/themes/searchly/search.php:25
+msgid "Results for: %s"
+msgstr "Результаты поиска по запросу: %s "
+
+#: wp-content/themes/searchly/template-parts/content-image-post.php:25,
+#: wp-content/themes/searchly/template-parts/content-page.php:26,
+#: wp-content/themes/searchly/template-parts/content-single.php:45
+msgid "Pages:"
+msgstr "Страницы: "
+
+#: wp-content/themes/searchly/template-parts/content-image-post.php:29
+msgid "Page"
+msgstr "Страница  "
+
+#: wp-content/themes/searchly/template-parts/content-none.php:14
+msgid "Nothing Found"
+msgstr "Ничего не найдено "
+
+#: wp-content/themes/searchly/template-parts/content-none.php:20
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+"Готовы опубликовать свой первый пост? <a href=\"%1$s\">Начните здесь</a>. "
+
+#: wp-content/themes/searchly/template-parts/content-none.php:24
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+"Извините, но ничего нет согласоно условиям поиска. Пожалуйста, попробуйте "
+"еще раз изменив ключевые слова. "
+
+#: wp-content/themes/searchly/template-parts/content-none.php:29
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+"Похоже, мы не можем найти то, что вы ищете. Возможно, вам может помочь "
+"поиск. "
+
+#: wp-content/themes/searchly/template-parts/content-search.php:29,
+#: wp-content/themes/searchly/template-parts/content.php:29
+msgid "read more"
+msgstr "Подробнее "
+
+#: wp-content/themes/searchly/template-parts/content-single-team.php:56
+msgid "My Skills"
+msgstr "мои умения "
+
+#: wp-content/themes/searchly/template-parts/content-single-team.php:136
+msgid "Other Members"
+msgstr "Другие члены "
+
+#: wp-content/themes/searchly/template-parts/theme-courtesy.php:12
+msgid "Image Courtesy"
+msgstr "изображение предоставлено "
+
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:12,
+#: wp-content/themes/searchly/template-parts/theme-welcome-header.php:21,
+#: wp-content/themes/searchly/template-parts/theme-welcome-header.php:33
+msgid "Theme Plugins"
+msgstr "тема Плагины "
+
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:17
+msgid "Click here to get Theme Plugin List"
+msgstr "Нажмите здесь, чтобы получить список Theme Plugin "
+
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:25
+msgid "Searchly Custom Post Types"
+msgstr "Searchly таможенный пост Виды "
+
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:28,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:42,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:56,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:70,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:84,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:98
+msgid "Pre Packaged"
+msgstr "Предупаковано "
+
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:34,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:48,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:62,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:90
+msgid "Force Activation"
+msgstr "Активация Force "
+
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:53
+msgid "Visual Composer"
+msgstr "Визуальный Композитор "
+
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:67
+msgid "Ultimate VC Addon"
+msgstr "Окончательный VC Аддон "
+
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:76,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:104,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:118,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:133,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:148,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:163
+msgid "Manual Activation"
+msgstr "Руководство по активации "
+
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:95
+msgid "Revolutions Slider"
+msgstr "Обороты Slider "
+
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:109
+msgid "Woo Commerce"
+msgstr "WooCommerce "
+
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:112,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:127,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:142,
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:157
+msgid "-"
+msgstr "-  "
+
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:139
+msgid "Contact Form 7 for Widget"
+msgstr "Контактный формуляр 7 для Widget "
+
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:145
+msgid "Recomended"
+msgstr "Рекомендован "
+
+#: wp-content/themes/searchly/template-parts/theme-plugin.php:154
+msgid "Wordpress Importer"
+msgstr "Импортер Wordpress "
+
+#: wp-content/themes/searchly/template-parts/theme-welcome-footer.php:3
+msgid "Setup Theme NOW!"
+msgstr "Настройка Theme СЕЙЧАС! "
+
+#: wp-content/themes/searchly/template-parts/theme-welcome-header.php:10
+msgid "Welcome to %s Theme %s"
+msgstr "Добро пожаловать в %s Theme  %s "
+
+#: wp-content/themes/searchly/template-parts/theme-welcome-header.php:15
+msgid ""
+"Thank you for activating and using the latest version of %s Theme. Please "
+"follow the instruction in documentation to get the best output.<b> Please "
+"Setup theme using our Theme Option Panel.</b> "
+msgstr ""
+"Благодарим Вас за активацию и использование последней версии  %s Theme. "
+"Пожалуйста, следуйте инструкциям в документации, чтобы получить лучший "
+"выход. <b> Пожалуйста тему настройки с помощью нашей темы опции панели. </"
+"b>  "
+
+#: wp-content/themes/searchly/template-parts/theme-welcome-header.php:19
+msgid "One Click Demo Importer"
+msgstr "One Click Demo Импортер "
+
+#: wp-content/themes/searchly/template-parts/theme-welcome-header.php:20
+msgid "Theme Option Panel"
+msgstr "Тема Опция Панель "
+
+#: wp-content/themes/searchly/template-parts/theme-welcome-header.php:22
+msgid "Online Docs"
+msgstr "онлайн Docs "
+
+#: wp-content/themes/searchly/template-parts/theme-welcome-header.php:23
+msgid "Support Forum"
+msgstr "Форум Поддержки "
+
+#: wp-content/themes/searchly/template-parts/theme-welcome-header.php:30
+msgid "Theme Deatils"
+msgstr "Тема Deatils "
+
+#: wp-content/themes/searchly/template-parts/theme-welcome-header.php:36
+msgid "Courtsey"
+msgstr "Courtsey "
+
+#: wp-content/themes/searchly/template-parts/welcome-page.php:12
+msgid "Theme Requirement"
+msgstr "тема Требования "
+
+#: wp-content/themes/searchly/template-parts/welcome-page.php:26,
+#: wp-content/themes/searchly/template-parts/welcome-page.php:34
+msgid "5.4 or Above ( Recomended )"
+msgstr "5.4 или выше (Рекомендован) "
+
+#: wp-content/themes/searchly/template-parts/welcome-page.php:39
+msgid "WordPress Version"
+msgstr "Wordpress Версия "
+
+#: wp-content/themes/searchly/template-parts/welcome-page.php:45
+msgid "4.3 or Above ( Recomended )"
+msgstr "4.3 или выше (Рекомендован) "
+
+#: wp-content/themes/searchly/template-parts/welcome-page.php:56
+msgid "/%postname%/ ( Recomended )"
+msgstr "/%postname%/ (Рекомендован)  "
+
+#: wp-content/themes/searchly/template-parts/welcome-page.php:66
+msgid "page ( Recomended )"
+msgstr "страница (Рекомендован) "
+
+#: wp-content/themes/searchly/template-parts/welcome-page.php:79
+msgid "Searchly Front Page ( Recomended * After Demo Content Imported )"
+msgstr ""
+"Searchly Front Page (Рекомендован * После того, как демо-содержимого была "
+"импортирована) "
+
+#: wp-content/themes/searchly/template-parts/welcome-page.php:90
+msgid "Searchly Blog Page ( Recomended * After Demo Content Imported )"
+msgstr ""
+"Searchly страницу блога (Рекомендован * После того, как демо-содержимого "
+"была импортирована) "
+
+#: wp-content/themes/searchly/template-parts/welcome-page.php:104,
+#: wp-content/themes/searchly/template-parts/welcome-page.php:116,
+#: wp-content/themes/searchly/template-parts/welcome-page.php:131,
+#: wp-content/themes/searchly/woocommerce/order/order-details-customer.php:60,
+#: wp-content/themes/searchly/woocommerce/order/order-details-customer.php:71
+msgid "N/A"
+msgstr "Н/П "
+
+#: wp-content/themes/searchly/template-parts/welcome-page.php:110
+msgid "Child Theme Ready"
+msgstr "Ребенок Тема Готовый "
+
+#: wp-content/themes/searchly/woocommerce/cart/cart-shipping.php:47
+msgid "Shipping costs will be calculated once you have provided your address."
+msgstr ""
+"Затраты на транспортировку будут рассчитываться как только вы указали свой "
+"адрес. "
+
+#: wp-content/themes/searchly/woocommerce/cart/cart-shipping.php:49
+msgid ""
+"There are no shipping methods available. Please double check your address, "
+"or contact us if you need any help."
+msgstr ""
+"Там нет методов доставки доступны. Пожалуйста, проверьте ваш адрес, или "
+"свяжитесь с нами, если вам нужна любая помощь. "
+
+#: wp-content/themes/searchly/woocommerce/cart/cart-totals.php:27
+msgid "Cart Totals"
+msgstr "Итого в корзине "
+
+#: wp-content/themes/searchly/woocommerce/cart/cart-totals.php:32,
+#: wp-content/themes/searchly/woocommerce/cart/cart-totals.php:33
+msgid "Subtotal"
+msgstr "Предварительная сумма "
+
+#: wp-content/themes/searchly/woocommerce/cart/cart-totals.php:38,
+#: wp-content/themes/searchly/woocommerce/cart/cart-totals.php:39,
+#: wp-content/themes/searchly/woocommerce/cart/cart.php:38,
+#: wp-content/themes/searchly/woocommerce/cart/cart.php:119,
+#: wp-content/themes/searchly/woocommerce/myaccount/my-orders.php:28,
+#: wp-content/themes/searchly/woocommerce/order/order-details.php:31
+msgid "Total"
+msgstr "Итого "
+
+#: wp-content/themes/searchly/woocommerce/cart/cart-totals.php:59,
+#: wp-content/themes/searchly/woocommerce/cart/cart-totals.php:60
+msgid "Shipping"
+msgstr "Доставка "
+
+#: wp-content/themes/searchly/woocommerce/cart/cart-totals.php:74
+msgid " (taxes estimated for %s)"
+msgstr " (налоги оценивается в %s ) "
+
+#: wp-content/themes/searchly/woocommerce/cart/cart.php:35,
+#: wp-content/themes/searchly/woocommerce/cart/cart.php:78,
+#: wp-content/themes/searchly/woocommerce/order/order-details.php:30
+msgid "Product"
+msgstr "Продукт "
+
+#: wp-content/themes/searchly/woocommerce/cart/cart.php:36,
+#: wp-content/themes/searchly/woocommerce/cart/cart.php:96
+msgid "Price"
+msgstr "Цена "
+
+#: wp-content/themes/searchly/woocommerce/cart/cart.php:37,
+#: wp-content/themes/searchly/woocommerce/cart/cart.php:102
+msgid "Quantity"
+msgstr "Количество "
+
+#: wp-content/themes/searchly/woocommerce/cart/cart.php:91
+msgid "Available on backorder"
+msgstr "Доступно для возврата "
+
+#: wp-content/themes/searchly/woocommerce/cart/cart.php:137
+msgid "Coupon"
+msgstr "Купон "
+
+#: wp-content/themes/searchly/woocommerce/cart/cart.php:137
+msgid "Coupon code"
+msgstr "Код купона скидки "
+
+#: wp-content/themes/searchly/woocommerce/cart/cart.php:137
+msgid "Apply Coupon"
+msgstr "Использовать купон скидки "
+
+#: wp-content/themes/searchly/woocommerce/cart/cart.php:144
+msgid "Continue Shopping"
+msgstr "Продолжить покупки "
+
+#: wp-content/themes/searchly/woocommerce/cart/cart.php:146
+msgid "Update Cart"
+msgstr "Обновить Корзину "
+
+#: wp-content/themes/searchly/woocommerce/cart/proceed-to-checkout-button.php:26
+msgid "Proceed to Checkout"
+msgstr "Оформить заказ "
+
+#: wp-content/themes/searchly/woocommerce/cart/shipping-calculator.php:32
+msgid "Calculate Shipping"
+msgstr "Посчитать доставку "
+
+#: wp-content/themes/searchly/woocommerce/cart/shipping-calculator.php:38
+msgid "Select a country&hellip;"
+msgstr "Выбрать страну&hellip; "
+
+#: wp-content/themes/searchly/woocommerce/cart/shipping-calculator.php:55,
+#: wp-content/themes/searchly/woocommerce/cart/shipping-calculator.php:61,
+#: wp-content/themes/searchly/woocommerce/cart/shipping-calculator.php:73
+msgid "State / county"
+msgstr "Штат / округ "
+
+#: wp-content/themes/searchly/woocommerce/cart/shipping-calculator.php:62
+msgid "Select a state&hellip;"
+msgstr "Выбрать штат&hellip; "
+
+#: wp-content/themes/searchly/woocommerce/cart/shipping-calculator.php:82
+msgid "City"
+msgstr "Город "
+
+#: wp-content/themes/searchly/woocommerce/cart/shipping-calculator.php:90
+msgid "Postcode / ZIP"
+msgstr "Почтовый индекс / Zip код "
+
+#: wp-content/themes/searchly/woocommerce/cart/shipping-calculator.php:95
+msgid "Update Totals"
+msgstr "Обновить итого "
+
+#: wp-content/themes/searchly/woocommerce/checkout/form-billing.php:28
+msgid "Billing &amp; Shipping"
+msgstr "Оплата и доставка "
+
+#: wp-content/themes/searchly/woocommerce/checkout/form-billing.php:32
+msgid "Billing Details"
+msgstr "Платежные данные "
+
+#: wp-content/themes/searchly/woocommerce/checkout/form-billing.php:65
+msgid "Create an account?"
+msgstr "Завести аккаунт? "
+
+#: wp-content/themes/searchly/woocommerce/checkout/form-billing.php:73
+msgid ""
+"Create an account by entering the information below. If you are a returning "
+"customer please login at the top of the page."
+msgstr ""
+"Создать учетную запись, введя информацию ниже. Если у вас уже есть учетная "
+"запись, просто войдите в верхней части страницы. "
+
+#: wp-content/themes/searchly/woocommerce/checkout/form-shipping.php:40
+msgid "Ship to a different address?"
+msgstr "Отправить на другой адрес? "
+
+#: wp-content/themes/searchly/woocommerce/checkout/payment.php:37
+msgid ""
+"Sorry, it seems that there are no available payment methods for your state. "
+"Please contact us if you require assistance or wish to make alternate "
+"arrangements."
+msgstr ""
+"К сожалению, нет доступных методов оплаты для вашего государства. "
+"Пожалуйста, свяжитесь с нами, если вам требуется помощь или вы хотите "
+"оплатить альтернативным способом. "
+
+#: wp-content/themes/searchly/woocommerce/checkout/payment.php:37
+msgid "Please fill in your details above to see available payment methods."
+msgstr ""
+"Пожалуйста, введите данные о себе, чтобы увидеть доступные способы оплаты. "
+
+#: wp-content/themes/searchly/woocommerce/checkout/payment.php:52
+msgid ""
+"Since your browser does not support JavaScript, or it is disabled, please "
+"ensure you click the <em>Update Totals</em> button before placing your "
+"order. You may be charged more than the amount stated above if you fail to "
+"do so."
+msgstr ""
+"Т.к. ваш браузер не поддерживает JavaScript, пожалуйста, убедитесь, что вы "
+"нажали кнопку <em>Обновить сумму</em> перед размещением вашего заказа. С вас "
+"может быть снята сумма больше, чем указано выше, если вы этого не сделаете. "
+
+#: wp-content/themes/searchly/woocommerce/checkout/payment.php:53
+msgid "Update totals"
+msgstr "Обновить сумму "
+
+#: wp-content/themes/searchly/woocommerce/loop/result-count.php:38
+msgid "Showing the single result"
+msgstr "Показан один результат "
+
+#: wp-content/themes/searchly/woocommerce/loop/result-count.php:40
+msgid "Showing all %d results"
+msgstr "Показаны все %d результатов "
+
+#: wp-content/themes/searchly/woocommerce/loop/result-count.php:42
+msgctxt "%1$d = first, %2$d = last, %3$d = total"
+msgid "Showing %1$d&ndash;%2$d of %3$d results"
+msgstr "Показаны %1$d & Ndash; %2$d из %3$d результатов "
+
+#: wp-content/themes/searchly/woocommerce/myaccount/form-login.php:36,
+#: wp-content/themes/searchly/woocommerce/myaccount/form-login.php:55
+msgid "Login"
+msgstr "Авторизоваться  "
+
+#: wp-content/themes/searchly/woocommerce/myaccount/form-login.php:43
+msgid "Username or email address"
+msgstr "Логин или адрес эл. почты "
+
+#: wp-content/themes/searchly/woocommerce/myaccount/form-login.php:57
+msgid "Remember me"
+msgstr "Запомни меня "
+
+#: wp-content/themes/searchly/woocommerce/myaccount/form-login.php:61
+msgid "Lost your password?"
+msgstr "Забыли пароль? "
+
+#: wp-content/themes/searchly/woocommerce/myaccount/form-login.php:74,
+#: wp-content/themes/searchly/woocommerce/myaccount/form-login.php:111
+msgid "Register"
+msgstr "Зарегистрироваться "
+
+#: wp-content/themes/searchly/woocommerce/myaccount/form-login.php:90
+msgid "Email address"
+msgstr "Адрес эл. почты "
+
+#: wp-content/themes/searchly/woocommerce/myaccount/form-login.php:104
+msgid "Anti-spam"
+msgstr "Анти-спам "
+
+#: wp-content/themes/searchly/woocommerce/myaccount/my-orders.php:25
+msgid "Order"
+msgstr "Порядок "
+
+#: wp-content/themes/searchly/woocommerce/myaccount/my-orders.php:42
+msgid "Recent Orders"
+msgstr "Недавние Заказы "
+
+#: wp-content/themes/searchly/woocommerce/myaccount/my-orders.php:67
+msgctxt "hash before order number"
+msgid "#"
+msgstr "№ "
+
+#: wp-content/themes/searchly/woocommerce/myaccount/my-orders.php:77
+msgid "%s for %s item"
+msgid_plural "%s for %s items"
+msgstr[0] "%s для %s пункта  "
+msgstr[1] "%s для %s пункта  "
+
+#: wp-content/themes/searchly/woocommerce/myaccount/my-orders.php:84
+msgid "Pay"
+msgstr "Оплатить "
+
+#: wp-content/themes/searchly/woocommerce/myaccount/my-orders.php:88
+msgid "View"
+msgstr "Просмотр "
+
+#: wp-content/themes/searchly/woocommerce/order/order-details-customer.php:22
+msgid "Customer Details"
+msgstr "Данные клиента "
+
+#: wp-content/themes/searchly/woocommerce/order/order-details-customer.php:27
+msgid "Note:"
+msgstr "Примечание: "
+
+#: wp-content/themes/searchly/woocommerce/order/order-details-customer.php:34
+msgid "Email:"
+msgstr "Почта: "
+
+#: wp-content/themes/searchly/woocommerce/order/order-details-customer.php:41
+msgid "Telephone:"
+msgstr "Телефон: "
+
+#: wp-content/themes/searchly/woocommerce/order/order-details-customer.php:57
+msgid "Billing Address"
+msgstr "Адрес оплаты "
+
+#: wp-content/themes/searchly/woocommerce/order/order-details-customer.php:68
+msgid "Shipping Address"
+msgstr "Адрес Доставки "
+
+#: wp-content/themes/searchly/woocommerce/order/order-details.php:26
+msgid "Order Details"
+msgstr "Детали заказа "
+
+#: wp-content/themes/searchly/woocommerce/single-product-reviews.php:32
+msgid "%s review for %s"
+msgid_plural "%s reviews for %s"
+msgstr[0] "%s обзор для %s "
+msgstr[1] "%s обзор для %s "
+
+#: wp-content/themes/searchly/woocommerce/single-product-reviews.php:34
+msgid "Reviews"
+msgstr "Отзывы "
+
+#: wp-content/themes/searchly/woocommerce/single-product-reviews.php:55
+msgid "There are no reviews yet."
+msgstr "Пока нет отзывов. "
+
+#: wp-content/themes/searchly/woocommerce/single-product-reviews.php:68
+msgid "Add a review"
+msgstr "Добавить отзыв "
+
+#: wp-content/themes/searchly/woocommerce/single-product-reviews.php:68
+msgid "Be the first to review &ldquo;%s&rdquo;"
+msgstr "Будьте первым отзыв & ldquo; %s &rdquo;"
+
+#: wp-content/themes/searchly/woocommerce/single-product-reviews.php:69
+msgid "Leave a Reply to %s"
+msgstr "Оставить комментарий для %s "
+
+#: wp-content/themes/searchly/woocommerce/single-product-reviews.php:74
+msgid "Your Name"
+msgstr "Ваше имя "
+
+#: wp-content/themes/searchly/woocommerce/single-product-reviews.php:75
+msgid "Email"
+msgstr "Эл. адрес "
+
+#: wp-content/themes/searchly/woocommerce/single-product-reviews.php:76
+msgid "Your Email"
+msgstr "Ваш Email "
+
+#: wp-content/themes/searchly/woocommerce/single-product-reviews.php:84
+msgid "You must be <a href=\"%s\">logged in</a> to post a review."
+msgstr ""
+"Вы должны быть <a href=\"%s\"> логин  в Сайт </a>, чтобы оставить "
+"комментарий. "
+
+#: wp-content/themes/searchly/woocommerce/single-product-reviews.php:89
+msgid "Your Rating"
+msgstr "Ваша Оценка "
+
+#: wp-content/themes/searchly/woocommerce/single-product-reviews.php:90
+msgid "Rate&hellip;"
+msgstr "Оценить… "
+
+#: wp-content/themes/searchly/woocommerce/single-product-reviews.php:91
+msgid "Perfect"
+msgstr "Отлично "
+
+#: wp-content/themes/searchly/woocommerce/single-product-reviews.php:92
+msgid "Good"
+msgstr "Хорошо "
+
+#: wp-content/themes/searchly/woocommerce/single-product-reviews.php:93
+msgid "Average"
+msgstr "Удовлетворительно "
+
+#: wp-content/themes/searchly/woocommerce/single-product-reviews.php:94
+msgid "Not that bad"
+msgstr "Плохо "
+
+#: wp-content/themes/searchly/woocommerce/single-product-reviews.php:95
+msgid "Very Poor"
+msgstr "Отвратительно "
+
+#: wp-content/themes/searchly/woocommerce/single-product-reviews.php:99
+msgid "Your Review"
+msgstr "Ваш Отзыв "
+
+#: wp-content/themes/searchly/woocommerce/single-product-reviews.php:99
+msgid "Your Comment"
+msgstr "Ваш комментарий "
+
+#: wp-content/themes/searchly/woocommerce/single-product-reviews.php:108
+msgid ""
+"Only logged in customers who have purchased this product may leave a review."
+msgstr ""
+"Только авторизированные клиенты, которые приобрели этот товар, могут "
+"оставлять отзывы. "
+
+#: wp-content/themes/searchly/woocommerce/single-product/product-thumbnails.php:52
+msgid ""
+"<div class=\"singleThumbnail item\" data-thumb=\"%s\" data-full=\"%s\">%s</"
+"div>"
+msgstr ""
+"<div class=\"singleThumbnail item\" data-thumb=\"%s\" data-full=\"%s\">%s</"
+"div> "
+
+#: wp-content/themes/searchly/woocommerce/single-product/tabs/additional-information.php:24
+msgid "Additional Information"
+msgstr "Дополнительная информация "
+
+#: wp-content/themes/searchly/woocommerce/single-product/tabs/description.php:24
+msgid "Product Description"
+msgstr "Описание "

@@ -1,0 +1,865 @@
+<html>
+  <head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/css/bootstrap.css">
+    <style>
+   @font-face {
+      font-family: "wpautomate";
+      src:url('fonts/wpautomate.woff') format('woff'),
+        url('fonts/wpautomate.ttf') format('truetype'),
+        url('fonts/wpautomate.svg#wpautomate') format('svg');
+    }
+    .wpautomate {
+
+  font-family: "wpautomate";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  font-style: normal;
+  font-variant: normal;
+  font-weight: normal;
+  text-decoration: none;
+  text-transform: none;
+
+    }
+     .wpautomate-app-io:before {
+          content: "\E001";
+          }
+     .wpautomate-arrows:before {
+          content: "\E002";
+          }
+     .wpautomate-attach:before {
+          content: "\E003";
+          }
+     .wpautomate-award:before {
+          content: "\E004";
+          }
+     .wpautomate-back:before {
+          content: "\E005";
+          }
+     .wpautomate-bag:before {
+          content: "\E006";
+          }
+     .wpautomate-battery:before {
+          content: "\E007";
+          }
+     .wpautomate-behance:before {
+          content: "\E008";
+          }
+     .wpautomate-bluetooth:before {
+          content: "\E009";
+          }
+     .wpautomate-calendar:before {
+          content: "\E00A";
+          }
+     .wpautomate-cancel:before {
+          content: "\E00B";
+          }
+     .wpautomate-cart-1:before {
+          content: "\E00C";
+          }
+     .wpautomate-cart:before {
+          content: "\E00D";
+          }
+     .wpautomate-chain-links:before {
+          content: "\E00E";
+          }
+     .wpautomate-charge:before {
+          content: "\E00F";
+          }
+     .wpautomate-chat:before {
+          content: "\E010";
+          }
+     .wpautomate-check-circle:before {
+          content: "\E011";
+          }
+     .wpautomate-clock:before {
+          content: "\E012";
+          }
+     .wpautomate-contact:before {
+          content: "\E013";
+          }
+     .wpautomate-date-time:before {
+          content: "\E014";
+          }
+     .wpautomate-delicious:before {
+          content: "\E015";
+          }
+     .wpautomate-digg-big:before {
+          content: "\E016";
+          }
+     .wpautomate-disability-symbol:before {
+          content: "\E017";
+          }
+     .wpautomate-document:before {
+          content: "\E018";
+          }
+     .wpautomate-dog:before {
+          content: "\E019";
+          }
+     .wpautomate-down-arrow:before {
+          content: "\E01A";
+          }
+     .wpautomate-dribble:before {
+          content: "\E01B";
+          }
+     .wpautomate-drop-down-arrow:before {
+          content: "\E01C";
+          }
+     .wpautomate-drop-up-arrow:before {
+          content: "\E01D";
+          }
+     .wpautomate-envelop:before {
+          content: "\E01E";
+          }
+     .wpautomate-expand:before {
+          content: "\E01F";
+          }
+     .wpautomate-external-link:before {
+          content: "\E020";
+          }
+     .wpautomate-facebook-outline:before {
+          content: "\E021";
+          }
+     .wpautomate-facebook:before {
+          content: "\E022";
+          }
+     .wpautomate-fire:before {
+          content: "\E023";
+          }
+     .wpautomate-flickr:before {
+          content: "\E024";
+          }
+     .wpautomate-gallery:before {
+          content: "\E025";
+          }
+     .wpautomate-googleplus:before {
+          content: "\E026";
+          }
+     .wpautomate-gym:before {
+          content: "\E027";
+          }
+     .wpautomate-heart:before {
+          content: "\E028";
+          }
+     .wpautomate-in:before {
+          content: "\E029";
+          }
+     .wpautomate-instagram-logo:before {
+          content: "\E02A";
+          }
+     .wpautomate-instagram:before {
+          content: "\E02B";
+          }
+     .wpautomate-instragram:before {
+          content: "\E02C";
+          }
+     .wpautomate-interface:before {
+          content: "\E02D";
+          }
+     .wpautomate-landscape-image:before {
+          content: "\E02E";
+          }
+     .wpautomate-link:before {
+          content: "\E02F";
+          }
+     .wpautomate-linkedin:before {
+          content: "\E030";
+          }
+     .wpautomate-location-point:before {
+          content: "\E031";
+          }
+     .wpautomate-location-wifi:before {
+          content: "\E032";
+          }
+     .wpautomate-magnifying-glass:before {
+          content: "\E033";
+          }
+     .wpautomate-mail-with-pin:before {
+          content: "\E034";
+          }
+     .wpautomate-mail:before {
+          content: "\E035";
+          }
+     .wpautomate-map-pin:before {
+          content: "\E036";
+          }
+     .wpautomate-minus-icon:before {
+          content: "\E037";
+          }
+     .wpautomate-minus:before {
+          content: "\E038";
+          }
+     .wpautomate-mobile-app:before {
+          content: "\E039";
+          }
+     .wpautomate-multiple-users:before {
+          content: "\E03A";
+          }
+     .wpautomate-music-1:before {
+          content: "\E03B";
+          }
+     .wpautomate-music:before {
+          content: "\E03C";
+          }
+     .wpautomate-new:before {
+          content: "\E03D";
+          }
+     .wpautomate-open-folder:before {
+          content: "\E03E";
+          }
+     .wpautomate-paint:before {
+          content: "\E03F";
+          }
+     .wpautomate-photography:before {
+          content: "\E040";
+          }
+     .wpautomate-pin:before {
+          content: "\E041";
+          }
+     .wpautomate-pinterest:before {
+          content: "\E042";
+          }
+     .wpautomate-play-button:before {
+          content: "\E043";
+          }
+     .wpautomate-play-logo:before {
+          content: "\E044";
+          }
+     .wpautomate-play-out:before {
+          content: "\E045";
+          }
+     .wpautomate-play:before {
+          content: "\E046";
+          }
+     .wpautomate-plus-icon:before {
+          content: "\E047";
+          }
+     .wpautomate-post-it:before {
+          content: "\E048";
+          }
+     .wpautomate-power-button:before {
+          content: "\E049";
+          }
+     .wpautomate-quotes:before {
+          content: "\E04A";
+          }
+     .wpautomate-rupees:before {
+          content: "\E04B";
+          }
+     .wpautomate-search-icon:before {
+          content: "\E04C";
+          }
+     .wpautomate-search:before {
+          content: "\E04D";
+          }
+     .wpautomate-sensor:before {
+          content: "\E04E";
+          }
+     .wpautomate-settings:before {
+          content: "\E04F";
+          }
+     .wpautomate-share-1:before {
+          content: "\E050";
+          }
+     .wpautomate-share-2:before {
+          content: "\E051";
+          }
+     .wpautomate-share:before {
+          content: "\E052";
+          }
+     .wpautomate-shopping-bag:before {
+          content: "\E053";
+          }
+     .wpautomate-shopping-cart:before {
+          content: "\E054";
+          }
+     .wpautomate-smartphone:before {
+          content: "\E055";
+          }
+     .wpautomate-sms:before {
+          content: "\E056";
+          }
+     .wpautomate-sound:before {
+          content: "\E057";
+          }
+     .wpautomate-tags:before {
+          content: "\E058";
+          }
+     .wpautomate-technology:before {
+          content: "\E059";
+          }
+     .wpautomate-tel:before {
+          content: "\E05A";
+          }
+     .wpautomate-telephone:before {
+          content: "\E05B";
+          }
+     .wpautomate-thumb-up:before {
+          content: "\E05C";
+          }
+     .wpautomate-tick-circle:before {
+          content: "\E05D";
+          }
+     .wpautomate-time:before {
+          content: "\E05E";
+          }
+     .wpautomate-tumblr:before {
+          content: "\E05F";
+          }
+     .wpautomate-twitter:before {
+          content: "\E060";
+          }
+     .wpautomate-umbrella:before {
+          content: "\E061";
+          }
+     .wpautomate-up-arrow:before {
+          content: "\E062";
+          }
+     .wpautomate-users:before {
+          content: "\E063";
+          }
+     .wpautomate-video:before {
+          content: "\E064";
+          }
+     .wpautomate-vimeo:before {
+          content: "\E065";
+          }
+     .wpautomate-wifi:before {
+          content: "\E066";
+          }
+     .wpautomate-wrench:before {
+          content: "\E067";
+          }
+     .wpautomate-youtube:before {
+          content: "\E068";
+          }
+     
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="row">
+       
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-app-io"></i>
+          <p>wpautomate-app-io</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-arrows"></i>
+          <p>wpautomate-arrows</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-attach"></i>
+          <p>wpautomate-attach</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-award"></i>
+          <p>wpautomate-award</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-back"></i>
+          <p>wpautomate-back</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-bag"></i>
+          <p>wpautomate-bag</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-battery"></i>
+          <p>wpautomate-battery</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-behance"></i>
+          <p>wpautomate-behance</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-bluetooth"></i>
+          <p>wpautomate-bluetooth</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-calendar"></i>
+          <p>wpautomate-calendar</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-cancel"></i>
+          <p>wpautomate-cancel</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-cart-1"></i>
+          <p>wpautomate-cart-1</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-cart"></i>
+          <p>wpautomate-cart</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-chain-links"></i>
+          <p>wpautomate-chain-links</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-charge"></i>
+          <p>wpautomate-charge</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-chat"></i>
+          <p>wpautomate-chat</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-check-circle"></i>
+          <p>wpautomate-check-circle</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-clock"></i>
+          <p>wpautomate-clock</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-contact"></i>
+          <p>wpautomate-contact</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-date-time"></i>
+          <p>wpautomate-date-time</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-delicious"></i>
+          <p>wpautomate-delicious</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-digg-big"></i>
+          <p>wpautomate-digg-big</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-disability-symbol"></i>
+          <p>wpautomate-disability-symbol</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-document"></i>
+          <p>wpautomate-document</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-dog"></i>
+          <p>wpautomate-dog</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-down-arrow"></i>
+          <p>wpautomate-down-arrow</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-dribble"></i>
+          <p>wpautomate-dribble</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-drop-down-arrow"></i>
+          <p>wpautomate-drop-down-arrow</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-drop-up-arrow"></i>
+          <p>wpautomate-drop-up-arrow</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-envelop"></i>
+          <p>wpautomate-envelop</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-expand"></i>
+          <p>wpautomate-expand</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-external-link"></i>
+          <p>wpautomate-external-link</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-facebook-outline"></i>
+          <p>wpautomate-facebook-outline</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-facebook"></i>
+          <p>wpautomate-facebook</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-fire"></i>
+          <p>wpautomate-fire</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-flickr"></i>
+          <p>wpautomate-flickr</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-gallery"></i>
+          <p>wpautomate-gallery</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-googleplus"></i>
+          <p>wpautomate-googleplus</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-gym"></i>
+          <p>wpautomate-gym</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-heart"></i>
+          <p>wpautomate-heart</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-in"></i>
+          <p>wpautomate-in</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-instagram-logo"></i>
+          <p>wpautomate-instagram-logo</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-instagram"></i>
+          <p>wpautomate-instagram</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-instragram"></i>
+          <p>wpautomate-instragram</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-interface"></i>
+          <p>wpautomate-interface</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-landscape-image"></i>
+          <p>wpautomate-landscape-image</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-link"></i>
+          <p>wpautomate-link</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-linkedin"></i>
+          <p>wpautomate-linkedin</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-location-point"></i>
+          <p>wpautomate-location-point</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-location-wifi"></i>
+          <p>wpautomate-location-wifi</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-magnifying-glass"></i>
+          <p>wpautomate-magnifying-glass</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-mail-with-pin"></i>
+          <p>wpautomate-mail-with-pin</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-mail"></i>
+          <p>wpautomate-mail</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-map-pin"></i>
+          <p>wpautomate-map-pin</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-minus-icon"></i>
+          <p>wpautomate-minus-icon</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-minus"></i>
+          <p>wpautomate-minus</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-mobile-app"></i>
+          <p>wpautomate-mobile-app</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-multiple-users"></i>
+          <p>wpautomate-multiple-users</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-music-1"></i>
+          <p>wpautomate-music-1</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-music"></i>
+          <p>wpautomate-music</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-new"></i>
+          <p>wpautomate-new</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-open-folder"></i>
+          <p>wpautomate-open-folder</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-paint"></i>
+          <p>wpautomate-paint</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-photography"></i>
+          <p>wpautomate-photography</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-pin"></i>
+          <p>wpautomate-pin</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-pinterest"></i>
+          <p>wpautomate-pinterest</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-play-button"></i>
+          <p>wpautomate-play-button</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-play-logo"></i>
+          <p>wpautomate-play-logo</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-play-out"></i>
+          <p>wpautomate-play-out</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-play"></i>
+          <p>wpautomate-play</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-plus-icon"></i>
+          <p>wpautomate-plus-icon</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-post-it"></i>
+          <p>wpautomate-post-it</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-power-button"></i>
+          <p>wpautomate-power-button</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-quotes"></i>
+          <p>wpautomate-quotes</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-rupees"></i>
+          <p>wpautomate-rupees</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-search-icon"></i>
+          <p>wpautomate-search-icon</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-search"></i>
+          <p>wpautomate-search</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-sensor"></i>
+          <p>wpautomate-sensor</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-settings"></i>
+          <p>wpautomate-settings</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-share-1"></i>
+          <p>wpautomate-share-1</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-share-2"></i>
+          <p>wpautomate-share-2</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-share"></i>
+          <p>wpautomate-share</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-shopping-bag"></i>
+          <p>wpautomate-shopping-bag</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-shopping-cart"></i>
+          <p>wpautomate-shopping-cart</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-smartphone"></i>
+          <p>wpautomate-smartphone</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-sms"></i>
+          <p>wpautomate-sms</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-sound"></i>
+          <p>wpautomate-sound</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-tags"></i>
+          <p>wpautomate-tags</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-technology"></i>
+          <p>wpautomate-technology</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-tel"></i>
+          <p>wpautomate-tel</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-telephone"></i>
+          <p>wpautomate-telephone</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-thumb-up"></i>
+          <p>wpautomate-thumb-up</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-tick-circle"></i>
+          <p>wpautomate-tick-circle</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-time"></i>
+          <p>wpautomate-time</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-tumblr"></i>
+          <p>wpautomate-tumblr</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-twitter"></i>
+          <p>wpautomate-twitter</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-umbrella"></i>
+          <p>wpautomate-umbrella</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-up-arrow"></i>
+          <p>wpautomate-up-arrow</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-users"></i>
+          <p>wpautomate-users</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-video"></i>
+          <p>wpautomate-video</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-vimeo"></i>
+          <p>wpautomate-vimeo</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-wifi"></i>
+          <p>wpautomate-wifi</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-wrench"></i>
+          <p>wpautomate-wrench</p>
+        </div>
+        
+        <div class="col-6 col-sm-4 col-md-3 text-center">
+          <i class="wpautomate wpautomate-youtube"></i>
+          <p>wpautomate-youtube</p>
+        </div>
+        
+      </div>
+    </div>
+  </body>
+</html>

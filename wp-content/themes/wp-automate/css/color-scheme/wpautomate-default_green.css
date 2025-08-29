@@ -1,0 +1,371 @@
+/* author box */
+.author-name a:hover {color: #007917;}
+
+/* content area */
+.entry-content a {
+	color: #007917;
+}
+
+/* breadcrumb area */
+.crumb-links .links:hover, .crumb-links a:hover {
+	color: #007917;
+}
+
+/* Comment Area Section styling */
+.comment-title h4 {
+	color: #007917;
+}
+
+.comment-content a {
+	color: #00ac21;
+}
+
+.reply-container a {
+	border: 1px solid #00df2a;
+	background: #00df2a;
+}
+
+.reply-container a:hover {
+	color: #00ac21;
+}
+
+/* leave comment form styling */
+.comment-form input[type="text"]:focus,
+.comment-form input[type="email"]:focus,
+.comment-form input[type="url"]:focus,
+.comment-form textarea:focus {
+	box-shadow: 0 0 10px #00df2a;
+	border: 1px solid #007917;
+}
+
+.form-submit .submit {
+	background: #007917;
+}
+
+.form-submit .submit:hover {
+	background: #00ac21;
+}
+
+/* header styling */
+.header-top-bar .nav-toggle span {
+	background: #007917;
+}
+
+.header-top-bar .nav-toggle span:before, .header-top-bar .nav-toggle span:after {
+	background-color: #007917;
+}
+
+/* Primary Navigation */
+.main-navigation li ul li:hover > a {
+	background: #60ff7e;
+}
+
+.main-navigation li a:hover {
+	color: #007917;
+}
+
+@media (min-width: 992px) {
+	.main-navigation ul {
+		background: #79ff92;
+	}
+
+	.main-navigation ul li {
+		border-bottom: 1px solid #008319;
+	}
+
+	.main-navigation ul ul {
+		background: #60ff7e;
+	}
+
+	.main-navigation ul ul li:hover > a {
+		background: #00ac21;
+	}
+
+	.main-navigation ul ul ul {
+		background: #00ac21;
+	}
+
+	.main-navigation ul ul ul li:hover > a {
+		background: #00931c;
+	}
+
+	.main-navigation ul ul ul ul {
+		background: #00931c;
+	}
+
+	.main-navigation ul ul ul ul li:hover > a {
+		background: #007917;
+	}
+
+	.main-navigation ul ul ul ul ul {
+		background: #007917;
+	}
+
+	.main-navigation ul ul ul ul ul li:hover > a {
+		background: #006012;
+	}
+
+	.main-navigation ul ul ul ul ul ul {
+		background: #006012;
+	}
+
+	.main-navigation ul ul ul ul ul ul li:hover > a {
+		background: #00460d;
+	}
+}
+
+.main-navigation li.menu-cart > a > span {
+	background: #007917;
+}
+
+@media screen and (max-width: 991px) {
+	.main-navigation {
+		background: #00ac21;
+	}
+
+	.main-navigation li {
+		border-bottom: 1px solid #007917;
+	}
+}
+
+/* paginaiton styling */
+.pagination-block.pagination-style-5 .pagination-info {
+	color: #007917;
+}
+
+a.page-numbers {
+	background: #007917;
+}
+
+/* post styling */
+.post.sticky .post-wrapper {
+	border: 1px solid #007917;
+}
+
+.post-wrapper .entry-title a:hover {
+	color: #007917;
+}
+
+.post-wrapper .entry-meta i {
+	color: #00ac21;
+}
+
+.post-wrapper .entry-footer i {
+	color: #00ac21;
+}
+
+/* widget box style */
+.widget ul li:before {
+	background: #007917;
+}
+
+.widget ul li a:hover {
+	color: #007917;
+}
+
+.widget .tagcloud a:hover {
+	background: #007917;
+	border-color: #007917;
+}
+
+.widget .search-form {
+	border-bottom: 1px solid #007917;
+}
+
+.widget .search-form:before {
+	color: #007917;
+}
+
+.widget .calendar_wrap table caption {
+	background: #00ac21;
+}
+
+.widget .calendar_wrap table th {
+	color: #00c626;
+}
+
+.widget .calendar_wrap table td a {
+	border: 1px solid #007917;
+}
+
+.widget .calendar_wrap table td a:hover {
+	background: #007917;
+}
+
+.widget.widget_rss li .rss-date {
+	background: #007917;
+}
+
+.widget.widget_rss li .rsswidget {
+	color: #00ac21;
+}
+
+.widget.widget_rss li .rsswidget:hover {
+	color: #007917;
+}
+
+.widget-select-wrapper:before {
+	color: #007917;
+}
+
+#wp-calendar #prev:before,
+#wp-calendar #next:before {
+	color: #09ff38;
+}
+
+/* woocommerce widget styling */
+.widget .woocommerce-product-search {
+	border-bottom: 1px solid #007917;
+}
+
+.widget .woocommerce-product-search:before {
+	color: #007917;
+}
+
+.widget_shopping_cart .wp-post-image {
+	border: 1px solid #13ff40;
+}
+
+.widget_shopping_cart .buttons .button {
+	border: 1px solid #00ac21;
+	color: #007917;
+}
+
+.widget_shopping_cart .buttons .button:hover {
+	background: #00ac21;
+}
+
+.widget_shopping_cart .buttons .button.checkout {
+	background: #00ac21;
+}
+
+.widget_shopping_cart .buttons .button.checkout:hover {
+	background: #00c626;
+}
+
+.widget_top_rated_products .product-title {
+	color: #007917;
+}
+
+.widget_top_rated_products .product-title:hover {
+	color: #00ac21;
+}
+
+.widget_top_rated_products .wp-post-image {
+	border: 1px solid #69fc70;
+}
+
+/* admin account page styling */
+.woocommerce-account .woocommerce-MyAccount-navigation ul li:before {
+	background: #007917;
+}
+
+.woocommerce-account .woocommerce-MyAccount-navigation ul li a:hover {
+	color: #007917;
+}
+
+/* cart page - product section styling styling */
+.woocommerce-cart .quantity .input-group .btn.btn-default:hover {
+	color: #007917;
+}
+
+.woocommerce-cart table.shop_table .cart_item td.product-name a:hover {
+	color: #007917;
+}
+
+/* default checkput page styling */
+.woocommerce-checkout .woocommerce-info {
+	border-top-color: #007917;
+}
+
+.woocommerce-checkout .woocommerce-info:before {
+	color: #007917;
+}
+
+.woocommerce-checkout .place-order input.button.alt {
+	background-color: #007917;
+}
+
+.woocommerce-checkout .place-order input.button.alt:hover {
+	background-color: #00ac21;
+}
+
+/* single product page styling */
+.single-product .product .onsale {
+	background: #007917;
+}
+
+.single-product .product .woocommerce-product-rating .star-rating {
+	color: #00ac21;
+}
+
+.single-product .product .cart .single_add_to_cart_button.button {
+	background: #007917;
+}
+
+.single-product .product .cart .single_add_to_cart_button.button:hover, .single-product .product .cart .single_add_to_cart_button.button:focus {
+	background: #00ac21;
+}
+
+.single-product .product .product_meta a {
+	color: #00b623;
+}
+
+.single-product .product .woocommerce-Reviews #review_form .comment-respond .comment-form .comment-form-comment textarea#comment:focus {
+	border-color: #007917;
+}
+
+.single-product div.product form.cart .variations label {
+	color: #007917;
+}
+
+.woocommerce-message {
+	border-top-color: #00ac21;
+}
+
+.woocommerce-message:before {
+	color: #00ac21;
+}
+
+.woocommerce-product-gallery__image img {
+	border: 1px solid #007917;
+}
+
+.woocommerce-page ul.products li.product .onsale {
+	background: #007917;
+}
+
+.woocommerce-page ul.products li.product .woocommerce-loop-product__title:hover {
+	color: #007917;
+}
+
+.woocommerce-page ul.products li.product .star-rating span:before {
+		color: #00ac21;
+}
+
+.woocommerce a.button {
+	background: #007917;
+}
+
+.woocommerce a.button:hover {
+	background: #00ac21;
+}
+
+/* Older - Newer Pagination styling */
+.custome-nav a {
+	border: 1px solid #79ff92;
+	color: #79ff92;
+}
+
+.custome-nav a:hover {
+	background: #79ff92;
+}
+
+.custome-nav a[rel="next"]:before, .custome-nav a[rel="prev"]:before {
+	color: #79ff92;
+}
+
+/* Tag Options portion styling */
+.tag-options .blog-meta, .tag-options i {
+	color: #00c626;
+}
